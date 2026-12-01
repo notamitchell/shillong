@@ -1,0 +1,1668 @@
+[
+ {
+  "id": 1,
+  "url": "https://sdad.omeka.net/api/elements/1",
+  "order": null,
+  "name": "Text",
+  "description": "Any textual data included in the document",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 2,
+  "url": "https://sdad.omeka.net/api/elements/2",
+  "order": null,
+  "name": "Interviewer",
+  "description": "The person(s) performing the interview",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 3,
+  "url": "https://sdad.omeka.net/api/elements/3",
+  "order": null,
+  "name": "Interviewee",
+  "description": "The person(s) being interviewed",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 4,
+  "url": "https://sdad.omeka.net/api/elements/4",
+  "order": null,
+  "name": "Location",
+  "description": "The location of the interview",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 5,
+  "url": "https://sdad.omeka.net/api/elements/5",
+  "order": null,
+  "name": "Transcription",
+  "description": "Any written text transcribed from a sound",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 6,
+  "url": "https://sdad.omeka.net/api/elements/6",
+  "order": null,
+  "name": "Local URL",
+  "description": "The URL of the local directory containing all assets of the website",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 7,
+  "url": "https://sdad.omeka.net/api/elements/7",
+  "order": null,
+  "name": "Original Format",
+  "description": "The type of object, such as painting, sculpture, paper, photo, and additional data",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 10,
+  "url": "https://sdad.omeka.net/api/elements/10",
+  "order": null,
+  "name": "Physical Dimensions",
+  "description": "The actual physical size of the original image",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 11,
+  "url": "https://sdad.omeka.net/api/elements/11",
+  "order": null,
+  "name": "Duration",
+  "description": "Length of time involved (seconds, minutes, hours, days, class periods, etc.)",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 12,
+  "url": "https://sdad.omeka.net/api/elements/12",
+  "order": null,
+  "name": "Compression",
+  "description": "Type/rate of compression for moving image file (i.e. MPEG-4)",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 13,
+  "url": "https://sdad.omeka.net/api/elements/13",
+  "order": null,
+  "name": "Producer",
+  "description": "Name (or names) of the person who produced the video",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 14,
+  "url": "https://sdad.omeka.net/api/elements/14",
+  "order": null,
+  "name": "Director",
+  "description": "Name (or names) of the person who produced the video",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 15,
+  "url": "https://sdad.omeka.net/api/elements/15",
+  "order": null,
+  "name": "Bit Rate/Frequency",
+  "description": "Rate at which bits are transferred (i.e. 96 kbit/s would be FM quality audio)",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 16,
+  "url": "https://sdad.omeka.net/api/elements/16",
+  "order": null,
+  "name": "Time Summary",
+  "description": "A summary of an interview given for different time stamps throughout the interview",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 17,
+  "url": "https://sdad.omeka.net/api/elements/17",
+  "order": null,
+  "name": "Email Body",
+  "description": "The main body of the email, including all replied and forwarded text and headers",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 18,
+  "url": "https://sdad.omeka.net/api/elements/18",
+  "order": null,
+  "name": "Subject Line",
+  "description": "The content of the subject line of the email",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 19,
+  "url": "https://sdad.omeka.net/api/elements/19",
+  "order": null,
+  "name": "From",
+  "description": "The name and email address of the person sending the email",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 20,
+  "url": "https://sdad.omeka.net/api/elements/20",
+  "order": null,
+  "name": "To",
+  "description": "The name(s) and email address(es) of the person to whom the email was sent",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 21,
+  "url": "https://sdad.omeka.net/api/elements/21",
+  "order": null,
+  "name": "CC",
+  "description": "The name(s) and email address(es) of the person to whom the email was carbon copied",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 22,
+  "url": "https://sdad.omeka.net/api/elements/22",
+  "order": null,
+  "name": "BCC",
+  "description": "The name(s) and email address(es) of the person to whom the email was blind carbon copied",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 23,
+  "url": "https://sdad.omeka.net/api/elements/23",
+  "order": null,
+  "name": "Number of Attachments",
+  "description": "The number of attachments to the email",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 24,
+  "url": "https://sdad.omeka.net/api/elements/24",
+  "order": null,
+  "name": "Standards",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 25,
+  "url": "https://sdad.omeka.net/api/elements/25",
+  "order": null,
+  "name": "Objectives",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 26,
+  "url": "https://sdad.omeka.net/api/elements/26",
+  "order": null,
+  "name": "Materials",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 27,
+  "url": "https://sdad.omeka.net/api/elements/27",
+  "order": null,
+  "name": "Lesson Plan Text",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 28,
+  "url": "https://sdad.omeka.net/api/elements/28",
+  "order": null,
+  "name": "URL",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 29,
+  "url": "https://sdad.omeka.net/api/elements/29",
+  "order": null,
+  "name": "Event Type",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 30,
+  "url": "https://sdad.omeka.net/api/elements/30",
+  "order": null,
+  "name": "Participants",
+  "description": "Names of individuals or groups participating in the event",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 31,
+  "url": "https://sdad.omeka.net/api/elements/31",
+  "order": null,
+  "name": "Birth Date",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 32,
+  "url": "https://sdad.omeka.net/api/elements/32",
+  "order": null,
+  "name": "Birthplace",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 33,
+  "url": "https://sdad.omeka.net/api/elements/33",
+  "order": null,
+  "name": "Death Date",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 34,
+  "url": "https://sdad.omeka.net/api/elements/34",
+  "order": null,
+  "name": "Occupation",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 35,
+  "url": "https://sdad.omeka.net/api/elements/35",
+  "order": null,
+  "name": "Biographical Text",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 36,
+  "url": "https://sdad.omeka.net/api/elements/36",
+  "order": null,
+  "name": "Bibliography",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 37,
+  "url": "https://sdad.omeka.net/api/elements/37",
+  "order": 8,
+  "name": "Contributor",
+  "description": "An entity responsible for making contributions to the resource",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 38,
+  "url": "https://sdad.omeka.net/api/elements/38",
+  "order": 15,
+  "name": "Coverage",
+  "description": "The spatial or temporal topic of the resource, the spatial applicability of the resource, or the jurisdiction under which the resource is relevant",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 39,
+  "url": "https://sdad.omeka.net/api/elements/39",
+  "order": 4,
+  "name": "Creator",
+  "description": "An entity primarily responsible for making the resource",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 40,
+  "url": "https://sdad.omeka.net/api/elements/40",
+  "order": 7,
+  "name": "Date",
+  "description": "A point or period of time associated with an event in the lifecycle of the resource",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 41,
+  "url": "https://sdad.omeka.net/api/elements/41",
+  "order": 3,
+  "name": "Description",
+  "description": "An account of the resource",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 42,
+  "url": "https://sdad.omeka.net/api/elements/42",
+  "order": 11,
+  "name": "Format",
+  "description": "The file format, physical medium, or dimensions of the resource",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 43,
+  "url": "https://sdad.omeka.net/api/elements/43",
+  "order": 14,
+  "name": "Identifier",
+  "description": "An unambiguous reference to the resource within a given context",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 44,
+  "url": "https://sdad.omeka.net/api/elements/44",
+  "order": 12,
+  "name": "Language",
+  "description": "A language of the resource",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 45,
+  "url": "https://sdad.omeka.net/api/elements/45",
+  "order": 6,
+  "name": "Publisher",
+  "description": "An entity responsible for making the resource available",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 46,
+  "url": "https://sdad.omeka.net/api/elements/46",
+  "order": 10,
+  "name": "Relation",
+  "description": "A related resource",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 47,
+  "url": "https://sdad.omeka.net/api/elements/47",
+  "order": 9,
+  "name": "Rights",
+  "description": "Information about rights held in and over the resource",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 48,
+  "url": "https://sdad.omeka.net/api/elements/48",
+  "order": 5,
+  "name": "Source",
+  "description": "A related resource from which the described resource is derived",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 49,
+  "url": "https://sdad.omeka.net/api/elements/49",
+  "order": 2,
+  "name": "Subject",
+  "description": "The topic of the resource",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 50,
+  "url": "https://sdad.omeka.net/api/elements/50",
+  "order": 1,
+  "name": "Title",
+  "description": "A name given to the resource",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 51,
+  "url": "https://sdad.omeka.net/api/elements/51",
+  "order": 13,
+  "name": "Type",
+  "description": "The nature or genre of the resource",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 52,
+  "url": "https://sdad.omeka.net/api/elements/52",
+  "order": null,
+  "name": "Date written",
+  "description": "Date written",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 53,
+  "url": "https://sdad.omeka.net/api/elements/53",
+  "order": null,
+  "name": "Date received",
+  "description": "Date received, if known",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 54,
+  "url": "https://sdad.omeka.net/api/elements/54",
+  "order": null,
+  "name": "Place written",
+  "description": "Address of sender",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 55,
+  "url": "https://sdad.omeka.net/api/elements/55",
+  "order": null,
+  "name": "Place received",
+  "description": "Address of receiver",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 56,
+  "url": "https://sdad.omeka.net/api/elements/56",
+  "order": null,
+  "name": "Alternative Title",
+  "description": "An alternative name for the resource. The distinction between titles and alternative titles is application-specific.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 57,
+  "url": "https://sdad.omeka.net/api/elements/57",
+  "order": null,
+  "name": "Abstract",
+  "description": "A summary of the resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 58,
+  "url": "https://sdad.omeka.net/api/elements/58",
+  "order": null,
+  "name": "Table Of Contents",
+  "description": "A list of subunits of the resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 59,
+  "url": "https://sdad.omeka.net/api/elements/59",
+  "order": null,
+  "name": "Date Available",
+  "description": "Date (often a range) that the resource became or will become available.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 60,
+  "url": "https://sdad.omeka.net/api/elements/60",
+  "order": null,
+  "name": "Date Created",
+  "description": "Date of creation of the resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 61,
+  "url": "https://sdad.omeka.net/api/elements/61",
+  "order": null,
+  "name": "Date Accepted",
+  "description": "Date of acceptance of the resource. Examples of resources to which a Date Accepted may be relevant are a thesis (accepted by a university department) or an article (accepted by a journal).",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 62,
+  "url": "https://sdad.omeka.net/api/elements/62",
+  "order": null,
+  "name": "Date Copyrighted",
+  "description": "Date of copyright.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 63,
+  "url": "https://sdad.omeka.net/api/elements/63",
+  "order": null,
+  "name": "Date Submitted",
+  "description": "Date of submission of the resource. Examples of resources to which a Date Submitted may be relevant are a thesis (submitted to a university department) or an article (submitted to a journal).",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 64,
+  "url": "https://sdad.omeka.net/api/elements/64",
+  "order": null,
+  "name": "Date Issued",
+  "description": "Date of formal issuance (e.g., publication) of the resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 65,
+  "url": "https://sdad.omeka.net/api/elements/65",
+  "order": null,
+  "name": "Date Modified",
+  "description": "Date on which the resource was changed.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 66,
+  "url": "https://sdad.omeka.net/api/elements/66",
+  "order": null,
+  "name": "Date Valid",
+  "description": "Date (often a range) of validity of a resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 67,
+  "url": "https://sdad.omeka.net/api/elements/67",
+  "order": null,
+  "name": "Access Rights",
+  "description": "Information about who can access the resource or an indication of its security status. Access Rights may include information regarding access or restrictions based on privacy, security, or other policies.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 68,
+  "url": "https://sdad.omeka.net/api/elements/68",
+  "order": null,
+  "name": "License",
+  "description": "A legal document giving official permission to do something with the resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 69,
+  "url": "https://sdad.omeka.net/api/elements/69",
+  "order": null,
+  "name": "Conforms To",
+  "description": "An established standard to which the described resource conforms.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 70,
+  "url": "https://sdad.omeka.net/api/elements/70",
+  "order": null,
+  "name": "Has Format",
+  "description": "A related resource that is substantially the same as the pre-existing described resource, but in another format.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 71,
+  "url": "https://sdad.omeka.net/api/elements/71",
+  "order": null,
+  "name": "Has Part",
+  "description": "A related resource that is included either physically or logically in the described resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 72,
+  "url": "https://sdad.omeka.net/api/elements/72",
+  "order": null,
+  "name": "Has Version",
+  "description": "A related resource that is a version, edition, or adaptation of the described resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 73,
+  "url": "https://sdad.omeka.net/api/elements/73",
+  "order": null,
+  "name": "Is Format Of",
+  "description": "A related resource that is substantially the same as the described resource, but in another format.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 74,
+  "url": "https://sdad.omeka.net/api/elements/74",
+  "order": null,
+  "name": "Is Part Of",
+  "description": "A related resource in which the described resource is physically or logically included.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 75,
+  "url": "https://sdad.omeka.net/api/elements/75",
+  "order": null,
+  "name": "Is Referenced By",
+  "description": "A related resource that references, cites, or otherwise points to the described resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 76,
+  "url": "https://sdad.omeka.net/api/elements/76",
+  "order": null,
+  "name": "Is Replaced By",
+  "description": "A related resource that supplants, displaces, or supersedes the described resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 77,
+  "url": "https://sdad.omeka.net/api/elements/77",
+  "order": null,
+  "name": "Is Required By",
+  "description": "A related resource that requires the described resource to support its function, delivery, or coherence.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 78,
+  "url": "https://sdad.omeka.net/api/elements/78",
+  "order": null,
+  "name": "Is Version Of",
+  "description": "A related resource of which the described resource is a version, edition, or adaptation. Changes in version imply substantive changes in content rather than differences in format.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 79,
+  "url": "https://sdad.omeka.net/api/elements/79",
+  "order": null,
+  "name": "References",
+  "description": "A related resource that is referenced, cited, or otherwise pointed to by the described resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 80,
+  "url": "https://sdad.omeka.net/api/elements/80",
+  "order": null,
+  "name": "Replaces",
+  "description": "A related resource that is supplanted, displaced, or superseded by the described resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 81,
+  "url": "https://sdad.omeka.net/api/elements/81",
+  "order": null,
+  "name": "Requires",
+  "description": "A related resource that is required by the described resource to support its function, delivery, or coherence.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 82,
+  "url": "https://sdad.omeka.net/api/elements/82",
+  "order": null,
+  "name": "Extent",
+  "description": "The size or duration of the resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 83,
+  "url": "https://sdad.omeka.net/api/elements/83",
+  "order": null,
+  "name": "Medium",
+  "description": "The material or physical carrier of the resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 84,
+  "url": "https://sdad.omeka.net/api/elements/84",
+  "order": null,
+  "name": "Bibliographic Citation",
+  "description": "A bibliographic reference for the resource. Recommended practice is to include sufficient bibliographic detail to identify the resource as unambiguously as possible.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 85,
+  "url": "https://sdad.omeka.net/api/elements/85",
+  "order": null,
+  "name": "Spatial Coverage",
+  "description": "Spatial characteristics of the resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 86,
+  "url": "https://sdad.omeka.net/api/elements/86",
+  "order": null,
+  "name": "Temporal Coverage",
+  "description": "Temporal characteristics of the resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 87,
+  "url": "https://sdad.omeka.net/api/elements/87",
+  "order": null,
+  "name": "Accrual Method",
+  "description": "The method by which items are added to a collection.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 88,
+  "url": "https://sdad.omeka.net/api/elements/88",
+  "order": null,
+  "name": "Accrual Periodicity",
+  "description": "The frequency with which items are added to a collection.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 89,
+  "url": "https://sdad.omeka.net/api/elements/89",
+  "order": null,
+  "name": "Accrual Policy",
+  "description": "The policy governing the addition of items to a collection.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 90,
+  "url": "https://sdad.omeka.net/api/elements/90",
+  "order": null,
+  "name": "Audience",
+  "description": "A class of entity for whom the resource is intended or useful.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 91,
+  "url": "https://sdad.omeka.net/api/elements/91",
+  "order": null,
+  "name": "Audience Education Level",
+  "description": "A class of entity, defined in terms of progression through an educational or training context, for which the described resource is intended.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 92,
+  "url": "https://sdad.omeka.net/api/elements/92",
+  "order": null,
+  "name": "Mediator",
+  "description": "An entity that mediates access to the resource and for whom the resource is intended or useful. In an educational context, a mediator might be a parent, teacher, teaching assistant, or care-giver.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 93,
+  "url": "https://sdad.omeka.net/api/elements/93",
+  "order": null,
+  "name": "Instructional Method",
+  "description": "A process, used to engender knowledge, attitudes and skills, that the described resource is designed to support. Instructional Method will typically include ways of presenting instructional materials or conducting instructional activities, patterns of learner-to-learner and learner-to-instructor interactions, and mechanisms by which group and individual levels of learning are measured. Instructional methods include all aspects of the instruction and learning processes from planning and implementation through evaluation and feedback.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 94,
+  "url": "https://sdad.omeka.net/api/elements/94",
+  "order": null,
+  "name": "Provenance",
+  "description": "A statement of any changes in ownership and custody of the resource since its creation that are significant for its authenticity, integrity, and interpretation. The statement may include a description of any changes successive custodians made to the resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 95,
+  "url": "https://sdad.omeka.net/api/elements/95",
+  "order": null,
+  "name": "Rights Holder",
+  "description": "A person or organization owning or managing rights over the resource.",
+  "comment": "",
+  "element_set": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/element_sets/1",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 96,
+  "url": "https://sdad.omeka.net/api/elements/96",
+  "order": null,
+  "name": "Date Produced or Published",
+  "description": "Date produced or published",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 97,
+  "url": "https://sdad.omeka.net/api/elements/97",
+  "order": null,
+  "name": "Number of Pages",
+  "description": "Page length",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 98,
+  "url": "https://sdad.omeka.net/api/elements/98",
+  "order": null,
+  "name": "Author",
+  "description": "Name of individual or organisation",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 99,
+  "url": "https://sdad.omeka.net/api/elements/99",
+  "order": null,
+  "name": "Geo Location",
+  "description": "Latitude and Longitude",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 100,
+  "url": "https://sdad.omeka.net/api/elements/100",
+  "order": null,
+  "name": "Photographer",
+  "description": "Name of photographer if known",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 101,
+  "url": "https://sdad.omeka.net/api/elements/101",
+  "order": null,
+  "name": "Colour or Black and White",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 102,
+  "url": "https://sdad.omeka.net/api/elements/102",
+  "order": null,
+  "name": "Format",
+  "description": "Print or slide",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 103,
+  "url": "https://sdad.omeka.net/api/elements/103",
+  "order": null,
+  "name": "Context",
+  "description": "Loose, framed, album",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 104,
+  "url": "https://sdad.omeka.net/api/elements/104",
+  "order": null,
+  "name": "Caption or Inscriptions",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 105,
+  "url": "https://sdad.omeka.net/api/elements/105",
+  "order": null,
+  "name": "Journal Name",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 106,
+  "url": "https://sdad.omeka.net/api/elements/106",
+  "order": null,
+  "name": "Page Numbers",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 107,
+  "url": "https://sdad.omeka.net/api/elements/107",
+  "order": null,
+  "name": "Volume and Number",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 108,
+  "url": "https://sdad.omeka.net/api/elements/108",
+  "order": null,
+  "name": "Full Citation",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 109,
+  "url": "https://sdad.omeka.net/api/elements/109",
+  "order": null,
+  "name": "Title",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 110,
+  "url": "https://sdad.omeka.net/api/elements/110",
+  "order": null,
+  "name": "Date Published",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 111,
+  "url": "https://sdad.omeka.net/api/elements/111",
+  "order": null,
+  "name": "Title of Article",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 112,
+  "url": "https://sdad.omeka.net/api/elements/112",
+  "order": null,
+  "name": "Name of Newspaper or Journal",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 113,
+  "url": "https://sdad.omeka.net/api/elements/113",
+  "order": null,
+  "name": "Date of Publication",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 114,
+  "url": "https://sdad.omeka.net/api/elements/114",
+  "order": null,
+  "name": "Letter Author",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 115,
+  "url": "https://sdad.omeka.net/api/elements/115",
+  "order": null,
+  "name": "Letter Addresse",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 116,
+  "url": "https://sdad.omeka.net/api/elements/116",
+  "order": null,
+  "name": "Letter Addressee",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 117,
+  "url": "https://sdad.omeka.net/api/elements/117",
+  "order": null,
+  "name": "Translation (English)",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 118,
+  "url": "https://sdad.omeka.net/api/elements/118",
+  "order": null,
+  "name": "Translation (Khasi)",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 119,
+  "url": "https://sdad.omeka.net/api/elements/119",
+  "order": null,
+  "name": "Translator",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 120,
+  "url": "https://sdad.omeka.net/api/elements/120",
+  "order": 1,
+  "name": "Text",
+  "description": "",
+  "comment": "",
+  "element_set": {
+   "id": 4,
+   "url": "https://sdad.omeka.net/api/element_sets/4",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 121,
+  "url": "https://sdad.omeka.net/api/elements/121",
+  "order": null,
+  "name": "Summary",
+  "description": "Summary of content",
+  "comment": "",
+  "element_set": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/element_sets/3",
+   "resource": "element_sets"
+  },
+  "extended_resources": []
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": 1,
+  "title": "Shillong Racecourse",
+  "url": "https://sdad.omeka.net/api/exhibits/1",
+  "slug": "shillong-racecourse",
+  "description": "<p>Horse racing in Shillong became increasingly popular from the 1890s, and Calcutta racehorse owners saw the hills as a healthy place to spell their horses. The racecourse was expanded just prior to the 1897 earthquake, and by the end of the nineteenth century Shillong's up-country meeting attracted both the European and local population to the betting stands. Some of the former structures associated with the racecourse are visible in the grounds of the 67th Battalion Central Reserve Police Force Headquarters off Polo Road, some of which have been modified and repurposed as offices. These include starting gates, judging tower, concrete grandstand, ticket offices, and the old grandsdtand buiulding now used as the Officers' Mess.</p>",
+  "credits": "Digital Shillong Collective",
+  "featured": true,
+  "public": true,
+  "added": "2023-10-12T23:41:23+00:00",
+  "modified": "2023-10-24T22:58:23+00:00",
+  "owner": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "pages": {
+   "count": 3,
+   "resource": "exhibit_pages",
+   "url": "https://sdad.omeka.net/api/exhibit_pages?exhibit=1"
+  },
+  "tags": [],
+  "extended_resources": []
+ },
+ {
+  "id": 2,
+  "title": "All Saints' Cathedral Rhino Point Cemetery",
+  "url": "https://sdad.omeka.net/api/exhibits/2",
+  "slug": "all-saints--cathedral-rhino-po",
+  "description": "",
+  "credits": "",
+  "featured": false,
+  "public": true,
+  "added": "2023-11-20T23:53:29+00:00",
+  "modified": "2023-11-21T01:34:16+00:00",
+  "owner": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "pages": {
+   "count": 1,
+   "resource": "exhibit_pages",
+   "url": "https://sdad.omeka.net/api/exhibit_pages?exhibit=2"
+  },
+  "tags": [],
+  "extended_resources": []
+ }
+]

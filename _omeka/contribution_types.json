@@ -1,0 +1,35 @@
+[
+ {
+  "id": 1,
+  "url": "https://sdad.omeka.net/api/contribution_types/",
+  "display_name": "Story",
+  "file_permissions": "Allowed",
+  "item_type": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/item_types/1"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 2,
+  "url": "https://sdad.omeka.net/api/contribution_types/",
+  "display_name": "Image",
+  "file_permissions": "Required",
+  "item_type": {
+   "id": 6,
+   "url": "https://sdad.omeka.net/api/item_types/6"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 3,
+  "url": "https://sdad.omeka.net/api/contribution_types/",
+  "display_name": "Photograph",
+  "file_permissions": "Required",
+  "item_type": {
+   "id": 22,
+   "url": "https://sdad.omeka.net/api/item_types/22"
+  },
+  "extended_resources": []
+ }
+]

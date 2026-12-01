@@ -1,0 +1,108 @@
+[
+ {
+  "id": 2,
+  "url": "https://sdad.omeka.net/api/comments/2",
+  "record_id": 684,
+  "record_type": "Item",
+  "path": "/items/show/684",
+  "added": "2023-11-07T06:17:23+00:00",
+  "body": "<p>Cafe Simrit. The name first hung from a tin plate coloured green, letters white. It meant Little Bird, that's what Mr Mukhejee told me. He used to say he had studied in Oxford. Quite a few had a credit account with Simrit. Whenever someone could not pay, he would say, 'Down it goes in the bloody books. girls could smoke there , he had no gender discriminations) Friend asked him if he had a match box , those days lighter was not common. His reply , \" Hey man , scratch your ass &amp; light the fire\". menu written on chart paper Run and organised by an old \"Mog Cook \" from the Chittagong Hills Tracts ( now in Bangladesh and formerly in East Bengal). Like all Mogs, who were Buddhists, his name was Borooah - he used to make luscious Hamburgers and Toasties ( layered with Buns, Cheese, Butter, Boiled Cabbage and Pork Salami and Mustard, Chilli and Tomato Sauce). Borooah used to keep the sales proceedings of his Hamburgers and Toasties in an old Cigar Box in his counter. Sometimes he would also dispense Whisky and Brandy to his few select regular clients. Mr. Mookherjee the owner was a descendent of Rajyavardhan Mookherjee who was the Dewan ( Prime Minister) of the princely state of Tripura.</p>",
+  "author_name": "Tarun Bhartiya",
+  "author_url": "",
+  "approved": true,
+  "parent_comment": null,
+  "record_url": {
+   "id": 684,
+   "resource": "items",
+   "url": "https://sdad.omeka.net/api/items/684"
+  },
+  "user": {
+   "id": 105070,
+   "url": "https://sdad.omeka.net/api/users/105070"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 3,
+  "url": "https://sdad.omeka.net/api/comments/3",
+  "record_id": 523,
+  "record_type": "Item",
+  "path": "/items/show/523",
+  "added": "2024-02-06T21:36:38+00:00",
+  "body": "<p>‘Ivy Villa’ was located on Temple Road, in Cleve Colony, Laitumkhrah, not far from All Saints Cathedral. In the 1930s, ‘Ivy Villa’ was the residence of Captain David Patrick Copeland, OBE (1852-1935), a retired Deputy Conservator of Forests, Shillong. His widow died 2 years after him, in 1937. Then ‘Ivy Villa’ became the residence of her sister, Norah Grant Gordon (born O’Farrell) and her husband, Patrick Grant Gordon, a retired tea planter. After their death, their only daughter, Cynthia Showers (born Grant Gordon), shifted to ‘Tripura Lodge’, a bungalow she had built for herself - cf. <a href=\"https://sdad.omeka.net/items/show/2154\" rel=\"nofollow\">https://sdad.omeka.net/items/show/2154</a>.</p>",
+  "author_name": "Leon Lyell",
+  "author_url": "https://leonjlyell.blogspot.com/",
+  "approved": true,
+  "parent_comment": null,
+  "record_url": {
+   "id": 523,
+   "resource": "items",
+   "url": "https://sdad.omeka.net/api/items/523"
+  },
+  "user": null,
+  "extended_resources": []
+ },
+ {
+  "id": 4,
+  "url": "https://sdad.omeka.net/api/comments/4",
+  "record_id": 2154,
+  "record_type": "Item",
+  "path": "/items/show/2154",
+  "added": "2024-02-06T21:40:54+00:00",
+  "body": "<p>I understand that, at the time when Cynthia was working as secretary for the Indian Tea Association office in Shillong, the office was located at Cleve Colony where it had been for many years, and only later moved to its present location on Dr B. Buruah Road.</p>",
+  "author_name": "Leon Lyell",
+  "author_url": "https://leonjlyell.blogspot.com/",
+  "approved": true,
+  "parent_comment": null,
+  "record_url": {
+   "id": 2154,
+   "resource": "items",
+   "url": "https://sdad.omeka.net/api/items/2154"
+  },
+  "user": null,
+  "extended_resources": []
+ },
+ {
+  "id": 5,
+  "url": "https://sdad.omeka.net/api/comments/5",
+  "record_id": 271,
+  "record_type": "Item",
+  "path": "/items/show/271",
+  "added": "2025-01-28T07:05:42+00:00",
+  "body": "<p>how can I access the Thackers Directories</p>",
+  "author_name": "Lawrence Brown",
+  "author_url": "",
+  "approved": true,
+  "parent_comment": null,
+  "record_url": {
+   "id": 271,
+   "resource": "items",
+   "url": "https://sdad.omeka.net/api/items/271"
+  },
+  "user": null,
+  "extended_resources": []
+ },
+ {
+  "id": 6,
+  "url": "https://sdad.omeka.net/api/comments/6",
+  "record_id": 271,
+  "record_type": "Item",
+  "path": "/items/show/271",
+  "added": "2025-01-29T04:08:23+00:00",
+  "body": "<p>The FIBIS website has a useful list of which <a href=\"https://wiki.fibis.org/w/Directories_online#Thacker's_Indian_Directory\" rel=\"nofollow\">Thacker’s Indian Directories</a> are available online (hard copies are in the British Library and elsewhere).</p>",
+  "author_name": "Andrew James May",
+  "author_url": "",
+  "approved": true,
+  "parent_comment": null,
+  "record_url": {
+   "id": 271,
+   "resource": "items",
+   "url": "https://sdad.omeka.net/api/items/271"
+  },
+  "user": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "extended_resources": []
+ }
+]

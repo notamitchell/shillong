@@ -1,0 +1,182 @@
+[
+ {
+  "id": 1,
+  "url": "https://sdad.omeka.net/api/contribution_type_elements/1",
+  "prompt": "Title",
+  "order": 1,
+  "long_text": false,
+  "element": {
+   "id": 50,
+   "url": "https://sdad.omeka.net/api/elements/50",
+   "resource": "elements"
+  },
+  "type": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/contribution_types/1",
+   "resource": "contribution_types"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 3,
+  "url": "https://sdad.omeka.net/api/contribution_type_elements/3",
+  "prompt": "Image Description",
+  "order": 1,
+  "long_text": true,
+  "element": {
+   "id": 41,
+   "url": "https://sdad.omeka.net/api/elements/41",
+   "resource": "elements"
+  },
+  "type": {
+   "id": 2,
+   "url": "https://sdad.omeka.net/api/contribution_types/2",
+   "resource": "contribution_types"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 2,
+  "url": "https://sdad.omeka.net/api/contribution_type_elements/2",
+  "prompt": "Story Text",
+  "order": 2,
+  "long_text": true,
+  "element": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/elements/1",
+   "resource": "elements"
+  },
+  "type": {
+   "id": 1,
+   "url": "https://sdad.omeka.net/api/contribution_types/1",
+   "resource": "contribution_types"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 4,
+  "url": "https://sdad.omeka.net/api/contribution_type_elements/4",
+  "prompt": "Photographer",
+  "order": 2,
+  "long_text": false,
+  "element": {
+   "id": 100,
+   "url": "https://sdad.omeka.net/api/elements/100",
+   "resource": "elements"
+  },
+  "type": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/contribution_types/3",
+   "resource": "contribution_types"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 5,
+  "url": "https://sdad.omeka.net/api/contribution_type_elements/5",
+  "prompt": "Caption or Inscriptions",
+  "order": 3,
+  "long_text": false,
+  "element": {
+   "id": 104,
+   "url": "https://sdad.omeka.net/api/elements/104",
+   "resource": "elements"
+  },
+  "type": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/contribution_types/3",
+   "resource": "contribution_types"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 6,
+  "url": "https://sdad.omeka.net/api/contribution_type_elements/6",
+  "prompt": "Colour or Black and White",
+  "order": 4,
+  "long_text": false,
+  "element": {
+   "id": 101,
+   "url": "https://sdad.omeka.net/api/elements/101",
+   "resource": "elements"
+  },
+  "type": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/contribution_types/3",
+   "resource": "contribution_types"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 7,
+  "url": "https://sdad.omeka.net/api/contribution_type_elements/7",
+  "prompt": "Date Created",
+  "order": 5,
+  "long_text": false,
+  "element": {
+   "id": 60,
+   "url": "https://sdad.omeka.net/api/elements/60",
+   "resource": "elements"
+  },
+  "type": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/contribution_types/3",
+   "resource": "contribution_types"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 8,
+  "url": "https://sdad.omeka.net/api/contribution_type_elements/8",
+  "prompt": "Description",
+  "order": 6,
+  "long_text": false,
+  "element": {
+   "id": 41,
+   "url": "https://sdad.omeka.net/api/elements/41",
+   "resource": "elements"
+  },
+  "type": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/contribution_types/3",
+   "resource": "contribution_types"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 10,
+  "url": "https://sdad.omeka.net/api/contribution_type_elements/10",
+  "prompt": "Source",
+  "order": 8,
+  "long_text": false,
+  "element": {
+   "id": 48,
+   "url": "https://sdad.omeka.net/api/elements/48",
+   "resource": "elements"
+  },
+  "type": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/contribution_types/3",
+   "resource": "contribution_types"
+  },
+  "extended_resources": []
+ },
+ {
+  "id": 11,
+  "url": "https://sdad.omeka.net/api/contribution_type_elements/11",
+  "prompt": "Rights Holder",
+  "order": 9,
+  "long_text": false,
+  "element": {
+   "id": 95,
+   "url": "https://sdad.omeka.net/api/elements/95",
+   "resource": "elements"
+  },
+  "type": {
+   "id": 3,
+   "url": "https://sdad.omeka.net/api/contribution_types/3",
+   "resource": "contribution_types"
+  },
+  "extended_resources": []
+ }
+]

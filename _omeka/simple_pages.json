@@ -1,0 +1,316 @@
+[
+ {
+  "id": 1,
+  "url": "https://sdad.omeka.net/api/simple_pages/1",
+  "is_published": true,
+  "title": "About",
+  "slug": "about",
+  "text": "<p>The Sdad initiative is an ongoing collaboration between Professor Andrew J. May (School of Historical &amp; Philosophical Studies, The University of Melbourne, Australia) and scholars and practitioners in Meghalaya and elsewhere to share research data and build a repository of archives, stories and images exploring the history and heritage of the Khasi Hills.</p>\n<p><strong>Digital Shillong </strong></p>\n<p>The Digital Shillong project is funded through a Unnati Research Collaboration Grant, administered by the Australia India Institute and funded by the Australian Government Department of Education.</p>\n<p>The Digital Shillong project is a collaboration between a group of researchers located in Shillong and Australia. We are a group of historians, artists, archivists, urban heritage professionals and data scientists. What we have in common is a shared interest in the way that communities narrate, preserve and remember their histories.</p>\n<p>Project Team</p>\n<ul><li>Professor Andrew J. May (University of Melbourne, Australia)</li>\n<li>Professor Desmond Kharmawphlang (North-Eastern Hill University, Shillong, India)</li>\n<li>Dr Madeline Tham, convenor of the Meghalaya Chapter of INTACH (Indian National Trust for Art and Cultural Heritage)</li>\n<li>Nathaniel Majaw (North-East India Audio-Visual Archive)</li>\n<li>Tarun Bhartiya</li>\n<li>Dr Mitchell Harrop (The University of Melbourne)</li>\n<li>Dr Henry Reese (The University of Melbourne)</li>\n</ul><p></p>",
+  "updated": "2023-12-30T01:24:27+00:00",
+  "inserted": "2021-05-27T03:27:56+00:00",
+  "order": 0,
+  "template": "",
+  "use_tiny_mce": true,
+  "modified_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "created_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "parent": null,
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=SimplePagesPage&record_id=1"
+   }
+  }
+ },
+ {
+  "id": 2,
+  "url": "https://sdad.omeka.net/api/simple_pages/2",
+  "is_published": true,
+  "title": "Endangered Archives Project",
+  "slug": "bleap1238",
+  "text": "<p>British Library Endangered Archive Project</p>\n<p><strong><em><u>Endangered Archives Projek</u></em></strong></p>\n<p><strong><em>Ka jinglum jingtip kyrpang bad pynneh pynsah ia ka kolshor khana pateng jong ka Ri Khasi bad Jaintia</em></strong></p>\n<p><strong>Ka mut aiu kane ka projek?</strong></p>\n<p>Ka jingthmu ka long kumno ban buh kopi (da kaba shon dur digital) ïa ka kolshor bad ki dulir ne jingthoh kiba pynshong nongrim ïa ki jingjia ba mynshuwa (historial materials) kiba long trai da ki shimet ne ki seng. Ïa ki jingthoh digital yn pynneh pynsah da ka British Library (London), da ka Skul Bah NEHU (North-Eastern Hill University Shillong) bad ka Skul Bah (University) jong ka Melbourne (Australia), ïa kiba lah ban ioh lyngba ka internet (online) da kiba kwah tip shaphang ki jingthoh sah kynmaw ïa ki jingjia ter ter bad kolshor jong ka phang shatei lam mihngi. Ka jing lum lang kyrpang ia kine ki jingthoh, ban pynneh pynsah bad ban ïa sam ïa ki, lem bad ka jingiasnoh kti jong ka ïing jong phi, ka im lang sah lang ne seng, kan iarap ban kyntiew ïaka jingtip bad ñiewkor ïa ka kolshor bad khana pateng jong ka phang shatei lam mih ngi.</p>\n<h3>Kiba kumno ki jingthoh ngi donkam?</h3>\n<p>Ki jingthoh kiba la pynmih kot ha kano kano ka jait ktien, kynthup ïa ki dur, ki shithi, ki kot khubor, ki kot lyngkdop, ki kot buh jingkynmaw, ki kot shimet, ki kot ki bym kham don shuh, ki khana pateng ka long ïing bad kino kino ki jingthoh sakhi ne ki kot buh sah kynmaw kiba iadei bad ka jingthmu.</p>\n<h3>Kaei kaba nga hap ban leh?</h3>\n<p>Ki nongwad jingtip jong ka NEHU kin wan ïa kynduh ban ïa kren bad phi shaphang ki jingthoh kiba phi kwah ban ai na ka bynta ka jingthmu. Ngi lah ban wanrah ïa ki kor sha ïing jong phi lada phi kwah ban shna kopi khnang ban pynneh pynsah ïa ki, lada kam biang ïa phi ngi lah ruh ban rah ïa ki jingthoh ban shon dur ha NEHU. Ngin kylli jing kylli ruh ïaphi shaphang ki jingthoh ban ïarap ïa ngi ban kham sngewthuh shaphang jong ki. Ynda dep ki nongwad jingtip ban shon kopi ïa ki jingthoh jongphi, ngin ai kopi (ba la shon lane ha ka CD ne Memory stick). Lada phi kwah phi lah ban ai sngewbha ïa ki jingthoh jong phi ban buh bha da ka Library jong ka NEHU hynrei phim da donkam ban leh ïa kata. Ngin kmen ruh ban ioh ïa ki jingthoh kiba bha.</p>\n<h3><u>Mano ba bei tyngka </u>ï<u>a kane ka projek?</u></h3>\n<p>Ïa kane ka projek la pyniaid da ka British Library Endangered Archives Programme, la kyrshan ruh da ka Arcadia Fund, ka jingiarap bai seng leh isynei jong ka Lisbet Rausing bad Peter Baldwin. Ngi la pyndonkam ia ka bai seng ha kaba thied ia ki kor ban shondur (digitise) ïa ki jingthoh, bad ban kyrshan ia ki nong shondur ha NEHU.</p>\n<p>The website will shortly include materials digitised through a pilot grant from the British Library Endangered Archives Program EAP1238.</p>\n<p>Project Team</p>\n<ul><li>Professor Andrew J. May (University of Melbourne, Australia)</li>\n<li>Professor Desmond Kharmawphlang (North-Eastern Hill University, Shillong, India)</li>\n<li>Conrad Syiem</li>\n<li>Dr Natalie Diengdoh</li>\n<li>Tarun Bhartiya</li>\n<li>Wanphrang Diengdoh</li>\n<li>Helen Morgan</li>\n</ul><p>This project is administered by the British Library and supported by Arcadia, a charitable fund of Lisbet Rausing and Peter Baldwin.</p>",
+  "updated": "2023-12-30T01:30:02+00:00",
+  "inserted": "2021-10-29T02:51:54+00:00",
+  "order": 0,
+  "template": "",
+  "use_tiny_mce": true,
+  "modified_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "created_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "parent": null,
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=SimplePagesPage&record_id=2"
+   }
+  }
+ },
+ {
+  "id": 3,
+  "url": "https://sdad.omeka.net/api/simple_pages/3",
+  "is_published": true,
+  "title": "Digital Shillong",
+  "slug": "shillong",
+  "text": "<p style=\"font-size:22px;line-height:1.6;\">We're building an online urban encyclopaedia and map of Shillong, and we are collecting stories and memories to add to our collaborative digital heritage database. Your impressions of the city are important, and every detail matters!</p>\n<ul style=\"font-size:22px;line-height:1.6;\"><li>Do you have a <strong>story, photo, </strong>or<strong> short clip </strong>about the history of Shillong's buildings, places or natural environment to add to our map?</li>\n<li>Do you have a special <strong>memory</strong> of an old or demolished place?</li>\n<li>Who are the <strong>different communities</strong> that contribute to Shillong's <strong>diverse identity</strong>?</li>\n</ul><h2 style=\"text-align:center;\"><a href=\"https://melbourneuni.au1.qualtrics.com/jfe/form/SV_85GW3s7AFnbWtHE\" target=\"_blank\" rel=\"noreferrer noopener\">Make a contribution</a></h2>\n<p style=\"font-size:22px;line-height:1.6;\">By sharing a memory, story, anecdote or image about a place in Shillong, you are helping to build a shared community resource that will help preserve the history, heritage and culture of the city.</p>\n<p style=\"font-size:22px;line-height:1.6;\">Your stories are important! Like the rivers and streams that flow through the city, Shillong is a dynamic place where different currents of history flow together and overlap. We want to preserve the stories of the city in all of their complexity.</p>\n<p style=\"font-size:22px;line-height:1.6;\"><strong><span style=\"font-weight:400;\">If you would like to look at the existing work for inspiration or to review, you can <a href=\"https://sdad.omeka.net/collections/show/22\" target=\"_blank\" rel=\"noreferrer noopener\">Browse Other Community Contributions</a> or </span><span style=\"font-weight:400;\"><a href=\"items\" target=\"_blank\" rel=\"noreferrer noopener\">Browse All Entries</a>.</span></strong></p>",
+  "updated": "2023-11-20T03:59:02+00:00",
+  "inserted": "2023-08-04T00:08:54+00:00",
+  "order": 0,
+  "template": "",
+  "use_tiny_mce": true,
+  "modified_by_user": {
+   "id": 83982,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/83982"
+  },
+  "created_by_user": {
+   "id": 83982,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/83982"
+  },
+  "parent": null,
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=SimplePagesPage&record_id=3"
+   }
+  }
+ },
+ {
+  "id": 4,
+  "url": "https://sdad.omeka.net/api/simple_pages/4",
+  "is_published": true,
+  "title": "Browse existing places",
+  "slug": "places",
+  "text": "<p><a href=\"/collections/show/20\">Browse or search collection</a></p>\n<p>Selected routes and places:</p>\n<ul><li><a href=\"/items/show/230\">Bishop Cotton's Road</a>\n<ul><li><a href=\"/items/show/231\">Alice Cot</a></li>\n<li><a href=\"/items/show/232\">Basing House</a></li>\n<li><a href=\"/items/show/242\">Oak Cottage</a></li>\n</ul></li>\n<li><a href=\"/items/show/224\">Bivar Road</a>\n<ul><li><a href=\"/items/show/225\">Beauchamp Lodge</a></li>\n<li><a href=\"/items/show/227\">Kelsall Lodge</a></li>\n<li><a href=\"/items/show/229\">Loch Les</a></li>\n<li><a href=\"/items/show/234\">Morren</a></li>\n<li><a href=\"/items/show/235\">Nellie Ville</a></li>\n<li><a href=\"/items/show/236\">Primrose Cottage</a></li>\n<li><a href=\"/items/show/237\">Rabanscroft</a></li>\n<li><a href=\"/items/show/238\">Rose Cottage</a></li>\n<li><a href=\"/items/show/239\">Taragarh</a></li>\n<li><a href=\"/items/show/240\">The Nest</a></li>\n<li><a href=\"/items/show/241\">The Shrubberies</a></li>\n<li><a href=\"/items/show/243\">Stream Ville</a></li>\n</ul></li>\n<li><a href=\"/items/show/279\">Northbrook Road</a></li>\n<li><a href=\"/items/show/280\">Temple Road</a></li>\n<li><a href=\"/items/show/281\">Stores Road</a></li>\n<li><a href=\"/items/show/282\">Jowal Road</a></li>\n<li><a href=\"/items/show/283\">Trevor's Lane</a></li>\n<li><a href=\"/items/show/284\">Crinoline Falls Road</a></li>\n<li><a href=\"/items/show/285\">Level Road</a></li>\n<li><a href=\"/items/show/286\">Bonnie Brae</a></li>\n<li><a href=\"/items/show/287\">Keatinge Road</a></li>\n<li><a href=\"/items/show/288\">Laban</a>\n<ul><li><a href=\"https://sdad.omeka.net/items/show/298\">Cricket View</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/299\">Mable Bowers</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/300\">Senge Villa</a></li>\n</ul></li>\n<li><a href=\"/items/show/289\">West of Laben</a>\n<ul><li><a href=\"https://sdad.omeka.net/items/show/302\">Dahlia Cottage</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/301\">Dunoon</a></li>\n</ul></li>\n<li><a href=\"/items/show/290\">Kelsall Road</a>\n<ul><li><a href=\"https://sdad.omeka.net/items/show/318\">Woodbine Cottage</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/317\">The Retreat</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/316\">Strawberry Hill</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/315\">Rosewood</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/314\">Mansfield</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/313\">Lucky Cottage</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/312\">La Beau Cage</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/311\">Lakreka</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/310\">Hope House</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/309\">Garrowblagh</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/308\">Foornori</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/307\">Deka Chang</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/306\">Cowley Castle</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/305\">Belleview, No. 1</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/304\">Bellavista</a></li>\n<li><a href=\"https://sdad.omeka.net/items/show/303\">Roseneath</a></li>\n</ul></li>\n<li><a href=\"/items/show/291\">Cantonments</a></li>\n<li><a href=\"/items/show/292\">Jail road</a></li>\n</ul><p>List of Thacker's Indian Directory pages:</p>\n<ul><li><a href=\"/items/show/244\"> 1865</a></li>\n<li><a href=\"/items/show/245\">1866</a></li>\n<li><a href=\"/items/show/246\">1867</a></li>\n<li><a href=\"/items/show/247\">1868</a></li>\n<li><a href=\"/items/show/248\">1869</a></li>\n<li><a href=\"/items/show/249\">1870</a></li>\n<li><a href=\"/items/show/250\">1871</a></li>\n<li><a href=\"/items/show/251\">1872</a></li>\n<li><a href=\"/items/show/252\">1873</a></li>\n<li><a href=\"/items/show/253\">1874</a></li>\n<li><a href=\"/items/show/254\">1875</a></li>\n<li><a href=\"/items/show/255\">1876</a></li>\n<li><a href=\"/items/show/256\">1877</a></li>\n<li><a href=\"/items/show/257\">1878</a></li>\n<li><a href=\"/items/show/258\">1879</a></li>\n<li><a href=\"/items/show/259\">1880</a></li>\n<li><a href=\"/items/show/260\">1881</a></li>\n<li><a href=\"/items/show/261\">1882</a></li>\n<li><a href=\"/items/show/262\">1883</a></li>\n<li><a href=\"/items/show/263\">1884</a></li>\n<li><a href=\"/items/show/264\">1885</a></li>\n<li><a href=\"/items/show/265\">1886</a></li>\n<li><a href=\"/items/show/266\">1887</a></li>\n<li><a href=\"/items/show/267\">1888</a></li>\n<li><a href=\"/items/show/268\">1889</a></li>\n<li><a href=\"/items/show/269\">1890</a></li>\n<li><a href=\"/items/show/270\">1891</a></li>\n<li><a href=\"/items/show/271\">1892</a></li>\n<li><a href=\"/items/show/272\">1893</a></li>\n<li><a href=\"/items/show/273\">1894</a></li>\n<li><a href=\"/items/show/274\">1895</a></li>\n<li><a href=\"/items/show/275\">1896</a></li>\n<li><a href=\"/items/show/276\">1897</a></li>\n<li><a href=\"/items/show/226\">1898</a></li>\n<li><a href=\"/items/show/228\">1899</a></li>\n<li><a href=\"/items/show/233\">1900</a></li>\n<li><a href=\"/items/show/277\"> 1901</a></li>\n<li><a href=\"/items/show/278\">1902</a></li>\n</ul><p>Historical maps:</p>\n<ul><li><a href=\"https://sdad.omeka.net/items/show/297\">1880 Sketch Map of Shillong</a></li>\n<li><a href=\"/items/show/665\">Shillong Guide Map 1925</a></li>\n</ul><p>Megaliths:</p>\n<ul><li>Coming soon!</li>\n</ul><p><a href=\"/collections/show/20\">Browse collection</a></p>",
+  "updated": "2023-11-03T00:44:06+00:00",
+  "inserted": "2023-09-06T05:16:22+00:00",
+  "order": 0,
+  "template": "",
+  "use_tiny_mce": true,
+  "modified_by_user": {
+   "id": 83982,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/83982"
+  },
+  "created_by_user": {
+   "id": 83982,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/83982"
+  },
+  "parent": {
+   "id": 3,
+   "resource": "simple_pages",
+   "url": "https://sdad.omeka.net/api/simple_pages/3"
+  },
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=SimplePagesPage&record_id=4"
+   }
+  }
+ },
+ {
+  "id": 7,
+  "url": "https://sdad.omeka.net/api/simple_pages/7",
+  "is_published": true,
+  "title": "Editorial Policy",
+  "slug": "editorial-policy",
+  "text": "<p><em><code></code></em>We are committed to providing accurate and engaging information about the history of Shillong through crowd-sourced and academic contributions. This editorial policy outlines the guidelines and standards for the content contributed by our community.</p>\n<h2>Editorial Collective</h2>\n<p>All contributions to Digital Shillong will be assessed by the editorial collective committee. The editorial collective is a collaborative group of scholars based at several different institutions. Any contribution that is selected to be a part of the website will be done so in accordance with the policies of our host institutions and the principles outlined here. You can find out more about the host institutions in the ‘<a href=\"about\">About Us</a>’ sections.</p>\n<h2>Contributor Guidelines</h2>\n<p>We are interested in contributions about all aspects of Shillong’s history, heritage and cultures. Personal stories and anecdotes are encouraged, but they should be clearly identified as such and not presented as historical facts.</p>\n<p>We are looking for content that is original, authentic and/or appropriately attributed. If you provide any third-party content (for example, a quote or image from a published book, a recording of a popular song, an artwork) please include proper attribution or permissions information. This will help us to identify the origin and accuracy of the source and include such information on the website for everyone to see.</p>\n<p>Contributors must not submit content that violates copyright or intellectual property rights.</p>\n<p>Offensive, illegal, discriminatory, or inappropriate content will not be accepted.</p>\n<p>All contributors will be acknowledged and credited for their submissions, unless they indicate they want to remain anonymous.</p>\n<p>In submitting content to the Digital Shillong website, you agree not to deliberately provide false or misleading information, or to post on behalf of someone other than yourself without their full permission.</p>\n<p>Please be aware that material submitted to this website may be available publically. If you have any concerns about privacy, please contact the editorial collective.</p>\n<p>We reserve the right to refuse or take down any post that violates the spirit of these guidelines.</p>\n<h2>Content Selection and Review</h2>\n<p>All submissions go through a review process by our editorial collective. The editors will evaluate submitted content for accuracy, relevance, suitability to the project, and overall quality. Submissions that do not meet our standards may be edited for clarity or simply not added to the website. Please be aware that your contribution will not automatically feature on the website. All decisions by the editorial collective are final.</p>\n<p>We will aim to assess all submissions within a reasonable time. Please be aware that the Editors are often working on this website on a voluntary basis and that replies may take several business days.</p>\n<p>Contributors are encouraged to provide accurate and verifiable information. The editorial team may fact-check submissions, and may contact contributors in search of sources and/or further information where necessary. Contributors will be notified if and when their submissions go live on the website.</p>\n<p>Please be aware that this project is an ongoing collaboration and our research priorities are subject to change and grow over time. We cannot accept all contributions. If your submission does not appear on the website, this does not mean that your contribution is not valuable or important! Relevant material may be used in a future iteration of this website.</p>\n<h2>Editorial principles</h2>\n<p>We are guided by principles of inclusivity, accessibility, discoverability, responsiveness, ethics, and collaboration.</p>\n<p>The nature of crowdsourcing is such that we may receive the same or similar information from multiple contributors. As editors we will make all reasonable efforts to reconcile, merge, curate and present content in a way that reflects the aims of the Digital Shillong project.</p>\n<p>Please be aware that your contribution may be used, in whole or in part, as part of a broader curated resource on the website. In curating this crowdsourced historical database, we aim to strike a balance between the diversity of the voices of our contributors, and the need to create a concise and user-friendly online resource.</p>\n<p>This website is not intended to stand as the definitive history of Shillong. We encourage interested users to conduct their own research into the history of Shillong.</p>\n<p>We are committed to inclusivity and diversity. We prioritise sourcing contributions that reflect the city's diverse multicultural history and give space for underrepresented voices.</p>\n<p>Please be aware that disagreements and multiple interpretations are possible regarding historical material. Historical interpretations can be contested and controversial. Talking through these issues and their implications is part of the review process.</p>\n<p>Please be aware that some of the material hosted on this website may contain terms that reflect the views of people from a different historical period. These views may not be considered appropriate today. All information is provided in a historical context. Any views expressed in the contributions to this website are not necessarily the views of the editorial collective. <br />The editorial team reserves the right to make final decisions on content selection, editing, and publication.</p>\n<h2>Takedown requests</h2>\n<p>We are guided by the National and State Libraries Australia (NSLA) position statement on requests to take down content from our site. The NSLA position statement expresses commitment to freedom of expression and universal access to information. It recognises that there may be occasions when material made available online breaches copyright or other relevant law, or contains information that is culturally sensitive. If you find material on our site which you believe infringes your rights, or, for example, contravenes privacy law, is defamatory, or in breach of copyright, you may submit a takedown request <a href=\"contact\">contact us</a>. We will take whatever action we deem appropriate.</p>\n<h2>In conclusion</h2>\n<p>Please be aware that the Digital Shillong website may not remain accessible indefinitely in its current form. We reserve the right to transfer responsibility for the website to a respected archive or collecting institution in future. This editorial policy may be updated as needed without notice. By adhering to this editorial policy, Digital Shillong aims to create a valuable resource for the history of the city through the collective efforts of our community. If you have any questions or concerns about these editorial guidelines or the Digital Shillong project more broadly, please feel free to <a href=\"contact\">Contact Us</a>.</p>",
+  "updated": "2023-11-18T07:34:53+00:00",
+  "inserted": "2023-10-11T06:57:39+00:00",
+  "order": 0,
+  "template": "",
+  "use_tiny_mce": true,
+  "modified_by_user": {
+   "id": 83982,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/83982"
+  },
+  "created_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "parent": null,
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=SimplePagesPage&record_id=7"
+   }
+  }
+ },
+ {
+  "id": 8,
+  "url": "https://sdad.omeka.net/api/simple_pages/8",
+  "is_published": true,
+  "title": "Browse Community Contributions",
+  "slug": "browse-community-contributions",
+  "text": "",
+  "updated": "2023-10-17T00:51:23+00:00",
+  "inserted": "2023-10-17T00:51:03+00:00",
+  "order": 0,
+  "template": "",
+  "use_tiny_mce": false,
+  "modified_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "created_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "parent": null,
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=SimplePagesPage&record_id=8"
+   }
+  }
+ },
+ {
+  "id": 9,
+  "url": "https://sdad.omeka.net/api/simple_pages/9",
+  "is_published": true,
+  "title": "Content Warning",
+  "slug": "content-warning",
+  "text": "<p>Some of the items in this website represent outdated depictions of peoples and cultures in the past, including language or attitudes which are clearly offensive to modern sensibilities and may be upsetting for some users.</p>\n<p>We acknowledge that colonial-era archives and their record-keeping systems, while including important cultural material of interest in the present, are inherently biased.</p>\n<p>We do not condone such material but include it as a historical resource which provides evidence of the past in its various forms and attitudes.</p>",
+  "updated": "2023-11-02T03:45:22+00:00",
+  "inserted": "2023-11-01T14:55:12+00:00",
+  "order": 0,
+  "template": "",
+  "use_tiny_mce": true,
+  "modified_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "created_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "parent": null,
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=SimplePagesPage&record_id=9"
+   }
+  }
+ },
+ {
+  "id": 10,
+  "url": "https://sdad.omeka.net/api/simple_pages/10",
+  "is_published": true,
+  "title": "Noh Synñiang Lem",
+  "slug": "shillong_khasi",
+  "text": "<p style=\"font-size:22px;line-height:1.6;\">Kane kan dei ka thup jingtip jong ki jaka sor (Shillong) (lane ka Urban Encyclopaedia) bad ka map ka ban don online. Ngin ïa lum lang ki khana bad ki jing kynmaw ban kynshew sha kane ka synnñiang jingtip digital. Ki jingshem jong phi ki long kiba don kam bad ki lkhit—ki Ikhai baroh.</p>\n<ul style=\"font-size:22px;line-height:1.6;\"><li>Hato phi don i khana, i dur, ne i video ba lyngkot shaphang ki jingtei ne ka mariang ha ki por barim jong ka sor Shillong?</li>\n<li>Lehse phi don i jingkynmaw ba kyrpang shaphang kano kano ka ïing ne jaka ba la shah pynpra ne lah kylla?</li>\n<li>Kiei kita ki jaidbynriew kiba la pyn wandur lem ïa ka Shillong?</li>\n</ul><p style=\"font-size:22px;line-height:1.6;\"><b><a href=\"https://protect-au.mimecast.com/s/vDHDCZYMPyCM2EAK1fzprPl?domain=melbourneuni.au1.qualtrics.com\" title=\"https://protect-au.mimecast.com/s/vDHDCZYMPyCM2EAK1fzprPl?domain=melbourneuni.au1.qualtrics.com\">Noh Synñiang Lem</a></b></p>\n<p style=\"font-size:22px;line-height:1.6;\">Da kaba phi sam lem ïa ita i khana ne jingjia ne i dur shaphang ka Shillong, phin ïarap ban tei ïa kane ka jinglum jong ka shnong ka thaw bad ban buh sah jingkynmaw shirta ïa ka mynnor bad ki riti dustur jong kane ka sor.</p>\n<p style=\"font-size:22px;line-height:1.6;\">Kum ki wah rit-wah duid ba tuid ha kylleng ka Shillong, kane ka sor jong ngi ka long ka jaka ba tuid bun bah ki khanatang, ki khanapateng, ki ba tuid bad tyllun kawei halor kawei pat bad ki ai ïa kane ka sor jong ngi ïa la ka jingithuh-ithaw. Ngi thmu ban pynneh-pynsah ïa kine ki khana jong ka sor ha ki jing kyllaiñ jong ki baroh.</p>\n<p style=\"font-size:22px;line-height:1.6;\">Lada phi kwah ban peit ïa ki synñiang ba la dep ai kiwei ban ïoh mynsiem lane ban ai jingmut lem, phi lah ban \"<a href=\"https://protect-au.mimecast.com/s/XOGqC1WZKqhp51xJrFGWNbr?domain=sdad.omeka.net\" title=\"https://protect-au.mimecast.com/s/XOGqC1WZKqhp51xJrFGWNbr?domain=sdad.omeka.net\">Khmih ïa ki Synñiang</a>\" lane \"<a href=\"https://protect-au.mimecast.com/s/INmcC2xZLrckOvW5LfBONPd?domain=sdad.omeka.net\" title=\"https://protect-au.mimecast.com/s/INmcC2xZLrckOvW5LfBONPd?domain=sdad.omeka.net\">Khmih sa kiwei</a>\"</p>",
+  "updated": "2023-11-21T22:52:57+00:00",
+  "inserted": "2023-11-20T23:37:41+00:00",
+  "order": 0,
+  "template": "",
+  "use_tiny_mce": true,
+  "modified_by_user": {
+   "id": 83982,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/83982"
+  },
+  "created_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "parent": null,
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=SimplePagesPage&record_id=10"
+   }
+  }
+ },
+ {
+  "id": 11,
+  "url": "https://sdad.omeka.net/api/simple_pages/11",
+  "is_published": true,
+  "title": "Browse by Entry Type",
+  "slug": "category",
+  "text": "<p><a href=\"https://sdad.omeka.net/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=and&amp;advanced%5B0%5D%5Belement_id%5D=&amp;advanced%5B0%5D%5Btype%5D=&amp;advanced%5B0%5D%5Bterms%5D=&amp;range=&amp;collection=&amp;type=31&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-mapped=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=10&amp;exhibit=&amp;contributed=&amp;submit_search=Search+for+items\" target=\"_blank\" rel=\"noreferrer noopener\">Church, Temple, Mosque</a></p>\n<p><a href=\"https://sdad.omeka.net/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=and&amp;advanced%5B0%5D%5Belement_id%5D=&amp;advanced%5B0%5D%5Btype%5D=&amp;advanced%5B0%5D%5Bterms%5D=&amp;range=&amp;collection=&amp;type=81&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-mapped=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=10&amp;exhibit=&amp;contributed=&amp;submit_search=Search+for+items\" target=\"_blank\" rel=\"noreferrer noopener\">Cinema</a></p>\n<p><a href=\"https://sdad.omeka.net/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=and&amp;advanced%5B0%5D%5Belement_id%5D=&amp;advanced%5B0%5D%5Btype%5D=&amp;advanced%5B0%5D%5Bterms%5D=&amp;range=&amp;collection=&amp;type=53&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-mapped=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=10&amp;exhibit=&amp;contributed=&amp;submit_search=Search+for+items\" target=\"_blank\" rel=\"noreferrer noopener\">Club</a></p>\n<p><a href=\"https://sdad.omeka.net/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=and&amp;advanced%5B0%5D%5Belement_id%5D=&amp;advanced%5B0%5D%5Btype%5D=&amp;advanced%5B0%5D%5Bterms%5D=&amp;range=&amp;collection=&amp;type=62&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-mapped=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=10&amp;exhibit=&amp;contributed=&amp;submit_search=Search+for+items\" target=\"_blank\" rel=\"noreferrer noopener\">Farm, Orchard, Agricultural Station</a></p>\n<p><a href=\"https://sdad.omeka.net/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=and&amp;advanced%5B0%5D%5Belement_id%5D=&amp;advanced%5B0%5D%5Btype%5D=&amp;advanced%5B0%5D%5Bterms%5D=&amp;range=&amp;collection=&amp;type=69&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-mapped=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=10&amp;exhibit=&amp;contributed=&amp;submit_search=Search+for+items\" target=\"_blank\" rel=\"noreferrer noopener\">Hotel, Accommodation, Guest House</a></p>\n<p><a href=\"https://sdad.omeka.net/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=and&amp;advanced%5B0%5D%5Belement_id%5D=&amp;advanced%5B0%5D%5Btype%5D=&amp;advanced%5B0%5D%5Bterms%5D=&amp;range=&amp;collection=&amp;type=33&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-mapped=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=10&amp;exhibit=&amp;contributed=&amp;submit_search=Search+for+items&amp;sort_field=Dublin+Core%2CTitle\" target=\"_blank\" rel=\"noreferrer noopener\">House, Private Dwelling</a></p>\n<p><a href=\"https://sdad.omeka.net/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=and&amp;advanced%5B0%5D%5Belement_id%5D=&amp;advanced%5B0%5D%5Btype%5D=&amp;advanced%5B0%5D%5Bterms%5D=&amp;range=&amp;collection=&amp;type=35&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-mapped=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=10&amp;exhibit=&amp;contributed=&amp;submit_search=Search+for+items\" target=\"_blank\" rel=\"noreferrer noopener\">Megalith, Mawbynna</a></p>\n<p><a href=\"https://sdad.omeka.net/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=and&amp;advanced%5B0%5D%5Belement_id%5D=&amp;advanced%5B0%5D%5Btype%5D=&amp;advanced%5B0%5D%5Bterms%5D=&amp;range=&amp;collection=&amp;type=42&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-mapped=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=10&amp;exhibit=&amp;contributed=&amp;submit_search=Search+for+items\" target=\"_blank\" rel=\"noreferrer noopener\">Ride, Bridle Path</a></p>\n<p><a href=\"https://sdad.omeka.net/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=and&amp;advanced%5B0%5D%5Belement_id%5D=&amp;advanced%5B0%5D%5Btype%5D=&amp;advanced%5B0%5D%5Bterms%5D=&amp;range=&amp;collection=&amp;type=38&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-mapped=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=10&amp;exhibit=&amp;contributed=&amp;submit_search=Search+for+items\" target=\"_blank\" rel=\"noreferrer noopener\">Road, Street, Path, Lane</a></p>\n<p><a href=\"https://sdad.omeka.net/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=and&amp;advanced%5B0%5D%5Belement_id%5D=&amp;advanced%5B0%5D%5Btype%5D=&amp;advanced%5B0%5D%5Bterms%5D=&amp;range=&amp;collection=&amp;type=36&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-mapped=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=10&amp;exhibit=&amp;contributed=&amp;submit_search=Search+for+items\" target=\"_blank\" rel=\"noreferrer noopener\">School or College</a></p>\n<p><a href=\"https://sdad.omeka.net/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=and&amp;advanced%5B0%5D%5Belement_id%5D=&amp;advanced%5B0%5D%5Btype%5D=&amp;advanced%5B0%5D%5Bterms%5D=&amp;range=&amp;collection=&amp;type=70&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-mapped=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=10&amp;exhibit=&amp;contributed=&amp;submit_search=Search+for+items\" target=\"_blank\" rel=\"noreferrer noopener\">Sports Ground, Course, Pavilion</a></p>\n<p><a href=\"https://sdad.omeka.net/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=and&amp;advanced%5B0%5D%5Belement_id%5D=&amp;advanced%5B0%5D%5Btype%5D=&amp;advanced%5B0%5D%5Bterms%5D=&amp;range=&amp;collection=&amp;type=39&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-mapped=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=10&amp;exhibit=&amp;contributed=&amp;submit_search=Search+for+items\" target=\"_blank\" rel=\"noreferrer noopener\">Waterfall</a></p>",
+  "updated": "2023-11-29T06:32:27+00:00",
+  "inserted": "2023-11-29T02:32:45+00:00",
+  "order": 0,
+  "template": "",
+  "use_tiny_mce": true,
+  "modified_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "created_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "parent": null,
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=SimplePagesPage&record_id=11"
+   }
+  }
+ },
+ {
+  "id": 12,
+  "url": "https://sdad.omeka.net/api/simple_pages/12",
+  "is_published": true,
+  "title": "British Library Endangered Archive Project",
+  "slug": "bleap",
+  "text": "<p>British Library Endangered Archive Project</p>\n<p><strong><em><u>Endangered Archives Projek</u></em></strong></p>\n<p><strong><em>Ka jinglum jingtip kyrpang bad pynneh pynsah ia ka kolshor khana pateng jong ka Ri Khasi bad Jaintia</em></strong></p>\n<p><strong>Ka mut aiu kane ka projek?</strong></p>\n<p>Ka jingthmu ka long kumno ban buh kopi (da kaba shon dur digital) ïa ka kolshor bad ki dulir ne jingthoh kiba pynshong nongrim ïa ki jingjia ba mynshuwa (historial materials) kiba long trai da ki shimet ne ki seng. Ïa ki jingthoh digital yn pynneh pynsah da ka British Library (London), da ka Skul Bah NEHU (North-Eastern Hill University Shillong) bad ka Skul Bah (University) jong ka Melbourne (Australia), ïa kiba lah ban ioh lyngba ka internet (online) da kiba kwah tip shaphang ki jingthoh sah kynmaw ïa ki jingjia ter ter bad kolshor jong ka phang shatei lam mihngi. Ka jing lum lang kyrpang ia kine ki jingthoh, ban pynneh pynsah bad ban ïa sam ïa ki, lem bad ka jingiasnoh kti jong ka ïing jong phi, ka im lang sah lang ne seng, kan iarap ban kyntiew ïaka jingtip bad ñiewkor ïa ka kolshor bad khana pateng jong ka phang shatei lam mih ngi.</p>\n<h3>Kiba kumno ki jingthoh ngi donkam?</h3>\n<p>Ki jingthoh kiba la pynmih kot ha kano kano ka jait ktien, kynthup ïa ki dur, ki shithi, ki kot khubor, ki kot lyngkdop, ki kot buh jingkynmaw, ki kot shimet, ki kot ki bym kham don shuh, ki khana pateng ka long ïing bad kino kino ki jingthoh sakhi ne ki kot buh sah kynmaw kiba iadei bad ka jingthmu.</p>\n<h3>Kaei kaba nga hap ban leh?</h3>\n<p>Ki nongwad jingtip jong ka NEHU kin wan ïa kynduh ban ïa kren bad phi shaphang ki jingthoh kiba phi kwah ban ai na ka bynta ka jingthmu. Ngi lah ban wanrah ïa ki kor sha ïing jong phi lada phi kwah ban shna kopi khnang ban pynneh pynsah ïa ki, lada kam biang ïa phi ngi lah ruh ban rah ïa ki jingthoh ban shon dur ha NEHU. Ngin kylli jing kylli ruh ïaphi shaphang ki jingthoh ban ïarap ïa ngi ban kham sngewthuh shaphang jong ki. Ynda dep ki nongwad jingtip ban shon kopi ïa ki jingthoh jongphi, ngin ai kopi (ba la shon lane ha ka CD ne Memory stick). Lada phi kwah phi lah ban ai sngewbha ïa ki jingthoh jong phi ban buh bha da ka Library jong ka NEHU hynrei phim da donkam ban leh ïa kata. Ngin kmen ruh ban ioh ïa ki jingthoh kiba bha.</p>\n<h3><u>Mano ba bei tyngka </u>ï<u>a kane ka projek?</u></h3>\n<p>Ïa kane ka projek la pyniaid da ka British Library Endangered Archives Programme, la kyrshan ruh da ka Arcadia Fund, ka jingiarap bai seng leh isynei jong ka Lisbet Rausing bad Peter Baldwin. Ngi la pyndonkam ia ka bai seng ha kaba thied ia ki kor ban shondur (digitise) ïa ki jingthoh, bad ban kyrshan ia ki nong shondur ha NEHU.</p>\n<p>The website will shortly include materials digitised through a pilot grant from the British Library Endangered Archives Program EAP1238.</p>\n<p>Project Team</p>\n<ul><li>Professor Andrew J. May (University of Melbourne, Australia)</li>\n<li>Professor Desmond Kharmawphlang (North-Eastern Hill University, Shillong, India)</li>\n<li>Conrad Syiem</li>\n<li>Dr Natalie Diengdoh</li>\n<li>Tarun Bhartiya</li>\n<li>Wanphrang Diengdoh</li>\n<li>Helen Morgan</li>\n</ul><p>This project is administered by the British Library and supported by Arcadia, a charitable fund of Lisbet Rausing and Peter Baldwin.</p>",
+  "updated": "2023-12-30T01:28:44+00:00",
+  "inserted": "2023-12-30T01:28:44+00:00",
+  "order": 0,
+  "template": "",
+  "use_tiny_mce": true,
+  "modified_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "created_by_user": {
+   "id": 69427,
+   "resource": "users",
+   "url": "https://sdad.omeka.net/api/users/69427"
+  },
+  "parent": null,
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=SimplePagesPage&record_id=12"
+   }
+  }
+ }
+]

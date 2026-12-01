@@ -1,0 +1,265 @@
+{
+ "site": {
+  "controller": "site",
+  "actions": [
+   "index"
+  ],
+  "url": "https://sdad.omeka.net/api/site"
+ },
+ "resources": {
+  "controller": "resources",
+  "actions": [
+   "index"
+  ],
+  "url": "https://sdad.omeka.net/api/resources"
+ },
+ "collections": {
+  "record_type": "Collection",
+  "actions": [
+   "index",
+   "get",
+   "post",
+   "put",
+   "delete"
+  ],
+  "index_params": [
+   "public",
+   "featured",
+   "added_since",
+   "modified_since",
+   "owner"
+  ],
+  "url": "https://sdad.omeka.net/api/collections"
+ },
+ "items": {
+  "record_type": "Item",
+  "actions": [
+   "index",
+   "get",
+   "post",
+   "put",
+   "delete"
+  ],
+  "index_params": [
+   "collection",
+   "item_type",
+   "featured",
+   "public",
+   "added_since",
+   "modified_since",
+   "owner",
+   "tags",
+   "excludeTags",
+   "hasImage",
+   "range",
+   "search",
+   "advanced"
+  ],
+  "url": "https://sdad.omeka.net/api/items"
+ },
+ "files": {
+  "controller": "files",
+  "record_type": "File",
+  "actions": [
+   "index",
+   "get",
+   "post",
+   "put",
+   "delete"
+  ],
+  "index_params": [
+   "item",
+   "order",
+   "size_greater_than",
+   "has_derivative_image",
+   "mime_type",
+   "modified_since",
+   "added_since"
+  ],
+  "url": "https://sdad.omeka.net/api/files"
+ },
+ "item_types": {
+  "record_type": "ItemType",
+  "actions": [
+   "index",
+   "get",
+   "post",
+   "put",
+   "delete"
+  ],
+  "index_params": [
+   "name"
+  ],
+  "url": "https://sdad.omeka.net/api/item_types"
+ },
+ "elements": {
+  "record_type": "Element",
+  "actions": [
+   "index",
+   "get",
+   "post",
+   "put",
+   "delete"
+  ],
+  "index_params": [
+   "element_set",
+   "name",
+   "item_type"
+  ],
+  "url": "https://sdad.omeka.net/api/elements"
+ },
+ "element_sets": {
+  "record_type": "ElementSet",
+  "actions": [
+   "index",
+   "get",
+   "post",
+   "delete"
+  ],
+  "index_params": [
+   "name",
+   "record_type"
+  ],
+  "url": "https://sdad.omeka.net/api/element_sets"
+ },
+ "users": {
+  "record_type": "User",
+  "actions": [
+   "get"
+  ],
+  "url": "https://sdad.omeka.net/api/users"
+ },
+ "tags": {
+  "record_type": "Tag",
+  "actions": [
+   "index",
+   "get",
+   "delete"
+  ],
+  "url": "https://sdad.omeka.net/api/tags"
+ },
+ "geolocations": {
+  "record_type": "Location",
+  "actions": [
+   "get",
+   "index",
+   "post",
+   "put",
+   "delete"
+  ],
+  "url": "https://sdad.omeka.net/api/geolocations"
+ },
+ "comments": {
+  "record_type": "Comment",
+  "actions": [
+   "get",
+   "index"
+  ],
+  "index_params": [
+   "record_type",
+   "record_id"
+  ],
+  "url": "https://sdad.omeka.net/api/comments"
+ },
+ "exhibits": {
+  "record_type": "Exhibit",
+  "actions": [
+   "get",
+   "index"
+  ],
+  "index_params": [
+   "tag",
+   "tags",
+   "sort",
+   "public",
+   "featured"
+  ],
+  "url": "https://sdad.omeka.net/api/exhibits"
+ },
+ "exhibit_pages": {
+  "record_type": "ExhibitPage",
+  "actions": [
+   "get",
+   "index"
+  ],
+  "index_params": [
+   "parent",
+   "exhibit",
+   "order",
+   "topOnly",
+   "item"
+  ],
+  "url": "https://sdad.omeka.net/api/exhibit_pages"
+ },
+ "item_relations": {
+  "record_type": "ItemRelationsRelation",
+  "actions": [
+   "index"
+  ],
+  "index_params": [
+   "subject_id",
+   "object_id",
+   "item_id"
+  ],
+  "url": "https://sdad.omeka.net/api/item_relations"
+ },
+ "simple_pages": {
+  "record_type": "SimplePagesPage",
+  "actions": [
+   "get",
+   "index"
+  ],
+  "url": "https://sdad.omeka.net/api/simple_pages"
+ },
+ "contribution_contributed_items": {
+  "record_type": "ContributionContributedItem",
+  "actions": [
+   "get",
+   "index"
+  ],
+  "url": "https://sdad.omeka.net/api/contribution_contributed_items"
+ },
+ "contribution_contributors": {
+  "record_type": "ContributionContributor",
+  "actions": [
+   "get",
+   "index"
+  ],
+  "url": "https://sdad.omeka.net/api/contribution_contributors"
+ },
+ "contribution_contributor_fields": {
+  "record_type": "ContributionContributorField",
+  "actions": [
+   "get",
+   "index"
+  ],
+  "url": "https://sdad.omeka.net/api/contribution_contributor_fields"
+ },
+ "contribution_contributor_values": {
+  "record_type": "ContributionContributorValue",
+  "actions": [
+   "get",
+   "index"
+  ],
+  "index_params": [
+   "contributor_id"
+  ],
+  "url": "https://sdad.omeka.net/api/contribution_contributor_values"
+ },
+ "contribution_types": {
+  "record_type": "ContributionType",
+  "actions": [
+   "get",
+   "index"
+  ],
+  "url": "https://sdad.omeka.net/api/contribution_types"
+ },
+ "contribution_type_elements": {
+  "record_type": "ContributionTypeElement",
+  "actions": [
+   "get",
+   "index"
+  ],
+  "url": "https://sdad.omeka.net/api/contribution_type_elements"
+ }
+}

@@ -1,0 +1,339 @@
+[
+ {
+  "id": 1,
+  "url": "https://sdad.omeka.net/api/exhibit_pages/1",
+  "title": "Images over time",
+  "slug": "shillong-racecourse",
+  "order": 0,
+  "exhibit": {
+   "id": 1,
+   "resource": "exhibits",
+   "url": "https://sdad.omeka.net/api/exhibits/1"
+  },
+  "parent": null,
+  "page_blocks": [
+   {
+    "id": 1,
+    "page_id": 1,
+    "layout": "carousel",
+    "options": {
+     "carousel-title": "Images of the Shillong Racecourse",
+     "per-slide": "1",
+     "file-size": "thumbnail",
+     "show-title": "1",
+     "float-caption": "0",
+     "caption-position": "right",
+     "stretch-image": "none",
+     "speed": "400",
+     "auto-slide": "",
+     "loop": "1",
+     "fade": "0"
+    },
+    "text": null,
+    "order": 1,
+    "attachments": [
+     {
+      "id": 1,
+      "caption": null,
+      "item": {
+       "id": 362,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/362"
+      },
+      "file": {
+       "id": 253,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/253"
+      }
+     },
+     {
+      "id": 2,
+      "caption": null,
+      "item": {
+       "id": 361,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/361"
+      },
+      "file": {
+       "id": 252,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/252"
+      }
+     },
+     {
+      "id": 3,
+      "caption": null,
+      "item": {
+       "id": 70,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/70"
+      },
+      "file": {
+       "id": 67,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/67"
+      }
+     },
+     {
+      "id": 4,
+      "caption": null,
+      "item": {
+       "id": 68,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/68"
+      },
+      "file": {
+       "id": 65,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/65"
+      }
+     },
+     {
+      "id": 5,
+      "caption": null,
+      "item": {
+       "id": 65,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/65"
+      },
+      "file": {
+       "id": 62,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/62"
+      }
+     },
+     {
+      "id": 6,
+      "caption": null,
+      "item": {
+       "id": 64,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/64"
+      },
+      "file": {
+       "id": 61,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/61"
+      }
+     },
+     {
+      "id": 7,
+      "caption": null,
+      "item": {
+       "id": 46,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/46"
+      },
+      "file": {
+       "id": 43,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/43"
+      }
+     }
+    ]
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=ExhibitPage&record_id=1"
+   }
+  }
+ },
+ {
+  "id": 2,
+  "url": "https://sdad.omeka.net/api/exhibit_pages/2",
+  "title": "Film footage, 1930",
+  "slug": "film-footage--1930",
+  "order": 1,
+  "exhibit": {
+   "id": 1,
+   "resource": "exhibits",
+   "url": "https://sdad.omeka.net/api/exhibits/1"
+  },
+  "parent": null,
+  "page_blocks": [
+   {
+    "id": 3,
+    "page_id": 2,
+    "layout": "file-text",
+    "options": {
+     "file-position": "left",
+     "file-size": "fullsize",
+     "captions-position": "center"
+    },
+    "text": null,
+    "order": 1,
+    "attachments": [
+     {
+      "id": 9,
+      "caption": "<p><span>Extract from Black &amp; White film shot in 1930 by Gerald P. Stewart includes brief scenes at the Shillong racecourse.</span></p>",
+      "item": {
+       "id": 363,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/363"
+      },
+      "file": {
+       "id": 256,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/256"
+      }
+     }
+    ]
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=ExhibitPage&record_id=2"
+   }
+  }
+ },
+ {
+  "id": 3,
+  "url": "https://sdad.omeka.net/api/exhibit_pages/3",
+  "title": "Stories",
+  "slug": "stories",
+  "order": 2,
+  "exhibit": {
+   "id": 1,
+   "resource": "exhibits",
+   "url": "https://sdad.omeka.net/api/exhibits/1"
+  },
+  "parent": null,
+  "page_blocks": [
+   {
+    "id": 6,
+    "page_id": 3,
+    "layout": "text",
+    "options": null,
+    "text": "<p>This is a story that is uplaoded as an \"Item\", and if you click on it a link will open to that item.</p>\n<p>This is another story that is uploaded as an \"Item\", and if you click on it a link will open to that item.</p>\n<p>This is a third, and it might look like this</p>\n<p><a href=\"https://sdad.omeka.net/items/show/364\" target=\"_blank\" rel=\"noreferrer noopener\">Sam remembering his aunty winning a fortune on the 1933 Laban Stakes.</a></p>\n<p></p>",
+    "order": 1,
+    "attachments": []
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=ExhibitPage&record_id=3"
+   }
+  }
+ },
+ {
+  "id": 4,
+  "url": "https://sdad.omeka.net/api/exhibit_pages/4",
+  "title": "Images",
+  "slug": "all-saints--cathedral-rhino-po",
+  "order": 0,
+  "exhibit": {
+   "id": 2,
+   "resource": "exhibits",
+   "url": "https://sdad.omeka.net/api/exhibits/2"
+  },
+  "parent": null,
+  "page_blocks": [
+   {
+    "id": 7,
+    "page_id": 4,
+    "layout": "carousel",
+    "options": {
+     "carousel-title": "",
+     "per-slide": "1",
+     "file-size": "thumbnail",
+     "show-title": "0",
+     "float-caption": "0",
+     "caption-position": "center",
+     "stretch-image": "none",
+     "speed": "400",
+     "auto-slide": "",
+     "loop": "0",
+     "fade": "0"
+    },
+    "text": null,
+    "order": 1,
+    "attachments": [
+     {
+      "id": 11,
+      "caption": null,
+      "item": {
+       "id": 2147,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/2147"
+      },
+      "file": {
+       "id": 519,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/519"
+      }
+     },
+     {
+      "id": 12,
+      "caption": null,
+      "item": {
+       "id": 2146,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/2146"
+      },
+      "file": {
+       "id": 521,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/521"
+      }
+     },
+     {
+      "id": 13,
+      "caption": null,
+      "item": {
+       "id": 2145,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/2145"
+      },
+      "file": {
+       "id": 518,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/518"
+      }
+     },
+     {
+      "id": 14,
+      "caption": null,
+      "item": {
+       "id": 2144,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/2144"
+      },
+      "file": {
+       "id": 517,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/517"
+      }
+     },
+     {
+      "id": 15,
+      "caption": null,
+      "item": {
+       "id": 2143,
+       "resource": "items",
+       "url": "https://sdad.omeka.net/api/items/2143"
+      },
+      "file": {
+       "id": 520,
+       "resource": "files",
+       "url": "https://sdad.omeka.net/api/files/520"
+      }
+     }
+    ]
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=ExhibitPage&record_id=4"
+   }
+  }
+ }
+]

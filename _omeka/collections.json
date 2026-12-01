@@ -1,0 +1,1232 @@
+[
+ {
+  "id": 1,
+  "url": "https://sdad.omeka.net/api/collections/1",
+  "public": true,
+  "featured": false,
+  "added": "2021-05-20T02:50:08+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 1,
+   "url": "https://sdad.omeka.net/api/items?collection=1",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Loesch Collection",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   },
+   {
+    "html": false,
+    "text": "Family Correspondence of Emma Shadwell and John Bird Shadwell",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 49,
+     "url": "https://sdad.omeka.net/api/elements/49",
+     "name": "Subject",
+     "resource": "elements"
+    }
+   },
+   {
+    "html": false,
+    "text": "Emma Shadwell",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 39,
+     "url": "https://sdad.omeka.net/api/elements/39",
+     "name": "Creator",
+     "resource": "elements"
+    }
+   },
+   {
+    "html": false,
+    "text": "Vivienne Loesch private collection",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 48,
+     "url": "https://sdad.omeka.net/api/elements/48",
+     "name": "Source",
+     "resource": "elements"
+    }
+   },
+   {
+    "html": false,
+    "text": "1862-1902",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 40,
+     "url": "https://sdad.omeka.net/api/elements/40",
+     "name": "Date",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=1"
+   }
+  }
+ },
+ {
+  "id": 2,
+  "url": "https://sdad.omeka.net/api/collections/2",
+  "public": true,
+  "featured": false,
+  "added": "2021-05-20T05:13:57+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 15,
+   "url": "https://sdad.omeka.net/api/items?collection=2",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "People",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=2"
+   }
+  }
+ },
+ {
+  "id": 3,
+  "url": "https://sdad.omeka.net/api/collections/3",
+  "public": true,
+  "featured": false,
+  "added": "2021-05-20T05:33:14+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 6,
+   "url": "https://sdad.omeka.net/api/items?collection=3",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Bibliography",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=3"
+   }
+  }
+ },
+ {
+  "id": 4,
+  "url": "https://sdad.omeka.net/api/collections/4",
+  "public": true,
+  "featured": false,
+  "added": "2021-05-20T05:59:35+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 2,
+   "url": "https://sdad.omeka.net/api/items?collection=4",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Calvinistic Methodist Archive, National Library of Wales, Aberystwyth, UK",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=4"
+   }
+  }
+ },
+ {
+  "id": 5,
+  "url": "https://sdad.omeka.net/api/collections/5",
+  "public": true,
+  "featured": false,
+  "added": "2021-05-20T06:12:32+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 2,
+   "url": "https://sdad.omeka.net/api/items?collection=5",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "May Collection",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   },
+   {
+    "html": false,
+    "text": "Family papers of Andrew May",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 41,
+     "url": "https://sdad.omeka.net/api/elements/41",
+     "name": "Description",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=5"
+   }
+  }
+ },
+ {
+  "id": 6,
+  "url": "https://sdad.omeka.net/api/collections/6",
+  "public": true,
+  "featured": false,
+  "added": "2021-05-20T07:58:26+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 2,
+   "url": "https://sdad.omeka.net/api/items?collection=6",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Places",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=6"
+   }
+  }
+ },
+ {
+  "id": 7,
+  "url": "https://sdad.omeka.net/api/collections/7",
+  "public": true,
+  "featured": false,
+  "added": "2021-05-20T08:45:54+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 19,
+   "url": "https://sdad.omeka.net/api/items?collection=7",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "British Library, London, UK",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=7"
+   }
+  }
+ },
+ {
+  "id": 8,
+  "url": "https://sdad.omeka.net/api/collections/8",
+  "public": true,
+  "featured": false,
+  "added": "2021-05-21T01:30:04+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 1,
+   "url": "https://sdad.omeka.net/api/items?collection=8",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Jan and Mike Harris-Edge Collection",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=8"
+   }
+  }
+ },
+ {
+  "id": 9,
+  "url": "https://sdad.omeka.net/api/collections/9",
+  "public": true,
+  "featured": false,
+  "added": "2021-05-21T02:55:39+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 37,
+   "url": "https://sdad.omeka.net/api/items?collection=9",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "University of Cambridge Centre of South Asian Studies Archive",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   },
+   {
+    "html": false,
+    "text": "https://www.s-asian.cam.ac.uk/archive/",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 75,
+     "url": "https://sdad.omeka.net/api/elements/75",
+     "name": "Is Referenced By",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=9"
+   }
+  }
+ },
+ {
+  "id": 11,
+  "url": "https://sdad.omeka.net/api/collections/11",
+  "public": true,
+  "featured": false,
+  "added": "2021-05-23T08:17:23+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 3,
+   "url": "https://sdad.omeka.net/api/items?collection=11",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": true,
+    "text": "<em>Y Drysorfa</em>",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=11"
+   }
+  }
+ },
+ {
+  "id": 12,
+  "url": "https://sdad.omeka.net/api/collections/12",
+  "public": true,
+  "featured": false,
+  "added": "2021-05-24T00:47:04+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 1,
+   "url": "https://sdad.omeka.net/api/items?collection=12",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Pitt Rivers Museum, University of Oxford, UK",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=12"
+   }
+  }
+ },
+ {
+  "id": 13,
+  "url": "https://sdad.omeka.net/api/collections/13",
+  "public": true,
+  "featured": false,
+  "added": "2021-05-26T04:26:11+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 1,
+   "url": "https://sdad.omeka.net/api/items?collection=13",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Senate House Library, University of London, England, UK",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=13"
+   }
+  }
+ },
+ {
+  "id": 14,
+  "url": "https://sdad.omeka.net/api/collections/14",
+  "public": true,
+  "featured": false,
+  "added": "2021-06-01T23:54:21+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 56,
+   "url": "https://sdad.omeka.net/api/items?collection=14",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Archives and Special Collections, SOAS, University of London",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=14"
+   }
+  }
+ },
+ {
+  "id": 15,
+  "url": "https://sdad.omeka.net/api/collections/15",
+  "public": true,
+  "featured": false,
+  "added": "2021-06-04T07:39:40+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 15,
+   "url": "https://sdad.omeka.net/api/items?collection=15",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Newspaper extracts",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=15"
+   }
+  }
+ },
+ {
+  "id": 16,
+  "url": "https://sdad.omeka.net/api/collections/16",
+  "public": true,
+  "featured": false,
+  "added": "2021-06-05T00:06:48+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 53,
+   "url": "https://sdad.omeka.net/api/items?collection=16",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Devonshire Manuscripts Collection, Chatsworth, Bakewell, Derbyshire UK",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=16"
+   }
+  }
+ },
+ {
+  "id": 17,
+  "url": "https://sdad.omeka.net/api/collections/17",
+  "public": true,
+  "featured": false,
+  "added": "2021-06-07T06:47:19+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 2,
+   "url": "https://sdad.omeka.net/api/items?collection=17",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "National Library of Scotland",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=17"
+   }
+  }
+ },
+ {
+  "id": 18,
+  "url": "https://sdad.omeka.net/api/collections/18",
+  "public": true,
+  "featured": false,
+  "added": "2021-06-07T23:05:53+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 1,
+   "url": "https://sdad.omeka.net/api/items?collection=18",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Darwin Correspondence Project",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=18"
+   }
+  }
+ },
+ {
+  "id": 19,
+  "url": "https://sdad.omeka.net/api/collections/19",
+  "public": true,
+  "featured": false,
+  "added": "2021-06-07T23:11:36+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 3,
+   "url": "https://sdad.omeka.net/api/items?collection=19",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "American Philosophical Society Library, Philadelphia, PA, USA",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=19"
+   }
+  }
+ },
+ {
+  "id": 20,
+  "url": "https://sdad.omeka.net/api/collections/20",
+  "public": true,
+  "featured": false,
+  "added": "2023-06-21T01:43:19+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 83982,
+   "url": "https://sdad.omeka.net/api/users/83982",
+   "resource": "users"
+  },
+  "items": {
+   "count": 732,
+   "url": "https://sdad.omeka.net/api/items?collection=20",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Digital Shillong",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=20"
+   }
+  }
+ },
+ {
+  "id": 21,
+  "url": "https://sdad.omeka.net/api/collections/21",
+  "public": true,
+  "featured": false,
+  "added": "2023-10-12T22:41:42+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 1,
+   "url": "https://sdad.omeka.net/api/items?collection=21",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Gurkha Museum, Winchester, England, UK.",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=21"
+   }
+  }
+ },
+ {
+  "id": 22,
+  "url": "https://sdad.omeka.net/api/collections/22",
+  "public": true,
+  "featured": false,
+  "added": "2023-10-16T23:11:49+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 18,
+   "url": "https://sdad.omeka.net/api/items?collection=22",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Digital Shillong Community Contributions",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=22"
+   }
+  }
+ },
+ {
+  "id": 24,
+  "url": "https://sdad.omeka.net/api/collections/24",
+  "public": true,
+  "featured": false,
+  "added": "2023-11-05T01:46:51+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 35,
+   "url": "https://sdad.omeka.net/api/items?collection=24",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Directories",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=24"
+   }
+  }
+ },
+ {
+  "id": 25,
+  "url": "https://sdad.omeka.net/api/collections/25",
+  "public": true,
+  "featured": false,
+  "added": "2023-11-05T01:57:31+00:00",
+  "modified": "2023-11-24T00:40:11+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 2,
+   "url": "https://sdad.omeka.net/api/items?collection=25",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Published Sources",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   },
+   {
+    "html": false,
+    "text": "These can be books, articles, maps etc",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 49,
+     "url": "https://sdad.omeka.net/api/elements/49",
+     "name": "Subject",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=25"
+   }
+  }
+ },
+ {
+  "id": 26,
+  "url": "https://sdad.omeka.net/api/collections/26",
+  "public": true,
+  "featured": false,
+  "added": "2023-11-05T02:00:29+00:00",
+  "modified": "2023-11-24T00:40:12+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 1,
+   "url": "https://sdad.omeka.net/api/items?collection=26",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Assam State Archives, Guwahati",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=26"
+   }
+  }
+ },
+ {
+  "id": 27,
+  "url": "https://sdad.omeka.net/api/collections/27",
+  "public": true,
+  "featured": false,
+  "added": "2023-11-07T05:32:10+00:00",
+  "modified": "2023-11-24T00:40:12+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 2,
+   "url": "https://sdad.omeka.net/api/items?collection=27",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "Government Documents",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=27"
+   }
+  }
+ },
+ {
+  "id": 28,
+  "url": "https://sdad.omeka.net/api/collections/28",
+  "public": true,
+  "featured": false,
+  "added": "2023-11-13T04:15:46+00:00",
+  "modified": "2023-11-24T00:40:12+00:00",
+  "owner": {
+   "id": 69427,
+   "url": "https://sdad.omeka.net/api/users/69427",
+   "resource": "users"
+  },
+  "items": {
+   "count": 2,
+   "url": "https://sdad.omeka.net/api/items?collection=28",
+   "resource": "items"
+  },
+  "element_texts": [
+   {
+    "html": false,
+    "text": "News, Events, Media",
+    "element_set": {
+     "id": 1,
+     "url": "https://sdad.omeka.net/api/element_sets/1",
+     "name": "Dublin Core",
+     "resource": "element_sets"
+    },
+    "element": {
+     "id": 50,
+     "url": "https://sdad.omeka.net/api/elements/50",
+     "name": "Title",
+     "resource": "elements"
+    }
+   }
+  ],
+  "extended_resources": {
+   "comments": {
+    "count": 0,
+    "resource": "comments",
+    "url": "https://sdad.omeka.net/api/comments?record_type=Collection&record_id=28"
+   }
+  }
+ }
+]

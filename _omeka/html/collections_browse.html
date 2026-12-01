@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html class="" lang="en-US">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+           
+        <title>Browse Collections &middot; Shillong Digital Archives Directory</title>
+
+    <link rel="alternate" type="application/rss+xml" title="Omeka RSS Feed" href="/items/browse?output=rss2" /><link rel="alternate" type="application/atom+xml" title="Omeka Atom Feed" href="/items/browse?output=atom" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0P18G64SHL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', "G-0P18G64SHL");
+</script>    <!-- Stylesheets -->
+    <link href="/application/views/scripts/css/public.css?v=3.2.2" media="screen" rel="stylesheet" type="text/css" >
+<link href="/plugins/Geolocation/views/shared/javascripts/leaflet/leaflet.css?v=3.3" media="" rel="stylesheet" type="text/css" >
+<link href="/plugins/Geolocation/views/shared/css/geolocation-marker.css?v=3.3" media="" rel="stylesheet" type="text/css" >
+<link href="/plugins/Commenting/views/public/css/commenting.css?v=3.2.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/application/views/scripts/css/iconfonts.css?v=3.2.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/SocialBookmarking/views/public/css/social-bookmarking.css?v=3.2.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/ExhibitImageAnnotation/views/public/css/exhibit-image-annotation.css?v=3.2.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/ExhibitImageAnnotation/views/shared/javascripts/annotorious-0.6.4/css/annotorious.css?v=3.2.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/ShortcodeCarousel/views/public/css/jcarousel.responsive.css?v=3.2.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/default/css/skeleton.css?v=3.2.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/default/css/style.css?v=3.2.2" media="all" rel="stylesheet" type="text/css" ><style type="text/css" media="all">
+<!--
+div.element-text {
+font-size:1.3em;
+}
+
+div.element h3 {
+font-size:2.1em;
+}
+
+.element-text + .element-text {
+margin-top:1em;
+}
+
+#embed-codes {
+display:none;
+}
+
+#river-or-stream-item-type-metadata-geo-location {
+width:300px;
+white-space:nowrap;
+overflow:auto;
+}
+
+#lake-or-reservoir-item-type-metadata-geo-location {
+width:300px;
+white-space:nowrap;
+overflow:auto;
+}
+-->
+</style>    <!-- JavaScripts -->
+                        <script type="text/javascript" src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script type="text/javascript">
+    //<!--
+    window.jQuery || document.write("<script type=\"text\/javascript\" src=\"\/application\/views\/scripts\/javascripts\/vendor\/jquery.js?v=3.2.2\" charset=\"utf-8\"><\/script>"); window.jQuery.uiBackCompat = true    //-->
+</script>
+<script type="text/javascript" src="https://code.jquery.com/ui/1.14.1/jquery-ui.min.js"></script>
+<script type="text/javascript">
+    //<!--
+    window.jQuery.ui || document.write("<script type=\"text\/javascript\" src=\"\/application\/views\/scripts\/javascripts\/vendor\/jquery-ui.js?v=3.2.2\" charset=\"utf-8\"><\/script>")    //-->
+</script>
+<script type="text/javascript" src="/application/views/scripts/javascripts/vendor/jquery.ui.touch-punch.js"></script>
+<script type="text/javascript">
+    //<!--
+    jQuery.noConflict();    //-->
+</script>
+<script type="text/javascript" src="/plugins/Geolocation/views/shared/javascripts/leaflet/leaflet.js?v=3.3"></script>
+<script type="text/javascript" src="/plugins/Geolocation/views/shared/javascripts/leaflet/leaflet-providers.js?v=3.3"></script>
+<script type="text/javascript" src="/plugins/Geolocation/views/shared/javascripts/map.js?v=3.3"></script>
+<script type="text/javascript" src="/plugins/Commenting/views/public/javascripts/commenting.js?v=3.2.2"></script>
+<script type="text/javascript" src="/application/views/scripts/javascripts/vendor/tinymce/tinymce.min.js?v=3.2.2"></script>
+<script type="text/javascript" src="/plugins/ExhibitImageAnnotation/views/shared/javascripts/annotorious-0.6.4/annotorious.min.js?v=3.2.2"></script>
+<script type="text/javascript" src="/plugins/ExhibitImageAnnotation/views/public/javascripts/exhibit-image-annotation.js?v=3.2.2"></script>
+<script type="text/javascript" src="https://hypothes.is/embed.js"></script>
+<script type="text/javascript" src="/plugins/ShortcodeCarousel/views/public/javascripts/jcarousel.responsive.js?v=3.2.2"></script>
+<script type="text/javascript" src="/plugins/ShortcodeCarousel/views/public/javascripts/jquery.jcarousel.min.js?v=3.2.2"></script>
+<!--[if (gte IE 6)&(lte IE 8)]><script type="text/javascript" src="/application/views/scripts/javascripts/vendor/selectivizr.js?v=3.2.2"></script><![endif]-->
+<script type="text/javascript" src="/application/views/scripts/javascripts/vendor/respond.js?v=3.2.2"></script>
+<script type="text/javascript" src="/application/views/scripts/javascripts/vendor/jquery-accessibleMegaMenu.js?v=3.2.2"></script>
+<script type="text/javascript" src="/themes/default/javascripts/berlin.js?v=3.2.2"></script>
+<script type="text/javascript" src="/application/views/scripts/javascripts/globals.js?v=3.2.2"></script></head>
+ <body class="collections browse">
+    <a href="#content" id="skipnav">Skip to main content</a>
+            <header role="banner">
+                        <div id="site-title"><a href="https://sdad.omeka.net" >Shillong Digital Archives Directory</a>
+</div>
+
+            <div id="search-container" role="search">
+
+                                <form id="search-form" name="search-form" action="/search" aria-label="Shillong Digital Archives Directory" method="get">    <input type="text" name="query" id="query" value="" title="Query" aria-label="Query" aria-labelledby="search-form query">        <button id="advanced-search" type="button" aria-expanded="false" class="show-advanced button" title="Search options" aria-label="Search options">
+        <span class="icon" aria-hidden="true"></span>
+    </button>
+    <div id="advanced-form">
+        <fieldset id="query-types">
+            <legend>Search using this query type:</legend>
+            <label><input type="radio" name="query_type" id="query_type-keyword" value="keyword" checked="checked">Keyword</label><br>
+<label><input type="radio" name="query_type" id="query_type-boolean" value="boolean">Boolean</label><br>
+<label><input type="radio" name="query_type" id="query_type-exact_match" value="exact_match">Exact match</label>        </fieldset>
+                <fieldset id="record-types">
+            <legend>Search only these record types:</legend>
+                        <input type="checkbox" name="record_types[]" id="record_types-Item" value="Item" checked="checked"> <label for="record_types-Item">Item</label><br>
+                        <input type="checkbox" name="record_types[]" id="record_types-File" value="File" checked="checked"> <label for="record_types-File">File</label><br>
+                        <input type="checkbox" name="record_types[]" id="record_types-Collection" value="Collection" checked="checked"> <label for="record_types-Collection">Collection</label><br>
+                    </fieldset>
+                <p><a href="/items/search">Advanced Search (Items only)</a></p>
+    </div>
+        <button name="submit_search" id="submit_search" type="submit" value="Submit" title="Submit" class="button" aria-label="Submit" aria-labelledby="search-form submit_search"><span class="icon" aria-hidden="true"></span></button></form>
+            </div>
+        </header>
+
+         <div id="primary-nav" role="navigation" aria-label="Main navigation">
+             <ul class="navigation">
+    <li>
+        <a href="/shillong_khasi">Noh Synñiang Lem</a>
+    </li>
+    <li>
+        <a href="/shillong">Contribute to Digital Shillong</a>
+    </li>
+    <li>
+        <a href="/items/browse">Browse All Items</a>
+    </li>
+    <li>
+        <a href="/about">About</a>
+    </li>
+    <li>
+        <a href="/contact">Contact Us</a>
+    </li>
+    <li>
+        <a href="/bleap1238">Endangered Archives Project</a>
+    </li>
+    <li>
+        <a href="/editorial-policy">Editorial Policy</a>
+    </li>
+    <li>
+        <a href="https://sdad.omeka.net/collections/show/22">Browse Community Contributions</a>
+    </li>
+    <li>
+        <a href="/collections/show/28">News, Events, Media</a>
+    </li>
+    <li>
+        <a href="https://mharrop.pages.gitlab.unimelb.edu.au/shillong/">Shillong Map with Historical Overlays and &quot;Locate Me&quot; Button</a>
+    </li>
+    <li>
+        <a href="/category">Browse by Entry Type</a>
+    </li>
+    <li>
+        <a href="/bleap">British Library Endangered Archive Project</a>
+    </li>
+</ul>         </div>
+
+         <div id="mobile-nav" role="navigation" aria-label="Mobile">
+            <button type="button" class="menu button" aria-expanded="false" aria-controls="mobile-nav-ul">Menu</button>
+             <ul class="navigation">
+    <li>
+        <a href="/shillong_khasi">Noh Synñiang Lem</a>
+    </li>
+    <li>
+        <a href="/shillong">Contribute to Digital Shillong</a>
+    </li>
+    <li>
+        <a href="/items/browse">Browse All Items</a>
+    </li>
+    <li>
+        <a href="/about">About</a>
+    </li>
+    <li>
+        <a href="/contact">Contact Us</a>
+    </li>
+    <li>
+        <a href="/bleap1238">Endangered Archives Project</a>
+    </li>
+    <li>
+        <a href="/editorial-policy">Editorial Policy</a>
+    </li>
+    <li>
+        <a href="https://sdad.omeka.net/collections/show/22">Browse Community Contributions</a>
+    </li>
+    <li>
+        <a href="/collections/show/28">News, Events, Media</a>
+    </li>
+    <li>
+        <a href="https://mharrop.pages.gitlab.unimelb.edu.au/shillong/">Shillong Map with Historical Overlays and &quot;Locate Me&quot; Button</a>
+    </li>
+    <li>
+        <a href="/category">Browse by Entry Type</a>
+    </li>
+    <li>
+        <a href="/bleap">British Library Endangered Archive Project</a>
+    </li>
+</ul>         </div>
+        <div id="header-image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/theme_uploads/4079b8ec4338bfbd4852294b833847f0.jpg?Expires=1796860800&Signature=f7scZr4%7EK5HRWKBzcv6AKw7HSIx4kK-hCwh5FM7V2Xqufg-XGhcMEtict6lxINuIx6FR6LxteuypXupB95L5Vun4unrCjsBSOlC9hQBm7eDp8ilKqT3QO6y9cUolaZfVdJEzUiETrVm8D3z77%7E0OGwd45uxhjN6VEkVTzaJC1l6SD7CPCH77KKbbio%7ErsPQjIdiNWQxIoea4xt0zcbuqqQHWFDm5UTTTFsGzIZd3WusgG%7E2bFF3HiWIcqWR6N35WNBBt1CSbtjrC84OZoAldoXJ8je0sc3scx8I5XN6tP9p2QVzspmWqaMH4WIscSuZHMiGa30eEFkqT6sX-aN-Ovg__&Key-Pair-Id=K6UGZS9ZTDSZM" alt="Old map of Shillong"/></div>
+    <main id="content" tabindex="-1">
+
+
+<h1>Browse Collections (26 total)</h1>
+
+<div class="browse-controls">
+    
+        <div id="sort-links">
+        <span class="sort-label">Sort by: </span><ul id="sort-links-list"><li  ><a href="/collections/browse?sort_field=Dublin+Core%2CTitle" title="Sort ascending">Title <span class="sort-icon"></span></a></li><li class="sorting desc" ><a href="/collections/browse?sort_field=added&amp;sort_dir=a" title="Sorting descending">Date Added <span class="sort-icon"></span></a></li></ul>    </div>
+</div>
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/28">News, Events, Media</a></h2>
+
+    <div class="record-meta">
+            
+                        <p class="view-items-link"><a href="/items/browse?collection=28">View the items in News, Events, Media</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/27">Government Documents</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/27" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/16f6d3fd31d2f4570992422d27e8e6ac.jpg?Expires=1796860800&amp;Signature=pld0W6xtwke%7ETXipPMShvNTBwg2gQSOshmrZfj3l5aHWzn8AVX5J2xZuhfTW67-C0QNclwytUbJBtSWdKcHKQdP1GHe2%7EeZ1ghr2RXgDuLNM3jwW53sTqgAQfCgcsVnZtm85Z%7EwB6ZGV-k%7ETwhHit35gWfgV8WFckk2GW1aOZmwh7tLbPqXvjqwEM3EndrTfSpMMhBSrP1ts0DDjpTTBfSPsDZwbfRFkVBefbYI3Mx4dQYB6w1T8Sddfytezl47xkbswvUpYcmkbwFh0ZEx79-%7EVF7MPBSVfe62%7EGa6s%7EiVBZ%7E7a7kTmUSxN%7E5HhDndYaCxiwdJIqL6i6mKQg10dNg__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=27">View the items in Government Documents</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/26">Assam State Archives, Guwahati</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/26" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/e6145f92760113e8780949cbfa7ef101.jpg?Expires=1796860800&amp;Signature=ol-egyIudylsNm0uGY9IQ6eOwDQdcrrAIZBN1OYaVJUOE-PSIc86TyyhLqa9A641ZMiV-EwLBDOjVkQpJrnANzKaJj%7Ep9L3TDZW647fu9xlGfGDHrGpbmVGIpRB0UwXSjCmZngBAoH9nYjckQyqDSmFqkbqtrrOBuexrllHZsyahkX8O2Q4-7qYja6xoG2GDPmW6dzwFxeZPKYrAdw-csYlCCAqS4ChhXXgtPnwobOcaCw4K8hxD2jZ78W0j0zcR9agKSYV4MfOIAMoN9s-YQufyRn98nKiUzovVvCX0QfIleUxIAvKGma6lYMlQYrNGikJ0jjEsshH8xhIn90oufw__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=26">View the items in Assam State Archives, Guwahati</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/25">Published Sources</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/25" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/574f132bf0860fac6f077b8d0f6f2eab.jpg?Expires=1796860800&amp;Signature=siDmtOlpOFHVPH1cS09ydpX4lXpT%7EYyEftZRU0vJzSEI2MYky37DcpNzie0splmMQUG4mGMB97gGXdMCXjxaZrZ5O7CcaCEAa7RTAcrW1kvGyt17p-Dywzhi5lFo46Qx%7E6XkM8TpOFms7YhKmfI7HoE1hNDTxvoOxWpBCWZBX4SmSaljShtAofD7PQafvB-lKcip59QHc4BOe7vBPdwWvfw5NVfYTBy1xiOiiQ95F3sEOx0Yeq88HeOF2Tzj9M56JIr1EJbfJWQ-dYd0HVrb78Yuz6t34dMIOhsQpLqEgoMMcPd59%7EawiiWvBIXwmWL5mwn6TLyS54fnCXDjBDVERg__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=25">View the items in Published Sources</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/24">Directories</a></h2>
+
+    <div class="record-meta">
+            
+                        <p class="view-items-link"><a href="/items/browse?collection=24">View the items in Directories</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/22">Digital Shillong Community Contributions</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/22" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/784104586078b9a9201b2d6edb904e21.jpg?Expires=1796860800&amp;Signature=FK98IONpOXTAaPrbmhKJkEOIF8sIJfy6TIY1-%7EsTRINHnUGE%7Ewzm20In2CrnO9gDFdP2fB2lg-ONNXIEvIzQJ2jcekQx7bXrSYehhYpXbzFLbFCQ%7EdW9wa1MsjIGx0bhl-kGI5Kz67h3s8kHvlc%7EZrFC81TLg5ekXsodBKQTRxGQFtZTicAPQ4heapqSfKXjW4-Knf619uixMfOEEa1higRfhI9CC%7ETzUEkQ0lmh1fGMw2rDI%7EJ3pMFTczVyS3TqlpF79H9tZzkijWDrG0puSbAro75mJfIY-0aA1m8XBoRkYO9TJr12yL7%7EQIg4wz88mpKaOhiGhK9676TTwFQARg__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=22">View the items in Digital Shillong Community Contributions</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/21">Gurkha Museum, Winchester, England, UK.</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/21" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/9d3338a91f7bf72b7c0d855c7f89dca9.jpg?Expires=1796860800&amp;Signature=qkZUV-om5mEs8KhsTQKqY%7EL%7EmQO%7EoHR-is0Z66AHUA3XjWSihOwnIg5BCtPUlRW-5GMds8YAFKSa-%7EQucHlhxTN9OttemhZiV94FXcetjSZrXXobUum2XjBxKUpNIMnwUisv6qw8kZYwUYu6Wby-IDll5IYKq9XjgsCTpXSofVMpKeGxpQseh%7EOUG20i-%7EwuPcu%7EjCZktCr3uc19J3%7EgJJLJn0l1Fry7Zm0oU5Y4qbHdqY7BkSzfStTAkK4jNDAcoxkcUXadAM9sGcoHaXVMLeQElEkH4DeYqDzGaX2s954g8wjHv6rvIggvbQSY00j-4QPc4aMvSvuu3xgJm5z4qQ__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=21">View the items in Gurkha Museum, Winchester, England, UK.</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/20">Digital Shillong</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/20" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/fcc596ee3c3196a93f41dc124fae2916.jpg?Expires=1796860800&amp;Signature=IJSo1pgbGy8ZlPFHxn-DxLIhfpIMIZaf5%7EahIHrczG0vBu3TDhsoBCO0G7f24VKkK5irb8JTJQdvrdSTCNg0cIo3cFgsOCsHTBlnjGC9lQHVSRi9xlC1jIftY4JbybIVevHTLY5-Z7YkgQCYBXsz3K%7Ev8IzaiSKk3tkpdEsG4z8yI3Az1DIcPDwDdBl%7E0Id2XE3bbLwixcVytyB-xsOM-jKR9-ymub4TrX4a7S66fZ3CJWu8jjPoLimv%7EK8g51xYK-ZPHjuX62bljMLiB16yM5YasR6Hczw2TJhfiCzpScYZy%7EMoNKOkyLvtFsI%7ErAzPWrwIoYtAlyUHK0a6gR7pkw__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=20">View the items in Digital Shillong</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/19">American Philosophical Society Library, Philadelphia, PA, USA</a></h2>
+
+    <div class="record-meta">
+            
+                        <p class="view-items-link"><a href="/items/browse?collection=19">View the items in American Philosophical Society Library, Philadelphia, PA, USA</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/18">Darwin Correspondence Project</a></h2>
+
+    <div class="record-meta">
+            
+                        <p class="view-items-link"><a href="/items/browse?collection=18">View the items in Darwin Correspondence Project</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/17">National Library of Scotland</a></h2>
+
+    <div class="record-meta">
+            
+                        <p class="view-items-link"><a href="/items/browse?collection=17">View the items in National Library of Scotland</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/16">Devonshire Manuscripts Collection, Chatsworth, Bakewell, Derbyshire UK</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/16" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/cd59ab17fe9b233876cc26b5595dfe42.jpg?Expires=1796860800&amp;Signature=HTz0uf2TsacaCJV094RK1Cr5W9SjmEaD1BHncqsGnRsOXLf3URGTVFuUhobAIrAXA5DW0EfkVY716maX2xC6pvQWdRzq9bZs7SdrxYOxP14rAka%7EpqUSw06X2vTcraaL2mTQYOSmXfXYToy-RJCdLnRbEf7IFQ3zuqjNafRbIUz6jQo7dLVM-3xPAEe6pWSdH6giVET-0T5wDUJAdH4q4cltYShslr65Pvaw80Q-lRHAbbfDFMdpy37Hea6jXBkkV0UCD-UhYwRCMRJyoo%7EkIrOE4ZtVK3SegXIx0k5JUAsUMglDdVhaBBwuPGOLZ8t-Vgjb8ZzZG1hRwhkwLT7%7Ehw__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=16">View the items in Devonshire Manuscripts Collection, Chatsworth, Bakewell, Derbyshire UK</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/15">Newspaper extracts</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/15" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/3520b75db496492fa92e045f31f689e6.jpg?Expires=1796860800&amp;Signature=dxjhOly21ZgVeMayHdmTXBBc-KRzN3HpL74eKkOBn69mqDFIUJRB1fyE0C9P%7E6TjvBKzfhGxavd5fRNcu1tlD-tyCzflfh7i%7ENqSrHc1U2%7EybWS2Jh-mu9YUoZ92B90IvgaDv-3gv8yyTzTKY1KSZsij%7EcXSZ2w9Dpb4cD%7E8A%7Epksmc-El6mujRCvyGA3LmVQdUcUNeSmEuF6zMmYJDoQ6NDA307-H5LbB7ZS%7E0nUY7I9FxX8AdSPjEC7L05bghbnNBguGc4OVRpJslX1imi7c9HnLKApoNGK5AC1NAmnEzQd5Q4yuGZLE-s39Xvh26yQEC52sYkmp5UHvSkjVKX2Q__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=15">View the items in Newspaper extracts</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/14">Archives and Special Collections, SOAS, University of London</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/14" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/520da5f2bbf1b8e454a8933881089f40.jpg?Expires=1796860800&amp;Signature=c0P8px8kYKM0wPKoSuDbhtru0KAS%7EOdLutU0Nex4O6dHZWHoJtVs8VQa2eX19jc3-s8yVP9Io68MdrLWZ0SDRKHNXNq4A4wRKeLtIA%7ERrlgqODUTdU2ihqEkZUc4vOZ5ny3hLNmsdN6IfckO3GGg6e8b1SeU5WuMZewlJu1zSr5kjxRBnA75iaw5nBK8LH4YiAIf7pYXTrp4atZLPdzueAqt8nt%7Ej79NgiUItWzUPMs5A9SylJXV-m9MbTrFjw0Y8a5jfD2ScGip8beM-uHEdGNrWsWPvlXJg1-CmOPJwsQhEK-bo7dkOhN4cCCKduQE06DpWR4TdF68Gh%7Eg8TTyog__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=14">View the items in Archives and Special Collections, SOAS, University of London</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/13">Senate House Library, University of London, England, UK</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/13" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/ffd330e06533818270f05c10ba1771bd.jpg?Expires=1796860800&amp;Signature=D7EuNl4IUGfsEDJ5xCk5CkeT3R4800%7Eh9zIAGwD7TBP-g2S9%7Ei9oA9WpnreUF46WZeJxs9Z9KK3fGqER4WpI2u%7E4wbMKkcH4TWklgjsOy-c2I4vqh7tBcMl4GQyRWIaWFjRWWAzs6GJzF3Hf5FYTSlZebCVdYmgh2PiXqRPt3BBaeV5nAFRDFHWrI1rufCIFwqezVzLVIEpxy8t7aL8LyVfVGw6PUYatTub0-uJmznstJWHkqFpSMuhaueEnn0ywz2-cLiudPVhDoqMNxHmTQIZf-mEiugRR6Sy9jH37PRmRdpuavfPkGyjVuESN%7EGNreyoXMsWEUORIQ2E3RKLt5w__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=13">View the items in Senate House Library, University of London, England, UK</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/12">Pitt Rivers Museum, University of Oxford, UK</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/12" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/935a867b7461a4813f47661e218d7728.jpg?Expires=1796860800&amp;Signature=rPysAocB3Jdh00W2AZkmlBD52Jo-SsEBDfRklOWdbegu5ezBeKjJhVNdYdRVGbghT462OBfXeG8JRltswwpiXMhA8CGIl%7EeBpbkP4PJXSe2GJTBA-RcAwBkxj1RuH24951Q26Vg%7E92UwOobULmIjIkQGOWIPwKieG2PylokScuF18LFsfOrTzGWbA5-A5E4hpWS0mUq2Er%7EIMyqBaSs6NFXRBvWchnfS%7ENTO4%7EQuUa5cRx1sVRYIw7fHJpdHHQiZYca51wWp09-si5Rmbxt0ZhMpTWYhnest%7ETSuz7Om8pkqoEltJ55LI2Ap6MIWHTETUZHSy8MTW9x9Mg0iD4wjvg__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=12">View the items in Pitt Rivers Museum, University of Oxford, UK</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/11"><em>Y Drysorfa</em></a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/11" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/c5ae07e6c8c961d333da4e7ac7879466.jpg?Expires=1796860800&amp;Signature=O7FeRXrCG7fDIi2Ab7ufDdGs0kmt45ZI8jXORQf0GBzUYWHpR3rrH0GpKWODhp9h5EGzgvTzoGZplaUUqWx%7EbjBUlNZsuyLt1pD10moshmoY00K9QWxAryCSlB9R%7EdHlXdkEUjMHUKk-RJBUstAsqoL8kj1QZ15%7Ek7RMj-Ff0DMCsaqZg-i8agOWKxpl6Biybq5KlG0h6cs978hSqwOtcwLHlY9j5-rhnw5sImVArjyNskfidhpkUnMaOlI4QDYFjD4tQIKrJPv-9M26BjnmGxWXYFf9wtdZURVBzQac2vGLFCEq8cig41taQwFmM39KPTW38T%7EyfpKblX1wxy0uHw__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=11">View the items in <em>Y Drysorfa</em></a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/9">University of Cambridge Centre of South Asian Studies Archive</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/9" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/f0b57afef77fd24da0746419bb9d798a.jpg?Expires=1796860800&amp;Signature=eOPyPhobAvyudR5ihxIRF67TkyLaJgjjMLvWheQs8x3TJwcliacQkWxfQhZV1jYSmn2mFoYfzRbE8%7Evoe3oy0SKhvUzm0qMtuD78WSogXo1MlO66uk4h4EbnhX5huODzPyC87DhRPAAFu4rtA4vWH4XaB%7ETk25uMXQ1UAixo43vKVPRXhZtRjxmJ9MaCKRvecV4IQJ2PEGW7uAD%7E3Mxo2CHezQ%7EMM90LDklpEwSjuwYySa0z38Wu0bz0RFi6DVVzfb6-yXLWIA1owNfzhWEDVmlC2D3VhkDgBIxhdvOMeh6b1wDqQ7hjsFRekoyaq1gY436AvuHM7QP8TD0BEKB5Bg__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=9">View the items in University of Cambridge Centre of South Asian Studies Archive</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/8">Jan and Mike Harris-Edge Collection</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/8" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/b69c3ed44489cf462d4abe6ee3817102.jpg?Expires=1796860800&amp;Signature=eJrrMKBbZRUQc9sLzAPStWvJC-ov2i4FR7Jb-9UknabJ%7E98Eqj2b9vJBBwnMdty4DFtgh%7E0fB6rK%7EGeAlw9RzHDrGTRhgW6xv0AcSXeFGt8jVvdKWi5yivpJqYm4whSd3ncy49EUU4G4bq1RV3lJWwk4oYX-Rjn%7EaVGa1g8CaGHs19df%7ErfbucIfF%7En7Ae7eqG1gKRir6qHwICiULdT0spJ7ZPGQaIeNkIjb%7EK6t5BZ6E3DjSNMS06jcK7gbiCqEEwkRX3hNSPFWG71mmLtDc-46D3Z0j8wcYbwY2Eh5G5Pvo1CsyZgKGqj3jabO-OxuvFP4HyTXidPtsvT8QM3xHg__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=8">View the items in Jan and Mike Harris-Edge Collection</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/7">British Library, London, UK</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/7" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/cf8782a912b2a12e4af93dc64fe29b90.jpg?Expires=1796860800&amp;Signature=FmlRBO1Z-kUHu2HL%7E0BL0EE5G498Pg89VrN-fFtAtC6hkD6gAsfRKp1LoBZMhIy4JXBkiq%7EAuYH5Ia4PS48-4oZgyPAaWOsUh3Pl3ZB9f0xAB4Sg0KMcDhF7kLJWMmP7llrvd0iVBI7BFqukhKiftJex6-P6uYSakOnyt7Udq1wQB7PPL2DWc8LYqHwzM5uUkVoJIhmMsvHI2wiSLaIU13SW6TNCflNgxoloSOUTnQcTvTe8QvBgAdQEgg5-LkBARza6QcKFS4Xe7Mhjk4IHXFGLfIYaNGSxoyOWETxVIhrDCHaxiHfqaDq4r9atddlApG3BwQmEdaVpJRbikEpfZw__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=7">View the items in British Library, London, UK</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/6">Places</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/6" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/a70ad200351437c5ff0f1a342522776d.jpg?Expires=1796860800&amp;Signature=LWTSnjF8y4hIJz3l6p4LeGXsSci4QOn58ppgajXUlAo0a%7EbPhHU4TVZSInA9Ydbkxul2Sg-KpkyLYcmWe85Leafo1R85X1iAcLL9sUllasxgQ0XgwABCJAg5RTEd2Vc5qeoT1YhUSY9BVtMFEN20PsmPTkKIdDcp3dVYDA3Bt0gquOWjfB9UMMOoEn6dKVJOK6-MItcNt2ddoxx8gVmh5Cktp97lODomdMLokVwFelRjE6lijfUqTKb80jgPm1l08dt20BwhS0xkwPG9TdM0y7J0UKuu9kMP%7EMUqMj9g%7EnKh7j%7EZC1gqfHSwMSxpSnqkXsYrwXA4nigm%7EeWH%7Eb81LQ__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=6">View the items in Places</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/5">May Collection</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/5" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/12841c03e96b7c8cb6a325b60b1ee738.jpg?Expires=1796860800&amp;Signature=b0pysYvqjhnyl2J02oyAIiFXk0CO2fsWCY4F9AH6jVrXrjYRIf6naAzB1SOzToR16VHXYHOeQG2VRWnphetZV%7E%7EbTdXJTDK%7Ew%7E-rVOjaRO8osg2wqvWjjMs9laghEYTfBgwFPWMojoxk9tkMHx1e0tdrdfFlhRkExyYn88%7EJz4DInyiolnmE8pdqQf2hcP3ZaWUQHIVkgiOKm6MNRSsW8PYEpcntNizwVZSVA-Ul5PMxmBHJVlyMcbQKIBFrUEuncFejhfcPepmEnWyhDi2QF0MnH-OVxT6CBw-Os5NsU4z9uF9CJwktMm19qAC%7Es81CRj3GbqB-naHv-nKZYmTrDA__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                    <div class="collection-description">
+                <p>Family papers of Andrew May</p>            </div>
+                        <p class="view-items-link"><a href="/items/browse?collection=5">View the items in May Collection</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/4">Calvinistic Methodist Archive, National Library of Wales, Aberystwyth, UK</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/4" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/3ab2a2096c0a2ba94bd46c6324118488.jpg?Expires=1796860800&amp;Signature=fnGkcf06vURTFBdYJKriWS799euuxjCmclPO9ao8nVD4ZiKnFQ18GfJt8Rxm1WdrgjHOu91dH5AUX1g2tvOlElJbEwAz8-NJ8glr4i8YKEXQDhkjcsXAjhdlsy0i%7E4PPeAvFOnhWOcYh5T5qnNvyMOCwuugQ6iqnmMN8Ol0HrPBx%7EimUqRduIsW0ouQdANS7hTqcUuZ4HQLSiiuTT8CMJd2tqXGvDhztFkPDFiX4cu1abQ3q6YSrsHm7VAcet-gt6F2USv2JdOZsmI6uczJYm3vApnBEjrIhQxkO8hR6ksZRZFa9AWH58pnRsrAnc2P0Ed-tm0Qty%7E9HiBBXRH6f%7EQ__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=4">View the items in Calvinistic Methodist Archive, National Library of Wales, Aberystwyth, UK</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/3">Bibliography</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/3" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/3919666084736b3eb1a82d361e0d7c5c.jpg?Expires=1796860800&amp;Signature=PLLGZDzV06jOCrd0NW9v6OsRuAFd6mDFpgtG6VkZuUhHtnfvX8NNH24nm9g7akjNYBri9auCZkghOTzXJa2mFCeGSu4KvaK7faYSM1MH8bb9qI1lz8zOncPkrnbka5xHjLCANwyHktjXcy7v7bNRA0xohvKhlZ7ECumMrgVv0A5rNG92Qq-LU6oeLm-Ti1VZdQno0FMMgiljXy4qZ%7El8Cv0Yj2r6QwP7EiD0oonZL94MM4wnhNfwvSvQvm9pi%7EaU2IXWL8q6%7E6Oo1OtK%7E7QPbCJVzgLDEe77Dgza3bd3K1eHzNXLBwGlve-PUZe2LoWdm7ShURzHN89PxwuvE0pr6w__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=3">View the items in Bibliography</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/2">People</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/2" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/c53c231c9e8ae34d7fc899ee76680a47.jpg?Expires=1796860800&amp;Signature=ss-QW%7ECEtsK8htdwE0aisc401Hdk-JTiai1BdyLUIuBXHQeQrXZj27sHnVCaP0PuzssNFloSZxBBRXFSC4jeVUSm8VSNvySylM-sQ4fz7ApWtAiO0TzuZLklsHh5c%7EaCffLwGYfU%7EX-2LcFq5oHVzJX7qEp9RdlgYI1GOEpKGe5toCA2%7EcQq3alwzSGg9ngglcgH9PUxmt3ifpHK0-KNYdOuS7zDFckGpP6%7EqqgR70-pSre7n6kVYpIfFnBecGvTnbxdz12Nev8WlZRBF4MbtxvpwrBbsIL-WNjmBhYZ-gEf2DW-3jcg-P52BgZFQMaqadw3N7KmsNOGdz-MYfhY5w__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=2">View the items in People</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+<div class="collection record">
+
+    <h2><a href="/collections/show/1">Loesch Collection</a></h2>
+
+    <div class="record-meta">
+                    <a href="/collections/show/1" class="image"><img src="https://d1y502jg6fpugt.cloudfront.net/60609/archive/square_thumbnails/74fabb890bb8487472b48202dba7bf8e.jpg?Expires=1796860800&amp;Signature=hbCXTGjZPg1I95dsmJK7IozeVmyUGKVRQORJ0BloppkM1LmP8cg8fpLPsjn19cuey%7E1Kf6zdudnunxzAUkVGzFGmVxDxusd3dQcR7Z9kb1BErd7xh9B-U1ejLnZfgBr%7EYQGH1EjC3-FBMBA2Ujmcn-wpT813biK0p%7EvP2c27Pl%7EaOxTIbFwLso-auher6QcKxNNTFr2NWFf5sbW5vZHI0U5WspHntjbIuTtMo91NMBXPweyohHOYKn1oCPOiDnWWCQbsfNhXw7dqxm6%7E1-ZXunsEyHAFpKbVvVY10U3qrXIWLuzA1AQAVRSFK4M4uV3HdAk9lMI%7EjCp-AOmZIx7%7Etg__&amp;Key-Pair-Id=K6UGZS9ZTDSZM" alt=""></a>            
+                        <p class="view-items-link"><a href="/items/browse?collection=1">View the items in Loesch Collection</a></p>
+            </div>
+</div><!-- end class="collection" -->
+
+
+
+
+</main><!-- end content -->
+
+<footer>
+
+    <div id="footer-content" class="center-div">
+                <div id="custom-footer-text">
+            <p><h3><strong>S</strong>hillong <strong>D</strong>igital <strong>A</strong>rchives <strong>D</strong>irectory<em><strong><br /></strong></em></h3>
+<a href="https://sdad.omeka.net/items/show/366" target="_blank" rel="noreferrer noopener"><em>Sdad</em></a> is a Khasi word meaning junction or confluence and connotes the cultural value when different people come together in place to share stories about the past that inform the present and shape the future.</p>
+        </div>
+                        <nav aria-label="Footer"><ul class="navigation">
+    <li>
+        <a href="/shillong_khasi">Noh Synñiang Lem</a>
+    </li>
+    <li>
+        <a href="/shillong">Contribute to Digital Shillong</a>
+    </li>
+    <li>
+        <a href="/items/browse">Browse All Items</a>
+    </li>
+    <li>
+        <a href="/about">About</a>
+    </li>
+    <li>
+        <a href="/contact">Contact Us</a>
+    </li>
+    <li>
+        <a href="/bleap1238">Endangered Archives Project</a>
+    </li>
+    <li>
+        <a href="/editorial-policy">Editorial Policy</a>
+    </li>
+    <li>
+        <a href="https://sdad.omeka.net/collections/show/22">Browse Community Contributions</a>
+    </li>
+    <li>
+        <a href="/collections/show/28">News, Events, Media</a>
+    </li>
+    <li>
+        <a href="https://mharrop.pages.gitlab.unimelb.edu.au/shillong/">Shillong Map with Historical Overlays and &quot;Locate Me&quot; Button</a>
+    </li>
+    <li>
+        <a href="/category">Browse by Entry Type</a>
+    </li>
+    <li>
+        <a href="/bleap">British Library Endangered Archive Project</a>
+    </li>
+</ul></nav>
+        <p>Proudly powered by <a href="http://omeka.org">Omeka</a>.</p>
+
+    </div><!-- end footer-content -->
+
+     
+</footer>
+
+<script type="text/javascript">
+    jQuery(document).ready(function(){
+        Omeka.showAdvancedForm();
+        Omeka.skipNav();
+        Omeka.megaMenu();
+        Berlin.dropDown(); 
+        Berlin.manageNavVisibility();
+    });
+</script>
+
+</body>
+
+</html>
