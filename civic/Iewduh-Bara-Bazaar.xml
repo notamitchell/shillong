@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Iewduh / Bara Bazaar</title>
+        <title>Iewduh / Bara Bazaar</title>
       </titleStmt>
       <publicationStmt>
         <publisher>Digital Shillong</publisher>
@@ -22,7 +22,7 @@
   <standOff>
     <listPlace>
       <place xml:id="subject">
-        <placeName type="main">Iewduh / Bara Bazaar</placeName>
+        <placeName type="main">Iewduh / Bara Bazaar</placeName>
         <location>
           <geo>25.576800 91.875732</geo>
         </location>
@@ -38,7 +38,7 @@
   <text>
     <body>
       <div>
-      <p>This is a stub entry - you can help us to add further information through a <ref target="index">Community Contribution</ref> or via Comments at the bottom of the page.</p>
+      <p>This is a stub entry - you can help us to add further information through a <ref target="civic?id=Page-shillong">Community Contribution</ref> or via Comments at the bottom of the page.</p>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Bazaar-or-Market">Bazaar or Market</ref></cell></row><row><cell>Source</cell><cell>This place was featured in the legend of the Shillong Guide Map (1925) as Bara Bazar.</cell></row><row><cell>Source</cell><cell>Shillong Guide Map Surveyed 1939-1940. Scale 4 Inches to a Mile. Published under the direction of Brigadier Sir E.O. Wheeler, M.C., Surveyor General of India. Third Edition (1946). The Shillong Guide Map 1946 lists this Bara Bazar under the heading BAZARS &amp; MARKETS.</cell></row><row><cell>Source</cell><cell>This place was featured on the 1880 Sketch Map of Shillong as "Yodo Bazar". The place appears as a misshapen oval. To the south-west is Regt Bazar. To the north is Rowlatt Road.</cell></row><row><cell>Geo Location</cell><cell>25.57679958816339, 91.87573167889913</cell></row></table>
       </div>

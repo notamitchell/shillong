@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Thomas Jones, Cherrapoonjee [Sohra] to John Roberts, Liverpool, [January] 1842,  Y Dyrsorfa , Rhif CXXXIX Llyfr XII (Gorphenaf [July] 1842): 218-19.</title>
+        <title>Thomas Jones, Cherrapoonjee [Sohra] to John Roberts, Liverpool, [January] 1842, Y Dyrsorfa, Rhif CXXXIX Llyfr XII (Gorphenaf [July] 1842): 218-19.</title>
         <author>Thomas Jones</author>
       </titleStmt>
       <publicationStmt>
@@ -23,7 +23,7 @@
   <standOff>
     <listPlace>
       <place xml:id="subject">
-        <placeName type="main">Thomas Jones, Cherrapoonjee [Sohra] to John Roberts, Liverpool, [January] 1842,  Y Dyrsorfa , Rhif CXXXIX Llyfr XII (Gorphenaf [July] 1842): 218-19.</placeName>
+        <placeName type="main">Thomas Jones, Cherrapoonjee [Sohra] to John Roberts, Liverpool, [January] 1842, Y Dyrsorfa, Rhif CXXXIX Llyfr XII (Gorphenaf [July] 1842): 218-19.</placeName>
         <location>
           <geo>25.277734 91.729242</geo>
         </location>

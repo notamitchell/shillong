@@ -129,7 +129,7 @@
       <relation name="references" active="#subject" passive="civic?id=Mawtawar-Ride"><desc>Mawtawar Ride</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Mawprem-Road"><desc>Mawprem Road</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Mawpat-Ride"><desc>Mawpat Ride</desc></relation>
-      <relation name="references" active="#subject" passive="civic?id=Mawlai-Gate"><desc>Mawlai Gate</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Mawlai-Gate"><desc>Mawlai Gate</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Mawkhar-Road"><desc>Mawkhar Road</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Mawkhar-East-Road"><desc>Mawkhar East Road</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Marris-Road"><desc>Marris Road</desc></relation>
@@ -209,7 +209,7 @@
       <relation name="references" active="#subject" passive="civic?id=Beauchamp-House"><desc>Beauchamp House</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Beauchamp-Cottage"><desc>Beauchamp Cottage</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Bara-Bazar-Road"><desc>Bara Bazar Road</desc></relation>
-      <relation name="references" active="#subject" passive="civic?id=Iewduh-Bara-Bazaar"><desc>Iewduh / Bara Bazaar</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Iewduh-Bara-Bazaar"><desc>Iewduh / Bara Bazaar</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Bamfylde-Road"><desc>Bamfylde Road</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Ballydene"><desc>Ballydene</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Assam-Survey-Office"><desc>Assam Survey Office</desc></relation>

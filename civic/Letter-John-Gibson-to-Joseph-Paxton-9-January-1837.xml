@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Letter:  John Gibson  to Joseph Paxton, 9 January 1837</title>
+        <title>Letter: John Gibson to Joseph Paxton, 9 January 1837</title>
         <author>John Gibson</author>
       </titleStmt>
       <publicationStmt>
@@ -23,7 +23,7 @@
   <standOff>
     <listPlace>
       <place xml:id="subject">
-        <placeName type="main">Letter:  John Gibson  to Joseph Paxton, 9 January 1837</placeName>
+        <placeName type="main">Letter: John Gibson to Joseph Paxton, 9 January 1837</placeName>
         <location>
           <geo>25.129412 91.749143</geo>
         </location>

@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Thomas Jones, Cherrapoonjee [Sohra] to John Roberts, Liverpool, 28 July 1841,  Y Dyrsorfa , Rhif CXXXI Llyfr XI (Tachwedd [November] 1841): 345-9.</title>
+        <title>Thomas Jones, Cherrapoonjee [Sohra] to John Roberts, Liverpool, 28 July 1841, Y Dyrsorfa, Rhif CXXXI Llyfr XI (Tachwedd [November] 1841): 345-9.</title>
         <author>Thomas Jones</author>
       </titleStmt>
       <publicationStmt>
@@ -23,7 +23,7 @@
   <standOff>
     <listPlace>
       <place xml:id="subject">
-        <placeName type="main">Thomas Jones, Cherrapoonjee [Sohra] to John Roberts, Liverpool, 28 July 1841,  Y Dyrsorfa , Rhif CXXXI Llyfr XI (Tachwedd [November] 1841): 345-9.</placeName>
+        <placeName type="main">Thomas Jones, Cherrapoonjee [Sohra] to John Roberts, Liverpool, 28 July 1841, Y Dyrsorfa, Rhif CXXXI Llyfr XI (Tachwedd [November] 1841): 345-9.</placeName>
         <location>
           <geo>25.277734 91.729242</geo>
         </location>

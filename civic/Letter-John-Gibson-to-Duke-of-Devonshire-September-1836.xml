@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Letter:  John Gibson  to Duke of Devonshire, September 1836</title>
+        <title>Letter: John Gibson to Duke of Devonshire, September 1836</title>
         <author>John Gibson</author>
       </titleStmt>
       <publicationStmt>
@@ -23,7 +23,7 @@
   <standOff>
     <listPlace>
       <place xml:id="subject">
-        <placeName type="main">Letter:  John Gibson  to Duke of Devonshire, September 1836</placeName>
+        <placeName type="main">Letter: John Gibson to Duke of Devonshire, September 1836</placeName>
         <location>
           <geo>25.283797 91.719360</geo>
         </location>

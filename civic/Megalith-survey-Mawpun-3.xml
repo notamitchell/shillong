@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Megalith survey:  Mawpun #3</title>
+        <title>Megalith survey: Mawpun #3</title>
         <author>SDAD Collective</author>
       </titleStmt>
       <publicationStmt>
@@ -23,7 +23,7 @@
   <standOff>
     <listPlace>
       <place xml:id="subject">
-        <placeName type="main">Megalith survey:  Mawpun #3</placeName>
+        <placeName type="main">Megalith survey: Mawpun #3</placeName>
         <location>
           <geo>25.567990 91.836084</geo>
         </location>

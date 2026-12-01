@@ -282,7 +282,8 @@ def inline_text(et):
 
 
 def strip_tags(s):
-    return html.unescape(re.sub(r"<[^>]+>", " ", s or "")).strip()
+    s = re.sub(r"</?(em|i|strong|b|u|span|a|cite|sup|sub)\b[^>]*>", "", s or "", flags=re.I)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 
 
 # ---------------------------------------------------------------- load
@@ -764,6 +765,22 @@ def main():
             title = strip_tags(tm.group(1)) if tm else s
             write_page(civic, target, title, body)
             made_pages.append((s, target, title))
+    # Home: the Omeka home page (link to Contribute, featured items, recently added)
+    featured = [it for it in items if it.get("featured")]
+    recent = sorted(items, key=lambda it: it.get("added") or "", reverse=True)[:10]
+    li = lambda its: "<list>" + "".join(f'<item><ref target="{entry_href(slug_of[it["id"]][0])}">{xesc(slug_of[it["id"]][1])}</ref></item>' for it in its) + "</list>"
+    body = ['<p><ref target="civic?id=Page-shillong">Contribute to Digital Shillong!</ref></p>']
+    if featured:
+        body += ["<head>Featured</head>", li(sorted(featured, key=lambda it: sort_key(slug_of[it["id"]][1])))]
+    body += ["<head>Recently added</head>", li(recent), '<p><ref target="aToZ">Browse all items</ref></p>']
+    write_page(civic, "Home", "Digital Shillong", body)
+
+    # Contact: Omeka's contact form can't run on a static site
+    write_page(civic, "Page-contact", "Contact Us", [
+        '<p>If you would like to contribute your story, please go to <ref target="civic?id=Page-shillong">Digital Shillong</ref>.</p>',
+        f'<p>To send us comments and suggestions, please use the <ref target="{OMEKA}/contact">contact form on the Omeka site</ref> for now.</p>'])
+    made_pages.append(("contact", "Page-contact", "Contact Us"))
+
     json.dump([{"omeka": s, "entry": t, "title": ti} for s, t, ti in made_pages],
               open(os.path.join(root, "_omeka", "pages-made.json"), "w"), indent=1)
 
@@ -800,8 +817,8 @@ def write_page(civic, slug, title, body):
 
 
 # Omeka simple-page slugs -> site page entry files (others become Page-<slug>)
-PAGE_FILES = {"shillong": "Home", "about": "About"}
-PAGE_TARGETS = {"shillong": "index", "about": "about", "items": "aToZ", "contact": OMEKA + "/contact",
+PAGE_FILES = {"about": "About"}
+PAGE_TARGETS = {"about": "about", "items": "aToZ", "contact": "civic?id=Page-contact",
                 "browse-community-contributions": "civic?id=Collection-Digital-Shillong-Community-Contributions"}
 
 
