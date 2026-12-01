@@ -111,12 +111,12 @@ body { background-color: var(--paper); }
 .nav-links {
     max-width: var(--column);
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 26px;
 }
 
 .nav-links li a {
     position: relative;
-    padding: 15px 20px;
+    padding: 15px 14px;
     font-size: 0.92rem;
     letter-spacing: 0.02em;
     color: var(--sage-light);
@@ -129,7 +129,7 @@ body { background-color: var(--paper); }
 .nav-links li a:hover::after {
     content: "";
     position: absolute;
-    left: 20px; right: 20px; bottom: 0;
+    left: 14px; right: 14px; bottom: 0;
     height: 3px;
     border-radius: 3px 3px 0 0;
     background: var(--moss-bright);
