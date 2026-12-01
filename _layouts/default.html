@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% if page.url == "/" %}Carlton Common Ground{% else %}Carlton Common Ground - {{ page.title }}{% endif %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="styles/site.css?v={{ site.time | date: '%s' }}">
+    <!-- Visual refresh: layered over site.css (hierarchy, masthead, reading type, footer) -->
+    <link rel="stylesheet" type="text/css" href="styles/refresh.css?v={{ site.time | date: '%s' }}">
+</head>
+    {% assign here = page.url | remove: '.html' %}
+    <body class="{% if here == '/' or here == '/index' %}is-home{% else %}is-inner{% endif %}">
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="wrapper">
+        
+        <!-- Banner Image Component: starts on the bottom third of the
+             source image, then drifts upward as the page scrolls
+             (see scripts/banner-parallax.js) -->
+        <header class="banner-container">
+            <!-- Source: State Library Victoria, https://handle.slv.vic.gov.au/10381/92019 -->
+            <div class="banner-image" role="img" aria-label="Historic survey plan of Carlton, showing the street grid, allotments and owners' names, the University Reserve and the Carlton Gardens"></div>
+            <div class="masthead">
+                <a class="site-title" href="index">Carlton Common Ground</a>
+                <p class="site-tagline">Community histories of the campus precinct, 1850s&ndash;1950s</p>
+            </div>
+        </header>
+
+        <!-- Top Navigation Bar -->
+        <nav class="main-nav" aria-label="Main">
+            <ul class="nav-links">
+                <li><a href="index"{% if here == '/' or here == '/index' %} aria-current="page"{% endif %}>Home</a></li>
+                <li><a href="aToZ"{% if here == '/aToZ' or here == '/civic' %} aria-current="page"{% endif %}>Entries</a></li>
+                <li><a href="map"{% if here == '/map' %} aria-current="page"{% endif %}>Map</a></li>
+                <li><a href="map3d"{% if here == '/map3d' %} aria-current="page"{% endif %}>3D Map</a></li>
+                <li><a href="search"{% if here == '/search' %} aria-current="page"{% endif %}>Search</a></li>
+                <li><a href="about"{% if here == '/about' %} aria-current="page"{% endif %}>About</a></li>
+                <li><a href="resources"{% if here == '/resources' %} aria-current="page"{% endif %}>Resources</a></li>
+            </ul>
+        </nav>
+
+        <!-- Work-in-progress notice, shown on every page -->
+        <aside class="wip-notice" aria-label="Work in progress">
+            <p>
+                <span class="wip-badge">Work in progress</span>
+                <span class="wip-text">We're still building Carlton Common Ground, and you can help. Know something about a person or place here? Add it using the form at the bottom of any entry, or <a href="new">suggest a new entry</a>. <a href="about#contribute">How to contribute</a></span>
+            </p>
+        </aside>
+
+        <!-- Main Layout -->
+        <div class="layout-container">
+            
+            <!-- Main Copy Placeholder -->
+            <main class="main-content" id="main" tabindex="-1">
+               {{ content }}
+            </main>
+
+        </div>
+
+        <!-- Footer Module -->
+        <footer class="main-footer">
+            <div class="footer-content">
+                <p class="footer-title"><a href="index">Carlton Common Ground</a></p>
+                <ul class="footer-links">
+                    <li><a href="index">Home</a></li>
+                    <li><a href="aToZ">Entries</a></li>
+                    <li><a href="electoral-rolls">Electoral rolls</a></li>
+                    <li><a href="new">Suggest a new entry</a></li>
+                    <li><a href="about">About</a></li>
+                    <li><a href="resources">Resources</a></li>
+                        <li><a href="admin/">Admin</a></li>
+                </ul>
+                <div class="footer-attribution">
+                    Produced and published by the <a href="https://melbournehistoryworkshop.com/">Melbourne History Workshop</a>, 
+                    <a href="https://arts.unimelb.edu.au/school-of-historical-and-philosophical-studies">School of Historical & Philosophical Studies</a>, The University of Melbourne, 
+                    in collaboration with the 
+                    <a href="http://www.cchg.asn.au/">Carlton Community History Group</a>.
+                </div>
+                <div class="footer-funding">
+                    <a href="https://www.unimelb.edu.au/" class="footer-crest"><img src="images/unimelb-logo.svg" alt="The University of Melbourne" width="96" height="96"></a>
+                    <p>This project was funded through the University of Melbourne Civic and Community Impact Fund.</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+    
+
+<script src="scripts/banner-parallax.js?v={{ site.time | date: '%s' }}"></script>
+
+
+  </body>
+</html>

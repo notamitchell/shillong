@@ -1,0 +1,51 @@
+---
+layout: default
+---
+<!-- Map of every entry that had a location on the Omeka site (Geolocation
+     plugin). The points come from data/places.json, which
+     tools/omeka_to_tei.py writes. For historical map overlays, see the
+     separate Shillong historical map linked below the map. -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<h1>{{ page.title }}</h1>
+<p>Every entry with a location. Select a point to open its entry. For historical map overlays and a “Locate me” button, see the <a href="https://mharrop.pages.gitlab.unimelb.edu.au/shillong/" target="_blank" rel="noopener">Shillong map with historical overlays</a>.</p>
+<p class="data-status" id="mapStatus" aria-live="polite">Loading the map…</p>
+<div id="entryMap" style="height:70vh;min-height:420px;border:1px solid #ccc;border-radius:4px"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(async function () {
+  const status = document.getElementById('mapStatus');
+  const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const map = L.map('entryMap').setView([25.5788, 91.8933], 13);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+  let places;
+  try {
+    places = await (await fetch('data/places.json?v={{ site.time | date: "%s" }}')).json();
+  } catch (e) {
+    status.textContent = 'Sorry, the map data could not be loaded.';
+    return;
+  }
+  const focus = new URLSearchParams(location.search).get('entry');
+  const markers = [];
+  let focused = null;
+  places.forEach((p) => {
+    const m = L.circleMarker([p.lat, p.lng], { radius: 7, weight: 2, color: '#7a2e1f', fillColor: '#c2552f', fillOpacity: 0.8 });
+    m.bindPopup(`${p.thumb ? `<img src="${esc(p.thumb)}" alt="" style="max-width:120px;display:block;margin-bottom:6px">` : ''}
+      <strong><a href="civic?id=${encodeURIComponent(p.slug)}">${esc(p.title)}</a></strong>
+      ${p.type ? `<br><small>${esc(p.type)}</small>` : ''}${p.address ? `<br><small>${esc(p.address)}</small>` : ''}`);
+    m.addTo(map);
+    markers.push(m);
+    if (focus && p.slug === focus) focused = m;
+  });
+  if (focused) {
+    map.setView(focused.getLatLng(), 17);
+    focused.openPopup();
+  } else if (markers.length) {
+    // Fit to the points near Shillong; a few items are elsewhere in the hills
+    const near = markers.filter((m) => m.getLatLng().distanceTo([25.5788, 91.8933]) < 15000);
+    map.fitBounds(L.featureGroup(near.length ? near : markers).getBounds().pad(0.05));
+  }
+  status.textContent = `${markers.length} entries on the map.`;
+})();
+</script>

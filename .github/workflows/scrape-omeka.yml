@@ -1,0 +1,33 @@
+name: Scrape Omeka
+
+# Run by hand (Actions tab > Scrape Omeka > Run workflow). Pulls the content of
+# sdad.omeka.net through its API into _omeka/ and files/, and commits it.
+on:
+  workflow_dispatch:
+    inputs:
+      with_files:
+        description: "Also download images and files (large)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scrape
+        run: python tools/scrape_omeka.py ${{ inputs.with_files && '--with-files' || '' }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add _omeka $( [ -d files ] && echo files )
+          git commit -m "Scrape sdad.omeka.net content" || echo "Nothing new"
+          git push

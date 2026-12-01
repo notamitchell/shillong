@@ -1,0 +1,45 @@
+theme: jekyll-theme-cayman
+
+# The Apps Script web app (/exec URL) that receives contribution form entries
+# (apps-script/Code.gs, setup in apps-script/README.md). Leave empty to keep
+# the form unconnected: it then only previews and downloads.
+contribution_endpoint: "https://script.google.com/macros/s/AKfycbxKYO3HIIwoNWI7ZHyxHvDz9wsvFgQT0KUL3kHgztqtNDaITvjH-uaQiTLEfdGbm2LX/exec"
+
+# Site pages kept as entries in civic/, so the team can suggest edits to them
+# the same way as any entry: the front page, Featured pages, About and
+# Resources. Each has a small .md page (layout: entry, entry_id: <file
+# name>). They look like ordinary pages, are left out of search, and have a
+# small "Suggest an edit" link instead of the contribution form.
+site_pages: [Home, Featured-pages, About, Resources]
+
+# Entries whose file was renamed: old file name -> new file name. An old
+# address (civic?id=<old>) forwards to the new one, so links from outside
+# the site keep working.
+renamed_entries:
+  Hogan-Ellen: Ellen-Hogan
+
+defaults:
+  # Applies to every page unless a more specific rule below overrides it.
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: default
+      overrideCommunityContributionForm: true
+
+  # The civic encyclopedia-entry page: needs the entry layout, XML lookup path,
+  # and the contribution form turned on.
+  - scope:
+      path: "civic.md"
+    values:
+      layout: entry
+      EACCPFpath: "civic"
+      overrideCommunityContributionForm: false
+
+  # Facet-list pages: same layout, each just names which slice of
+  # the directory data it shows. Add a new scope block here for each new facet.
+  - scope:
+      path: "electoral-rolls.md"
+    values:
+      layout: facet-list
+      facet: "electoral-rolls"

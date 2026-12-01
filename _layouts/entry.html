@@ -1,0 +1,514 @@
+---
+layout: default
+---
+{{ content }}
+
+<div id="encyclopedia-entry" class="entry-card">
+<p class="loading">Loading record...</p>
+</div>
+
+<script src="scripts/data.js?v={{ site.time | date: '%s' }}"></script>
+<!-- Street order for "Next door in the directories", as on the maps -->
+<script src="scripts/map-common.js?v={{ site.time | date: '%s' }}"></script>
+<!-- Renders entries written in TEI (schema/carlton.odd) -->
+<script src="scripts/tei.js?v={{ site.time | date: '%s' }}"></script>
+<script type="module">
+// Helper: Cleans up the incoming prefilled ID parameter to ensure a valid, safe filename
+function slugifyId(text) {
+  return text
+    .toString()
+    .replace(/\s+/g, '-')             // Replace spaces with -
+    .replace(/[^a-zA-Z0-9_\-]/g, '')  // Strip anything that isn't alphanumeric, underscore, or dash
+    .replace(/\-\-+/g, '-');          // Collapse multiple consecutive dashes
+}
+
+  
+  // The Apps Script that receives suggestions (_config.yml)
+  const ENDPOINT = {{ site.contribution_endpoint | default: '' | jsonify }};
+
+  const CONFIG = {
+    path: '{{ page.EACCPFpath }}',
+    overrideForm: '{{ page.overrideCommunityContributionForm }}' === 'true',
+    // Site pages (front page, Featured pages, About) are entries too, listed
+    // in _config.yml. Their own .md page names the entry with entry_id.
+    sitePages: {{ site.site_pages | jsonify }},
+    entryId: {{ page.entry_id | jsonify }},
+    // Old file name -> new, for entries that were renamed (_config.yml)
+    renamedEntries: {{ site.renamed_entries | jsonify }}
+  };
+
+  // 1. Get the ID from the page (site pages) or the URL (e.g., ?id=EM02472)
+  const urlParams = new URLSearchParams(window.location.search);
+  const fileId = CONFIG.entryId || urlParams.get('id');
+  const isPreview = urlParams.get("preview") === "true";
+  // In preview mode the id is the file's URL, so go by its file name
+  const fileSlug = isPreview && fileId ? decodeURIComponent(fileId.split(/[?#]/)[0].split('/').pop()).replace(/\.xml$/, '') : slugifyId(fileId || '');
+  const isSitePage = (CONFIG.sitePages || []).includes(fileSlug);
+
+  // A renamed entry's old address forwards to its new one
+  const renamedTo = !isPreview && !CONFIG.entryId && (CONFIG.renamedEntries || {})[fileSlug];
+  if (renamedTo) {
+    urlParams.set('id', renamedTo);
+    window.location.replace(`${window.location.pathname}?${urlParams}${window.location.hash}`);
+  }
+
+  // In preview mode (the submission review page's preview frame), hide the
+  // site chrome so the frame shows the article itself.
+  if (isPreview) {
+    const previewStyle = document.createElement('style');
+    previewStyle.textContent = '.banner-container, .main-nav, #directoryPanelWrapper, .main-footer { display: none !important; }';
+    document.head.appendChild(previewStyle);
+  }
+  
+  const entryContainer = document.getElementById('encyclopedia-entry');
+  if (isSitePage) {
+    entryContainer.classList.add('site-page');
+    // Opened as civic?id=…: the "Carlton Common Ground" line above entries isn't wanted
+    if (!CONFIG.entryId) entryContainer.parentElement.querySelectorAll(':scope > h2').forEach((h) => h.remove());
+  }
+
+  // Helper function to inject the Google Form
+  // kept: the authors' names when the entry is kept as they wrote it
+  function showContributionForm(recordId, isExisting = false, kept = null) {
+    if (isPreview) return;
+    if (isSitePage) {
+      if (isExisting && !kept) showPageSuggest(recordId);
+      return;
+    }
+    // If the override config is active, exit early without displaying the form
+    if (CONFIG.overrideForm) {
+      return; 
+    }
+    
+    const articleId = recordId || 'Unknown ID';
+    const encodedId = encodeURIComponent(articleId);
+    // The form fills in what it can from the directory and electoral roll
+    // records: "entry" names the published entry to start from (it wins where
+    // they disagree), and "new" says there's no entry yet
+    const googleFormUrl = `form.html?id=${encodedId}${isExisting ? `&entry=${encodeURIComponent(slugifyId(articleId))}` : '&new'}`;
+
+    // Adjust text based on whether the article was loaded or missing
+    const heading = isExisting ? "Know more about this?" : "There's no entry for this yet";
+    const bodyText = isExisting
+      ? `Suggest additions or corrections below.`
+      : `This is record <strong class="record-name">${articleId}</strong>. Know something about it? Suggest an entry below.`;
+
+    const esc = (s) => s.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
+    const names = kept && kept.length > 1 ? `${kept.slice(0, -1).join(', ')} and ${kept[kept.length - 1]}` : kept && kept[0];
+    const formHtml = kept ? `
+      <div class="contribution-container kept-note">
+        <p><strong>This entry is kept as ${names ? esc(names) : 'its author'} wrote it.</strong> It isn’t open for suggested changes. If you know something more, or spot an error, please <a href="about#contact">contact us</a>, or <a href="new">suggest a new entry</a> of your own.</p>
+        ${ENDPOINT && entryText ? `<p class="open-request"><button type="button">Ask for this entry to be opened to suggested changes</button> <span class="open-status" role="status"></span></p>` : ''}
+      </div>
+    ` : `
+      <div class="contribution-container">
+        <h2>${heading}</h2>
+        <p>${bodyText}</p>
+        <iframe src="${googleFormUrl}" title="Contribution form" class="contribution-frame">
+          Loading…
+        </iframe>
+      </div>
+    `;
+
+    // Append to existing entry content or replace empty content
+    if (isExisting) {
+      entryContainer.insertAdjacentHTML('beforeend', formHtml);
+    } else {
+      entryContainer.innerHTML = formHtml;
+    }
+    if (kept) wireOpenRequest(recordId);
+
+    if (recordId) {
+      nameRecord(recordId);
+      addNeighbours(recordId, isExisting);
+    }
+  }
+
+  // A kept entry: a reader can ask for it to be opened to suggested changes.
+  // The request is the entry itself, sent again as a new version without
+  // "kept as written" and with a line in its revision history saying it was
+  // asked for, so it reaches the editors like any other submission (a row on
+  // the TEI submissions tab). Accepting it opens the entry; the editors ask
+  // the author first.
+  let entryText = '';
+  function openedVersion() {
+    const today = new Date().toISOString().slice(0, 10);
+    const line = `<change when="${today}" type="revised">A reader asked for this entry to be opened to suggested changes.</change>`;
+    return entryText
+      .replace(/(<availability\b[^>]*?)\s+status="restricted"/, '$1')
+      .replace(/\s*<p>Kept as the author wrote it[^<]*<\/p>/, '')
+      .replace(/(\n?[ \t]*)<\/revisionDesc>/, (m, indent) => `${indent}  ${line}${indent}</revisionDesc>`);
+  }
+  function wireOpenRequest(recordId) {
+    const box = entryContainer.querySelector('.open-request');
+    if (!box) return;
+    const status = box.querySelector('.open-status');
+    const button = box.querySelector('button');
+    button.addEventListener('click', async () => {
+      button.disabled = true;
+      status.className = 'open-status';
+      status.textContent = 'Sending…';
+      try {
+        const res = await fetch(ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            formVersion: 3, targetId: slugifyId(recordId), newEntry: false, records: [],
+            xml: openedVersion()
+          })
+        });
+        const result = await res.json();
+        if (result.status !== 'success') throw new Error(result.message || 'The request was not accepted.');
+        status.classList.add('ok');
+        status.innerHTML = 'Request received. You can also find our contact details on the <a href="about#contact">About page</a>.';
+        button.textContent = 'Asked';
+      } catch (err) {
+        button.disabled = false;
+        status.classList.add('error');
+        status.textContent = `Sorry, it didn’t send: ${err.message} Please try again in a moment.`;
+      }
+    });
+  }
+
+  // Site pages: a small "Suggest an edit" link at the foot of the page, for
+  // the wider team rather than the public. The form loads only when opened.
+  function showPageSuggest(recordId) {
+    const slug = slugifyId(recordId);
+    const box = document.createElement('details');
+    box.className = 'page-suggest';
+    box.innerHTML = `<summary>Suggest an edit to this page</summary>
+      <p>Suggested changes to this page are reviewed by the editorial collective.</p>`;
+    box.addEventListener('toggle', () => {
+      if (!box.open || box.querySelector('iframe')) return;
+      const frame = document.createElement('iframe');
+      frame.className = 'contribution-frame';
+      frame.title = 'Suggest an edit to this page';
+      frame.src = `form.html?id=${encodeURIComponent(slug)}&entry=${encodeURIComponent(slug)}`;
+      box.append(frame);
+    });
+    entryContainer.append(box);
+  }
+
+  // A numeric ID is a directory or electoral-roll record, which means nothing
+  // to a reader on its own. Name it by its listing instead, taken from the
+  // earliest year that has the record, e.g. "216 Young, Jno, Leicester Street
+  // (1930 directory)". Text IDs are already names, so they stay as they are.
+  async function nameRecord(recordId) {
+    if (!/^\d+$/.test(String(recordId).trim()) || !window.CGData) return;
+    let records;
+    try {
+      records = await CGData.forEntity(recordId);
+    } catch (err) {
+      return; // keep showing the number
+    }
+    const earliest = records
+      .filter((r) => r.listing)
+      .sort((a, b) => (a.year || 0) - (b.year || 0))[0];
+    if (!earliest) return;
+    const isRoll = earliest.source === 'Electoral roll';
+    // Electoral-roll listings start with the registration number, so use the
+    // voter's name and address instead when the record has them.
+    let name = isRoll && earliest.Surname && earliest.Address
+      ? `${[earliest['Given Names'], earliest.Surname].filter(Boolean).join(' ')}, ${earliest.Address}`
+      : earliest.listing;
+    if (earliest.street && !name.includes(earliest.street)) name += `, ${earliest.street}`;
+    const when = earliest.year ? ` (${earliest.year} ${isRoll ? 'electoral roll' : 'directory'})` : '';
+    document.querySelectorAll('.contribution-container .record-name').forEach((el) => {
+      el.textContent = name;
+      if (when) el.insertAdjacentText('afterend', when);
+    });
+  }
+
+  // "Next door in the directories": for each directory listing with this
+  // entityID, the listings either side of it on the same street and side.
+  // They come from the records' order, grouped as the maps group them
+  // (MapCommon.buildChains), so nothing is stored about neighbours.
+  // Each neighbour links to its own page: its entry, if it has one.
+  async function addNeighbours(recordId, isExisting) {
+    if (!window.CGData || !window.MapCommon) return;
+    let rows;
+    try {
+      const own = (await CGData.forEntity(recordId)).filter((r) => r.source === 'Directory');
+      if (!own.length) return;
+      const years = [...new Set(own.map((r) => r.year))];
+      const { chains, rawChains } = MapCommon.buildChains(await CGData.load({ source: 'Directory', years }));
+      rows = [];
+      chains.forEach(({ layer, year, street, side }) => {
+        const chain = rawChains[MapCommon.chainKey(layer, street, side)];
+        // == on purpose: "123" in the address matches the number 123
+        chain.forEach((r, i) => { if (r.entityID == recordId) rows.push({ year, street, side, r, prev: chain[i - 1], next: chain[i + 1] }); });
+      });
+      rows.sort((a, b) => a.year - b.year);
+    } catch (err) {
+      return; // nothing to show if the data can't be loaded
+    }
+    if (!rows.length) return;
+    const esc = MapCommon.escapeHtml;
+    const link = (r) => `<a href="civic?id=${encodeURIComponent(r.entityID)}">${esc(r.listing)}</a>`;
+    const items = rows.map(({ year, street, side, r, prev, next }) => `
+      <li>
+        <p class="nb-where"><span class="nb-year">${year}</span> ${esc(street)}${side ? `, ${esc(side.toLowerCase())} side` : ''}${r.pages ? `, p. ${esc(r.pages)}` : ''}</p>
+        <ol class="nb-run">
+          <li class="nb-prev">${prev ? link(prev) : '<span class="nb-end">First on this side</span>'}</li>
+          <li class="nb-this" aria-current="true">${esc(r.listing)}</li>
+          <li class="nb-next">${next ? link(next) : '<span class="nb-end">Last on this side</span>'}</li>
+        </ol>
+      </li>`).join('');
+    const box = document.createElement('details');
+    box.className = 'neighbours';
+    box.open = rows.length <= 3;
+    box.innerHTML = `<summary>Next door in the directories <span class="nb-count">(${rows.length} ${rows.length === 1 ? 'listing' : 'listings'})</span></summary>
+      <p class="nb-intro">The listings printed either side of this one, on the same street and side.</p>
+      <ul class="nb-list">${items}</ul>`;
+    // On an entry, after the article; on a record with no entry, before the form
+    const form = entryContainer.querySelector('.contribution-container');
+    if (!form) entryContainer.append(box);
+    else if (isExisting) form.before(box);
+    else (form.querySelector('iframe') || form).before(box);
+  }
+
+  // "See on the map": links to map?entity=<id> when the map draws at least
+  // one record with this entityID. The map draws a record where it has
+  // coordinates, or estimates its place between mapped records on the same
+  // year, street and side; a record with neither isn't drawn, so no link.
+  async function addMapLink(recordId) {
+    if (!recordId || isPreview || !window.CGData) return;
+    let drawnYears;
+    try {
+      const records = await CGData.forEntity(recordId);
+      if (!records.length) return;
+      const chain = (r) => `${r.year}|${r.street}|${r.cardinality}`;
+      const yearRecords = await CGData.load({ years: [...new Set(records.map((r) => r.year))] });
+      const anchored = new Set(yearRecords.filter((r) => r.lat != null && r.lng != null).map(chain));
+      drawnYears = [...new Set(records.filter((r) => anchored.has(chain(r))).map((r) => r.year))].sort();
+    } catch (err) {
+      return; // no link if the data can't be loaded
+    }
+    if (!drawnYears.length) return;
+    const p = document.createElement('p');
+    p.className = 'entry-map-link';
+    p.innerHTML = `<a href="map?entity=${encodeURIComponent(recordId)}">See on the map →</a> <span class="entry-map-years">(${drawnYears.join(', ')})</span>`;
+    const header = entryContainer.querySelector('.entry-header');
+    if (header) header.after(p);
+    else entryContainer.prepend(p);
+  }
+
+  // The form (form.html) posts its height whenever it changes, so the iframe
+  // fits the form exactly instead of a fixed height.
+  window.addEventListener('message', (event) => {
+    if (event.origin !== window.location.origin) return;
+    if (!event.data || event.data.type !== 'contribution-form-height') return;
+    const frame = document.querySelector('.contribution-frame');
+    if (!frame || event.source !== frame.contentWindow) return;
+    frame.style.height = `${event.data.height}px`;
+  });
+
+  if (fileId && !renamedTo) {
+    //const fileUrl = `./${CONFIG.path}/${slugifyId(fileId)}.xml`;
+    const fileUrl = isPreview ? fileId : `./${CONFIG.path}/${slugifyId(fileId)}.xml`;
+
+    try {
+      const response = await fetch(fileUrl);
+      if (!response.ok) throw new Error(`File not found (Status: ${response.status})`);
+      
+      const text = await response.text();
+      const xml = new DOMParser().parseFromString(text, "text/xml");
+
+      // Entries written in TEI (the new format, see schema/carlton.odd) are
+      // rendered by scripts/tei.js; older entries are EAC-CPF, read below.
+      if (xml.documentElement && xml.documentElement.namespaceURI === TEIEntry.NS) {
+        entryContainer.innerHTML = TEIEntry.render(text);
+        const title = entryContainer.querySelector('h1')?.firstChild?.textContent.trim();
+        if (title && !CONFIG.entryId) document.title = `Carlton Common Ground - ${title}`;
+        // The byline is part of the rendered entry; authors also go in the page's metadata
+        for (const author of xml.getElementsByTagNameNS(TEIEntry.NS, 'author')) {
+          const meta = document.createElement('meta');
+          meta.name = 'author';
+          meta.content = author.textContent.trim();
+          document.head.append(meta);
+        }
+        // An entry kept as its author wrote it takes no suggested changes
+        const kept = TEIEntry.isKept(xml)
+          ? [...xml.getElementsByTagNameNS(TEIEntry.NS, 'author')].map((a) => a.textContent.trim()).filter(Boolean) : null;
+        entryText = text;
+        showContributionForm(fileId, true, kept);
+        if (!isSitePage) addMapLink(fileId);
+        document.dispatchEvent(new CustomEvent('entry-rendered'));
+        // The page loads before its text, so follow a link like about#contribute
+        // once the section it names exists
+        const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (target) target.scrollIntoView();
+      } else {
+      
+        // The EAC-CPF namespace used in your document
+        const ns = "urn:isbn:1-931666-33-4";
+
+        // 2. Extract Fields safely using namespaced queries
+        const familyName = xml.getElementsByTagNameNS(ns, "part").item(0)?.textContent || "";
+        const givenName = xml.getElementsByTagNameNS(ns, "part").item(1)?.textContent || "";
+        const fullName = givenName ? `${givenName} ${familyName}` : familyName;
+
+        if (fullName) {
+          document.title = `Carlton Common Ground - ${fullName}`;
+        }  
+
+        const fromDate = xml.getElementsByTagNameNS(ns, "fromDate")[0]?.textContent || "";
+        const toDate = xml.getElementsByTagNameNS(ns, "toDate")[0]?.textContent || "";
+        const lifeSpan = fromDate ? `(${fromDate} – ${toDate || 'Present'})` : "";
+
+        const placeElements = xml.getElementsByTagNameNS(ns, "place");
+        let placesHtml = "";
+        for (let place of placeElements) {
+          const role = place.getElementsByTagNameNS(ns, "placeRole")[0]?.textContent || "Location";
+          const entry = place.getElementsByTagNameNS(ns, "placeEntry")[0]?.textContent || "";
+          if (entry) {
+            placesHtml += `<li><strong>${role}:</strong> ${entry}</li>`;
+          }
+        }
+
+        const occupationElements = xml.getElementsByTagNameNS(ns, "occupation");
+        let occupations = [];
+        for (let occ of occupationElements) {
+          const term = occ.getElementsByTagNameNS(ns, "term")[0]?.textContent;
+          if (term) occupations.push(term);
+        }
+        const occupationText = occupations.join(", ");
+
+        const abstractNode = xml.getElementsByTagNameNS(ns, "abstract")[0];
+        const abstractHtml = abstractNode ? abstractNode.textContent : "No description available.";
+
+        let authorName = "";
+        const events = xml.getElementsByTagNameNS(ns, "maintenanceEvent");
+        for (let event of events) {
+          const type = event.getElementsByTagNameNS(ns, "eventType")[0]?.textContent;
+          if (type === "created") {
+            authorName = event.getElementsByTagNameNS(ns, "agent")[0]?.textContent || "";
+            break;
+          }
+        }
+
+        let digitalObjectsHtml = "";
+        let referencesHtml = "";
+        const resourceRelations = xml.getElementsByTagNameNS(ns, "resourceRelation");
+      
+        for (let rel of resourceRelations) {
+          if (rel.getAttribute("resourceRelationType") === "subjectOf") continue;
+
+          const note = rel.getElementsByTagNameNS(ns, "p")[0]?.textContent || "";
+          const bibref = rel.getElementsByTagNameNS(ns, "bibref")[0];
+        
+          if (bibref || note.toLowerCase().includes("source used")) {
+            if (bibref) {
+              const author = bibref.getElementsByTagName("name")[0]?.textContent || "";
+              const title = bibref.getElementsByTagName("title")[0]?.textContent || "";
+              const series = bibref.getElementsByTagName("bibseries")[0]?.getElementsByTagName("title")[0]?.textContent || "";
+              const publisher = bibref.getElementsByTagName("publisher")[0]?.textContent?.replace(/<br\s*\/?>/gi, ', ') || "";
+              const place = bibref.getElementsByTagName("place")[0]?.textContent || "";
+              const date = bibref.getElementsByTagName("date")[0]?.textContent || "";
+              const href = bibref.getElementsByTagName("extptr")[0]?.getAttribute("href") || "";
+
+              let citationParts = [];
+              if (author) citationParts.push(author);
+              if (title) citationParts.push(title);
+              if (series) citationParts.push(`in <em>${series}</em>`);
+              if (publisher) citationParts.push(publisher);
+              if (place) citationParts.push(place);
+              if (date) citationParts.push(date);
+            
+              let citationText = citationParts.join(", ");
+              if (href) {
+                citationText += `, <a href="${href}" target="_blank" rel="noopener">${href}</a>`;
+              }
+              if (citationText) {
+                referencesHtml += `<li>${citationText}.</li>`;
+              }
+            }
+          } 
+          else if (rel.getAttribute("resourceRelationType") === "other") {
+            const title = rel.getElementsByTagNameNS(ns, "relationEntry")[0]?.textContent || "";
+            const descNode = rel.getElementsByTagNameNS(ns, "abstract")[0] || rel.getElementsByTagNameNS(ns, "p")[0];
+            const desc = descNode ? descNode.textContent : "";
+          
+            if (title) {
+              digitalObjectsHtml += `
+                <div class="digital-object-item" style="margin-bottom: 15px; padding-left: 10px; border-left: 3px solid #ccc;">
+                  <strong>${title}</strong>
+                  ${desc ? `<p style="margin: 5px 0 0 0; font-size: 0.95em; color: #555;">${desc}</p>` : ''}
+                </div>`;
+            }
+          }
+        }
+
+        let seeAlsoHtml = "";
+        const cpfRelations = xml.getElementsByTagNameNS(ns, "cpfRelation");
+        if (cpfRelations.length > 0) {
+          let linksList = "";
+          for (let rel of cpfRelations) {
+            const entryName = rel.getElementsByTagNameNS(ns, "relationEntry")[0]?.textContent?.trim() || "";
+            const originalHref = rel.getAttribute("xlink:href") || "";
+          
+            const idMatch = originalHref.match(/(EM\d+)/);
+            const targetId = idMatch ? idMatch[0] : null;
+
+            if (entryName && targetId) {
+              linksList += `<li><a href="?id=${targetId}">${entryName}</a></li>`;
+            }
+          }
+          if (linksList) {
+            seeAlsoHtml = `
+              <section class="see-also" style="margin-top: 30px;">
+                <h3>See Also</h3>
+                <ul style="line-height: 1.6;">${linksList}</ul>
+              </section>`;
+          }
+        }
+
+        // 3. Construct and Inject the HTML Layout for the XML record
+        entryContainer.innerHTML = `
+          <article class="biography">
+            <header class="entry-header">
+              <h1 class="entry-title">${fullName}</h1>
+              <p class="life-span">${lifeSpan}</p>
+            </header>
+
+            ${(occupationText || placesHtml) ? `
+            <section class="quick-facts">
+              <ul>
+                ${occupationText ? `<li><strong>Occupation:</strong> ${occupationText}</li>` : ''}
+                ${placesHtml}
+              </ul>
+            </section>
+            ` : ''}
+
+            <section class="biography-text">
+              <div>${abstractHtml}</div>
+              ${authorName ? `<p class="author-credit" style="display:none; margin-top: 20px; font-style: italic; text-align: right; color: #666;">By ${authorName}</p>` : ''}
+            </section>
+
+            ${digitalObjectsHtml ? `<hr /><section class="digital-resources" style="margin-top: 20px;"><h3>Images & Artifacts</h3>${digitalObjectsHtml}</section>` : ''}
+            ${referencesHtml ? `<hr /><section class="references" style="margin-top: 20px;"><h3>References</h3><ul style="line-height: 1.6; padding-left: 20px;">${referencesHtml}</ul></section>` : ''}
+            ${seeAlsoHtml}
+          </article>
+        `;
+
+        // Render the form below the successfully loaded article
+        showContributionForm(fileId, true);
+        addMapLink(fileId);
+
+      }
+    } catch (error) {
+      if (isSitePage) {
+        entryContainer.innerHTML = '<p>Sorry, this page couldn\'t be loaded. Please try again later.</p>';
+      } else {
+        console.warn("XML file not found, showing submission form:", error);
+        // Render the form alone as a new article request
+        showContributionForm(fileId, false);
+        addMapLink(fileId);
+      }
+    }
+  } else {
+    // If there is no ?id= parameter in the URL, show a clean form
+    showContributionForm(null, false);
+  }
+
+</script>
