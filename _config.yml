@@ -1,5 +1,8 @@
 theme: jekyll-theme-cayman
 title: Digital Shillong
+# Shows the red-and-yellow "Development site" band under the banner on every
+# page. Set to false on the real site.
+dev_site: true
 # GitHub repository the site is built from (owner/name)
 repository: notamitchell/shillong
 

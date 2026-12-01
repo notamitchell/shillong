@@ -30,6 +30,13 @@
             </div>
         </header>
 
+        {% if site.dev_site %}
+        <!-- Development-site band (dev_site in _config.yml; set false for the real site) -->
+        <div class="dev-band" role="note">
+            <span class="dev-band-label">Development site: not the official Digital Shillong. Content may change or break.</span>
+        </div>
+        {% endif %}
+
         <!-- Top Navigation Bar -->
         <nav class="main-nav" aria-label="Main">
             <ul class="nav-links">
