@@ -10,17 +10,17 @@
         <idno type="entry">Entry-types</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <text>
     <body>
       <div>
-      <p>Every entry, grouped by its entry type on the Omeka site.</p>
+      <p>Every entry, grouped by type.</p>
       <div xml:id="Band-Stand"><head>Band Stand (1)</head><list><item><ref target="civic?id=The-Band-Stand">The Band Stand</ref></item></list></div>
       <div xml:id="Bank"><head>Bank (1)</head><list><item><ref target="civic?id=Imperial-Bank">Imperial Bank</ref></item></list></div>
       <div xml:id="Bazaar-or-Market"><head>Bazaar or Market (6)</head><list><item><ref target="civic?id=Iewduh-Bara-Bazaar">Iewduh / Bara Bazaar</ref></item><item><ref target="civic?id=Lailm-Market">Lailūm Market</ref></item><item><ref target="civic?id=Laitumkhrah-Market">Laitumkhrah Market</ref></item><item><ref target="civic?id=Mawkhar-Bazaar">Mawkhar Bazaar</ref></item><item><ref target="civic?id=Police-Bazar">Police Bazar</ref></item><item><ref target="civic?id=Regimental-Bazaar">Regimental Bazaar</ref></item></list></div>

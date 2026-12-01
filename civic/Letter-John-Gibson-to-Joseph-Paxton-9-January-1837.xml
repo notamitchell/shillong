@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/199</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-16" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,18 +41,11 @@
       <p>What a noble collection we shall have if I am favoured with success in crossing the little Fish Pond that now parts us…</p>
       <p>When I arrive at Calcutta I will take the earliest opportunity of informing you of all the particulars respecting my Plants and my departure from thence, at this time I am almost lost with being [so long] in the Woods &amp; Jungle and indeed almost [] wild with having no personal [communication] [with] [] Countryman nothing but the Blacks from day to day. But all this adds to my expected satisfaction when I arrive on that little spot where little else but my Native tongue is universally spoken, The Khosseas are even now far from being civilized and there are other varieties of the human race not far distant from this place who are still less civilized. The Kookee is one of these. They inhabit a range of hills which nearly joins to the Khossea range.</p>
       <p>…</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/180">36.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 36 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>9 January 1837</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell><ref target="https://sdad.omeka.net/items/show/165">John Gibson</ref></cell></row><row><cell>Place written</cell><cell>Pondooa, Foot of the Khosseea hills, E. India</cell></row><row><cell>Date written</cell><cell>9 January 1837</cell></row><row><cell>Letter Addressee</cell><cell>Joseph Paxton</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=Calcutta">Calcutta</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=jungle">jungle</ref>, <ref target="search?q=Pandua (Bholaganj)">Pandua (Bholaganj)</ref>, <ref target="search?q=plants">plants</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/199">https://sdad.omeka.net/items/show/199</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

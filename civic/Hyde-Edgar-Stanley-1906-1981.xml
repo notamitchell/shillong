@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/100</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-04" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -52,18 +52,11 @@
       <p><hi rend="italic">Times</hi>, 12 May 1981, p. 24 (death notice)</p>
       <p><ref target="https://archive.org/details/in.ernet.dli.2015.101938"><hi rend="italic">History of Services of Gazetted Officers in the Civil Department in the Central Provinces Corrected up to 1st July 1930</hi> (Nagpur: Central Provinces Government Press)</ref>, p. 87.</p>
       <p>Veena Hariharan, ‘At Home in the Empire: Reading Colonial Home Movies—The Hyde Collection (1928–1937)’, BioScope: South Asian Screen Studies 5, 1 (2014):49-61. doi:10.1177/0974927614531360</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/98">HydeES.jpg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>6 February 1906</cell></row><row><cell>Birthplace</cell><cell>England</cell></row><row><cell>Death Date</cell><cell>10 May 1981</cell></row><row><cell>Occupation</cell><cell>Indian Civil Service</cell></row><row><cell>Rights</cell><cell>With permission, Diana Dean</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Edgar Stanley Hyde (1906-1981)">Edgar Stanley Hyde (1906-1981)</ref>, <ref target="search?q=Indian Civil Service">Indian Civil Service</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/100">https://sdad.omeka.net/items/show/100</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

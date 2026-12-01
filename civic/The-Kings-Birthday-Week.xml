@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/220</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-25" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-25" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,12 +41,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Newspaper-Article">Newspaper Article</ref></cell></row><row><cell>Source</cell><cell><hi rend="italic">The Gentlewoman and Modern Life</hi>, Vol. XXXVII, No. 945, 15 August 1908, p. 213.</cell></row><row><cell>Date</cell><cell>15 August 1908</cell></row><row><cell>Date Published</cell><cell>15 August 1908</cell></row><row><cell>Name of Newspaper or Journal</cell><cell><hi rend="italic">The Gentlewoman and Modern Life</hi></cell></row><row><cell>Tags</cell><cell><ref target="search?q=Captain Dening">Captain Dening</ref>, <ref target="search?q=cricket">cricket</ref>, <ref target="search?q=Gurkhas">Gurkhas</ref>, <ref target="search?q=King's Birthday">King's Birthday</ref>, <ref target="search?q=Lieutenant-Governor">Lieutenant-Governor</ref>, <ref target="search?q=Major Wilson">Major Wilson</ref>, <ref target="search?q=Shillong">Shillong</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/220">https://sdad.omeka.net/items/show/220</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

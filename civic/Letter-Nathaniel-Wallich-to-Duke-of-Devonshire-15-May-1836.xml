@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/179</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-16" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -40,18 +40,11 @@
       <p>… As soon as possible after the rainy season (the real summer here) has commenced, next month he will proceed to the Khaseea range of hills, to a place called Chirra-poonje, where he is to remain at least two months, making excursions in all directions, collecting and forwarding successively his harvest …</p>
       <p>I have been on that range very lately, in October and November last, on my way across that part of the country to Assam, and I can declare with truth that the imagination cannot depict to itself a richer country in Botanical rarities—above all in <hi rend="underline">Orchideous plants</hi>. Amongst a vast variety of beauties of that sort I have seen almost whole trees covered with that most lovely epiphyte Coelogyne Wallichiana and C. candida, especially the former. Almost all the plants noticed in the catalogue of the Linnean Society’s E.I. Herbarium, presented to them by the munificence of the Court of Directors, as coming from Pundooa, Sillet, and Cachar and Khassea, have been derived from Chirra-poonje and its neighbouring eminences; this is also the case with regard to the species recorded by Dr Lindley in his valuable memoir on the Orchideae. Mention all this as a guarantee for the successful issue of Gibsons visit to that most interesting country. ...</p>
       <p>...</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/159">13.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 13 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>15 May 1836</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell>Nathaniel Wallich</cell></row><row><cell>Place written</cell><cell>Botanic Garden, Calcutta</cell></row><row><cell>Date written</cell><cell>15 May 1836</cell></row><row><cell>Letter Addressee</cell><cell>Duke of Devonshire</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=Cachar">Cachar</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=orchids">orchids</ref>, <ref target="search?q=Pandua (Bholaganj)">Pandua (Bholaganj)</ref>, <ref target="search?q=Sohra">Sohra</ref>, <ref target="search?q=Sylhet">Sylhet</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/179">https://sdad.omeka.net/items/show/179</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

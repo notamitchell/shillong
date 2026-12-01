@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/178</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-16" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,18 +41,11 @@
       <p>As soon as the rains have fairly set in next month Gibson should proceed in a boat to Chattuck near Silhet, and from there ascend to Chirra Ponjee. This journey will occupy about a month. He should remain in the hills two months, making excursions in all directions for the purpose of collecting a vast store of Orchideous plants which abound in the utmost profusion on the Khassea range and which will be highly prosed by the Duke, who has expressed himself especially anxious about that tribe; besides roots and seeds of as many other plants as he can lay his hands upon. The collections thus accumulating may be sent down from time to time by banghy and by casual boat conveyance from the foot of the hills. But the bulk of his harvest he should take down himself, on his return, which should occupy about 3 weeks.</p>
       <p>After having performed the above journey it is very desirable that Gibson should make a short trip to Martaban, availing himself of the Steamers that sometimes go that [way] or […] ship-opportunity. He will be sure of finding there an ample field for collecting things of great interest to the Duke, chiefly among Orchideae, besides having an opportunity of taking with him a number of Amherstias, one single plant of which alone would no doubt be considered at Chatsworth as fully compensating the cost of sending Gibson to this country. If properly managed this expedition would not occupy more than 3 months. The amount of passage ... One hundred rupees would cover the charges of forwarding the Chirra harvest to Calcutta. There would be some contingent disbursements on the hills and on the coast for carriers, baskets &amp;c but they would be trifling.</p>
       <p>...</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/158">11.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 11 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>9 May 1836</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell>Nathaniel Wallich</cell></row><row><cell>Place written</cell><cell>Botanic Garden, Calcutta</cell></row><row><cell>Date written</cell><cell>9 May 1836</cell></row><row><cell>Letter Addressee</cell><cell>[Joseph Paxton inferred]</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=Calcutta">Calcutta</ref>, <ref target="search?q=Chattuck">Chattuck</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=Sohra">Sohra</ref>, <ref target="search?q=Sylhet">Sylhet</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/178">https://sdad.omeka.net/items/show/178</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

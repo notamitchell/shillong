@@ -16,12 +16,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/1286</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-16" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,18 +41,11 @@
     <body>
       <div>
       <p>A church pew in All Saints Cathedral, erstwhile Anglican Church in Shillong. Leong Yap was Chinese. Post 1897 earthquake, official Shillong has the stamp of Chinese carpentery and spatial design everywhere (with a bit of Japanese early twentieth century seismological knowledge thrown in). Chinese carpenters and their descendents even had their own ghetto called Chinapatti just on the outskirts of the Secretariat hill on Malki Hill. Many of them were led into the Deolali concentration camp in western India in 1962 and some even died in the heat of it. As a non believer whose marriage got blessed in this church marked by colonial history, I sometimes attend the church to stare at these traces strewn around this beautiful wooden church.</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/277">1000006230_01.jpeg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Date</cell><cell>7 November 2023</cell></row><row><cell>Geo Location</cell><cell>25.569354022654128,91.88461102517977</cell></row><row><cell>Tags</cell><cell><ref target="search?q=All Saints Church">All Saints Church</ref>, <ref target="search?q=Chinapatti">Chinapatti</ref>, <ref target="search?q=Chinese">Chinese</ref>, <ref target="search?q=Japanese">Japanese</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/1286">https://sdad.omeka.net/items/show/1286</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

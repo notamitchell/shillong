@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/241</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-06-21" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-06-21" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -45,12 +45,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#House">House</ref></cell></row><row><cell>Source</cell><cell>The Shrubberies is featured on the 1880 Sketch Map of Shillong: It appears as one rectangular building tilted several degrees to the east. The long sides of the building face east and west. The structure is located within the loop created by Bivar Road. It is set back from Bivar Road on both its east and west branches. The building is the secondmost northerly structure inside the Bivar Road loop: a small square structure is located to the north and slightly west of The Shrubberies and is roughly equidistant to both the north, east and west branches of Bivar Road. Three other named structures are also enclosed by the loop of Bivar Road, and these appear on the map to the south of The Shrubberies. Beauchamp Lodge is located south and slightly to the west and is located on the west branch of Bivar Road; it consists of one large rectangular structure and two small, thinner rectangles. Further south of Beauchamp Lodge and also located on the western branch of Bivar Road is Tara Ghur, which consists of one large T-shaped building, two smaller square structures and five even smaller buildings laid out in rectilinear formation. A small path runs outward from Bivar Road to the main buildings. Located on the east branch of Bivar Road and between Beauchamp Lodge and Tara Ghur is a building labelled Dunedin, which consists of one rectangular building, roughly twice the size of The Shrubberies, set slightly back from the road.</cell></row><row><cell>Source</cell><cell>Thacker's Directory lists this place under Bivar Road. Thacker's Directory 1898 lists The Shrubberies as: The Shrubberies (S. E. Rita), J. O'Sullivan. Thacker's Directory 1899 lists The Shrubberies as: The Shrubberies (S. E. Rita), J. O'Sullivan. Thacker's Directory 1900 lists The Shrubberies as: The Shrubberies (S. E. Rita), --</cell></row><row><cell>Geo Location</cell><cell>25.57776847931617, 91.89035165822737</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/241">https://sdad.omeka.net/items/show/241</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

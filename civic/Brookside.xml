@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/1097</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-15" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-15" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -43,12 +43,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#House">House</ref></cell></row><row><cell>Source</cell><cell>Shillong Guide Map Surveyed 1939-1940. Scale 4 Inches to a Mile. Published under the direction of Brigadier Sir E.O. Wheeler, M.C., Surveyor General of India. Third Edition (1946). The Shillong Guide Map 1946 lists this place under the heading PRIVATE BUILDINGS. There is also a reference to another 'Brookside' just south of the Survey of India Offices.</cell></row><row><cell>Source</cell><cell>This place was featured in the legend of the Shillong Guide Map (1925).</cell></row><row><cell>Geo Location</cell><cell>25.56880,91.87278</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/1097">https://sdad.omeka.net/items/show/1097</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

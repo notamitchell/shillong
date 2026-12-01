@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/751</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-13" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-13" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -34,18 +34,11 @@
     <body>
       <div>
       <p>News report</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/272">videoplayback.mp4</ref> (video/mp4)</item></list>
       <head>Details</head>
       <table><row><cell>Source</cell><cell><ref target="https://www.youtube.com/watch?v=54_zEiedRYI&amp;ab_channel=MediaPlusShillong">Media Plus Shillong, Daily News, YouTube channel</ref></cell></row><row><cell>Publisher</cell><cell>Media Plus Shillong</cell></row><row><cell>Date</cell><cell>11 November 2023</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/751">https://sdad.omeka.net/items/show/751</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

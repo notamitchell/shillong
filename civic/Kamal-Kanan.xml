@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/1140</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-15" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-15" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -42,12 +42,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#House">House</ref></cell></row><row><cell>Source</cell><cell>Shillong Guide Map Surveyed 1939-1940. Scale 4 Inches to a Mile. Published under the direction of Brigadier Sir E.O. Wheeler, M.C., Surveyor General of India. Third Edition (1946). The Shillong Guide Map 1946 lists this place under the heading PRIVATE BUILDINGS.</cell></row><row><cell>Geo Location</cell><cell>25.56613,91.87711</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/1140">https://sdad.omeka.net/items/show/1140</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

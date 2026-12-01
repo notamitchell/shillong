@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/355</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-09-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-09-04" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,18 +41,11 @@
       <p><hi rend="bold">Section:</hi> A.1) DOCUMENTED AND SURVEYED-SHILLONG</p>
       <p><hi rend="bold">Subsection:</hi> 1.MAWKHAR– INTACH/ML/SHI/SHI/1-40</p>
       <p><hi rend="bold">Typology:</hi> Residential</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/244">SL_037.jpg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#House">House</ref></cell></row><row><cell>Geo Location</cell><cell>25.578867 N, 91.877106 E</cell></row><row><cell>Contributor</cell><cell>INTACH Meghalaya Chapter; Madeline Tham; Rimeka Ranee</cell></row><row><cell>Tags</cell><cell><ref target="search?q=INTACH">INTACH</ref>, <ref target="search?q=Mawkhar">Mawkhar</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/355">https://sdad.omeka.net/items/show/355</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

@@ -16,12 +16,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/2152</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-25" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-25" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,18 +41,11 @@
     <body>
       <div>
       <p>The old Mawkhar Christian High School building at Mawkhar Main Road-Motphran junction. The building was demolished (in the mid 1980's) to make way for the construction of a parking lot which has become the Jaiaw taxi stand today. I was a student in this building till Class 6 (in the mid-1970's) after which the school shifted to its present location a little further down on the other side of the road.</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/525">Old_MCHS.jpg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Date</cell><cell>24 November 2023</cell></row><row><cell>Geo Location</cell><cell>25.578557937505035,91.8774551153183</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/2152">https://sdad.omeka.net/items/show/2152</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

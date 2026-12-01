@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/298</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-08-18" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-08-18" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -42,18 +42,11 @@
     <body>
       <div>
       <p>This is a stub entry - you can help us to add further information through a <ref target="civic?id=Page-shillong">Community Contribution</ref> or via Comments at the bottom of the page.</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/268">IMG_1238.jpeg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#House">House</ref></cell></row><row><cell>Geo Location</cell><cell>25.567574142772468,91.87727832568164</cell></row><row><cell>Source</cell><cell>Thacker's Directory 1900 lists Cricket View as:<hi rend="italic"> Cricket View</hi> (Mrs. Williams), Mrs. Williams and Mrs. N. Butler.</cell></row><row><cell>Source</cell><cell>Thacker's Directory 1901 lists Cricket View as:<hi rend="italic"> Cricket View</hi> (Mrs. Williams), Mrs. Williams.</cell></row><row><cell>Source</cell><cell>Thacker's Directory 1902 lists Cricket View as:<hi rend="italic"> Cricket View</hi> (Mrs. Williams), Mrs. Williams.</cell></row><row><cell>Source</cell><cell>This place was featured in the legend of the Shillong Guide Map (1925) as "Cantonments: No. 18 Cricket View". In the 1925 map it is shown south-west of the Cricket Ground.</cell></row><row><cell>Source</cell><cell>Shillong Guide Map Surveyed 1939-1940. Scale 4 Inches to a Mile. Published under the direction of Brigadier Sir E.O. Wheeler, M.C., Surveyor General of India. Third Edition (1946). The Shillong Guide Map 1946 lists this place under the heading PRIVATE BUILDINGS.</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/298">https://sdad.omeka.net/items/show/298</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

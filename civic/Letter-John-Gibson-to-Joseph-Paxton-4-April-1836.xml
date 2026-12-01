@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/177</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-16" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -40,18 +40,11 @@
       <p>…</p>
       <p>In addition to what has been said in my first letter to you I am induced to write a few lines on the subject of importing Plants to India from England, which will not only benefit the Country &amp; enrich the collection of the Bot. Garden of Calcutta, but will continue the anxious communication of sending plants from India to England which will doubly repay for any trouble which may be incurred, particularly as the Duke of Devonshire is so anxious to extend his collection. The interest of receiving Indian plants years hence will be equally great as at the present time.</p>
       <p>And as European plants are equally desirable in India it will likewise be as interesting to introduce them into this Country. I have drawn up a list of the different kinds of fruit trees, shrubs and seeds which are particularly desirable as there are no such things in the Country. Which is the following. Grapes, Peaches, Nectarines, Pines, Plums, Apple, Pears, Goosberries, Currants, Strawberrys &amp; any other fruit trees. All the European Forest Trees, particularly Oaks. Ash, Pineas &amp; Beech. Flower seeds, Heartsease ...</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/157">10.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 10 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>4 April 1836</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell><ref target="https://sdad.omeka.net/items/show/165">John Gibson</ref></cell></row><row><cell>Place written</cell><cell>Botanic Garden, Calcutta</cell></row><row><cell>Date written</cell><cell>2 April 1836</cell></row><row><cell>Letter Addressee</cell><cell>Joseph Paxton</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Botanic Gardens">Botanic Gardens</ref>, <ref target="search?q=botany">botany</ref>, <ref target="search?q=Calcutta">Calcutta</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/177">https://sdad.omeka.net/items/show/177</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/701</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-08" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-08" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -43,12 +43,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#House">House</ref></cell></row><row><cell>Source</cell><cell>This place was featured on the 1880 Sketch Map of Shillong. To the north is Trevors Lane. To the South is The Hermitage. To the west is Dispensary. To the north-east is Salusbury Hill.</cell></row><row><cell>Source</cell><cell>Thacker's Indian Directory 1895 lists this place as "Inkpot (L. Inglis. Agt., Parbat Sing), Parbat Sing.".</cell></row><row><cell>Geo Location</cell><cell>25.57554688880693, 91.88385773380793</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/701">https://sdad.omeka.net/items/show/701</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

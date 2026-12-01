@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/167</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-16" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -39,18 +39,11 @@
       <p>The Duke of Devonshire presents his compts to Dr Wallich and takes the liberty of addressing him without having the honour of his acquaintance. He has for some time taken the strongest interest in botanical pursuits and having become he may say enamoured with many of the plants figured in Dr Wallichs splendid work he has come to the determination of sending a young man to Calcutta to endeavour to bring as many of them as possible to this country. The extremely obliging readiness of Lord [Heytesbury] and Captn Acourt to enter into his views has greatly facilitated this object and this letter with the accompanying ones from Mr Tucker &amp; Dr Hooker will be presented to Dr Wallich by John Gibson who has been for two years employed in the Gardens at Chatsworth.</p>
       <p>The Duke of Devonshire solicits Dr Wallichs kind attention and above all his advice to Gibson on this occasion. It is left to his discretion whether to return to England on board the Jupiter with what he may have been able to select—to remain some time longer at Calcutta with a view to establish the plants in the boxes in which they could be conveyed, and to return to England on board an East Indian merchant vessel or to proceed on board the Jupiter to Ceylon where the Duke of Devonshire understands that great opportunities exist of procuring the rarest species of the orchidaceous plants of that country and other treasures, and where the Governor Sir Robert Wilmot Horton would be most anxious to [promote] the Duke of Devonshires views. The last [alternative] appears to be the preferable one, should time [sufficient] have been afforded by the stay of Captn Acourt at Calcutta.</p>
       <p>The Duke of Devonshire feels sure that Dr Wallich will receive this communication with indulgence and begs to add the expression of his respect and high consideration.</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/147">01a.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 1a in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>20 April 1835</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell>Duke of Devonshire</cell></row><row><cell>Place written</cell><cell>London</cell></row><row><cell>Date written</cell><cell>20 April 1835</cell></row><row><cell>Letter Addressee</cell><cell>Dr Nathaniel Wallich</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/167">https://sdad.omeka.net/items/show/167</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

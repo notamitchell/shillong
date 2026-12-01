@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/297</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-08-09" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-08-09" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -128,18 +128,11 @@
       <p>"[Red] Is the portion of the Civil Station lying to eastwards of the Cantonments to which it is required that the Chapter IV of Act V (B.C.) of 1876 be extended."</p>
       <p>"[Yellow] Suburbs of Mao-khar and Lábán which fall outside the British boundary, which from their proximity to the Station and Cantonments it is required should be brought under same sanitary regulations."</p>
       <p>The map is signed 'W. I. Clarke.'</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/207">1880.jpeg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Map">Map</ref></cell></row><row><cell>Type</cell><cell>Map</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/297">https://sdad.omeka.net/items/show/297</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

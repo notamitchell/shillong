@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/288</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-08-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-08-04" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -48,12 +48,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Place">Place</ref></cell></row><row><cell>Source</cell><cell>Thacker's Indian Directory 1896 lists Laban. Thacker's Indian Directory 1897 lists Laban. Thacker's Indian Directory 1898 lists Laban. Thacker's Indian Directory 1899 lists Laban. Thacker's Indian Directory 1900 lists Laban. Thacker's Indian Directory 1901 lists Laban. Thacker's Indian Directory 1902 lists Laban.</cell></row><row><cell>Source</cell><cell>This place was featured on the 1880 Sketch Map of Shillong. The inscription on the map reads "[Yellow] Suburbs of Mao-khar and Lábán which fall outside the British boundary, which from their proximity to the Station and Cantonments it is required should be brought under same sanitary regulations." The yellow highlighted section labelled Laban contains no structures in the 1880 sketch map. The area is bordered by the Umsharpee river to the north. The area stops before Zigzg Road in the east.</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/288">https://sdad.omeka.net/items/show/288</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

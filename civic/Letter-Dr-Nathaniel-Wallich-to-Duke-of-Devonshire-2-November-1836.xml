@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/194</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-16" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -42,18 +42,11 @@
       <p>…</p>
       <p>I entreat you to pardon this badly written letter. I have had dreadful sickness in my family for 4 ½ months and am now seeing them safely at sea (Mrs &amp; Miss Wallich and three small children) on the Orient. This distressing separation—desolation of my house—will I know well plead in my favour as an apology on this occasion.</p>
       <p>…</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/175">30.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 30-31 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>2 November 1836</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell>Nathaniel Wallich</cell></row><row><cell>Place written</cell><cell>On board the Orient</cell></row><row><cell>Date written</cell><cell>2 November 1836</cell></row><row><cell>Letter Addressee</cell><cell>Duke of Devonshire</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=orchids">orchids</ref>, <ref target="search?q=Sohra">Sohra</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/194">https://sdad.omeka.net/items/show/194</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

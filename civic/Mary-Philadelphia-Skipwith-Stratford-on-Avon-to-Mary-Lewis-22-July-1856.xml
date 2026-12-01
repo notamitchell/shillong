@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/3</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-05-20" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-05-20" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -42,12 +42,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>CMA 27161 (A volume of letters, 1870-1874), National Library of Wales</cell></row><row><cell>Date</cell><cell>22 July 1856</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Rights</cell><cell>Transcription of original in National Library of Wales.</cell></row><row><cell>Language</cell><cell>English</cell></row><row><cell>Original Format</cell><cell>Handwritten letter, 8pp.</cell></row><row><cell>From</cell><cell>Mary Philadelphia Skipwith</cell></row><row><cell>To</cell><cell>Mary Lewis</cell></row><row><cell>Date written</cell><cell>22 July 1856</cell></row><row><cell>Place written</cell><cell>Tiddington House, Stratford on Avon [Stratford-upon-Avon], England, UK</cell></row><row><cell>Letter Author</cell><cell>Mary Philadelphia Skipwith</cell></row><row><cell>Letter Addressee</cell><cell>Mary Lewis</cell></row><row><cell>Tags</cell><cell><ref target="search?q=archery">archery</ref>, <ref target="search?q=Cherra">Cherra</ref>, <ref target="search?q=children">children</ref>, <ref target="search?q=flowers">flowers</ref>, <ref target="search?q=Fulwar Skipwith">Fulwar Skipwith</ref>, <ref target="search?q=gardens">gardens</ref>, <ref target="search?q=geraniums">geraniums</ref>, <ref target="search?q=Jowai">Jowai</ref>, <ref target="search?q=Ka Nabon">Ka Nabon</ref>, <ref target="search?q=Ka Nimon">Ka Nimon</ref>, <ref target="search?q=Kassiahs">Kassiahs</ref>, <ref target="search?q=Khasis">Khasis</ref>, <ref target="search?q=Mary Lewis">Mary Lewis</ref>, <ref target="search?q=Mary Philadelphia Skipwith">Mary Philadelphia Skipwith</ref>, <ref target="search?q=Mrs Adams">Mrs Adams</ref>, <ref target="search?q=New Testament">New Testament</ref>, <ref target="search?q=Raban">Raban</ref>, <ref target="search?q=scriptures">scriptures</ref>, <ref target="search?q=Shella">Shella</ref>, <ref target="search?q=Sohra">Sohra</ref>, <ref target="search?q=Stratford-on-Avon">Stratford-on-Avon</ref>, <ref target="search?q=Tiddington House">Tiddington House</ref>, <ref target="search?q=U Luh">U Luh</ref>, <ref target="search?q=U Ramjan">U Ramjan</ref>, <ref target="search?q=William Lewis">William Lewis</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/3">https://sdad.omeka.net/items/show/3</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/230</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-06-21" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-06-21" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -51,12 +51,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Road-Street-Path-or-Lane">Road, Street, Path or Lane</ref></cell></row><row><cell>Source</cell><cell>This place was featured in the legend of the Shillong Guide Map (1925) as "Cantonments: No. 14 Bella Vue". In the 1925 map Bella Vue is shown as west of Ridgeway Road.</cell></row><row><cell>Source</cell><cell>Thacker's Indian Directory 1896 lists Bishop Cotton's Road. Thacker's Indian Directory 1897 lists Bishop Cotton's Road. Thacker's Indian Directory 1898 lists Bishop Cotton's Road. Thacker's Indian Directory 1899 lists Bishop Cotton's Road. Thacker's Indian Directory 1900 lists Bishop Cotton's Road. Thacker's Indian Directory 1901 lists Bishop Cotton's Road. Thacker's Indian Directory 1902 lists Bishop Cotton's Road.</cell></row><row><cell>Source</cell><cell>Bishop Cotton's Road was featured on the 1880 Sketch Map of Shillong as "Bishop Cotin Road" and "Bishop Cotten Road". It is shown running roughly east from an intersection with Treenursery Lane, parallel to Umkhra River before bending off to the south. It eventually connects to Bivar Road to the east of Dunedin.</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/230">https://sdad.omeka.net/items/show/230</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

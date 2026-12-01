@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/672</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-06" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-06" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -39,12 +39,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Business">Business</ref></cell></row><row><cell>Source</cell><cell>"Christmas and Easter in Shillong is not the same since Guidetti shut its doors. The once-best bakery in town will always be remembered for its Rum Balls and Cakes. Every time we pass by the high-rise that has now replaced Guidetti in Laitumkhrah, one cannot but sigh for the loss of the varieties of cakes that Guidetti offered" <ref target="https://thenortheasttoday.com/states/meghalaya/5-restaurants-that-shillong-still-misses/cid2549658.htm">'5 restaurants that Shillong still misses', <hi rend="italic">The Norrtheast Today</hi>, 9 March 2017</ref>)</cell></row><row><cell>Source</cell><cell>In 1936, Giorgio Guidetti applied for a certificate of naturalization under the British nationality and status of Aliens Act. Assam State Archives, Appointment &amp; Political Department, Pol. 2385/36.</cell></row><row><cell>Source</cell><cell>"Being a student of St. Mary's always impressed others … We were five friends who comprised the "inner circle", though we took up different subjects, we met during our free periods and walked home together - we usually took the Main road, strolling leisurely, stopping to buy snacks at City Services, Guidetti's or Kalpana's …" Onju Bezbaruah, <hi rend="italic">Postscripts from an old address</hi> (Blue Rose Publishers, 2022), p. 25.</cell></row><row><cell>Source</cell><cell>"Apart from these varied Indian communities in Shillong, there were also those who had been in the British army and had survived the Second World War. They stayed back after the war was over, married into local families 2nd started businesses, like the two Italian confectioners, Morello and Guidetti; the Scotsman, Mr Gilfillan who ran a swimming pool; and Captain Hunt, who owned the pub above the Enchanted Forest in Mawphlang". Indranee Ghosh, <hi rend="italic">Spiced, smoked, pickled, preserved: Recipes and Reminiscences from India’s Eastern Hills</hi> (Hachette UK, 2021).</cell></row><row><cell>Source</cell><cell>"One of the best-known bakeries in Shillong “Guidetti Bakery” at Laithumkhrah was formed after Giorgio went in World War I to Bombay to join the Taj Hotel after which he reached Shillong and met Morello, a well-known baker. He found that Morello needed extra hands and thus Giorgio joined him" <ref target="https://serialsjournals.com/abstract/97375_2.pdf">Sharmila Ghosh, 'Shillong: an anthropological journey", <hi rend="italic">The Eastern Anthropologist</hi> 67: 1-2 (2014), p. 34</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/672">https://sdad.omeka.net/items/show/672</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

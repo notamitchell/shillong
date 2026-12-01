@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/138</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-07" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-07" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -40,12 +40,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>Charles Baron Clarke papers, 1832-1906, Mss.B.C555, American Philosophical Society Library <ref target="https://search.amphilsoc.org/collections/view?docId=ead%2FMss.B.C555-ead.xml">https://search.amphilsoc.org/collections/view?docId=ead%2FMss.B.C555-ead.xml</ref></cell></row><row><cell>Date</cell><cell>7 January 1886</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Letter Author</cell><cell>Charles Baron Clarke (1832-1906)</cell></row><row><cell>Place written</cell><cell>Shillong, Assam</cell></row><row><cell>Date written</cell><cell>7 January 1886</cell></row><row><cell>Letter Addressee</cell><cell>Edward Clarke</cell></row><row><cell>Summary</cell><cell>Cannot fathom the results of the election at home; has lost touch with English politics "as the rustics appear to have." Little to pick between the parties, though he prefers the moderate liberals. Lord Dufferin is greatly popular and all the fierce radicals are with him (there are Fenians even in Assam). The annexation of Burma is long overdue.</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Burma">Burma</ref>, <ref target="search?q=Charles Baron Clarke (1832-1906)">Charles Baron Clarke (1832-1906)</ref>, <ref target="search?q=Fenians">Fenians</ref>, <ref target="search?q=Shillong">Shillong</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/138">https://sdad.omeka.net/items/show/138</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

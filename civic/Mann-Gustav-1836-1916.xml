@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/141</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-09" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-09" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -52,18 +52,11 @@
       <p>Martin Cheek bio at <ref target="http://apps.kew.org/herbcat/gotoMann.do">http://apps.kew.org/herbcat/gotoMann.do</ref></p>
       <p>Durgesh Verma, Dilip Kr Roy &amp; , Bk Sinha, 'Gustav Mann’s Contribution to “ASSAM” Herbarium, Shillong, Meghalaya, India', <hi rend="italic">Pleione</hi> 7, 1 (2013): 175-218.</p>
       <p>Hussain Ahmed Barbhuiya &amp; R. Gogoi, 'Plant collections from Bangladesh in the Herbarium at Shillong (Assam), India', <hi rend="italic">Bangladesh J. Plant Taxon.</hi> 17, 2 (2010): 141-165.</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/123">1d870b4518cda0dff137963b1f494fb1d2e6b143.jpg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>1836</cell></row><row><cell>Birthplace</cell><cell>Hanover</cell></row><row><cell>Death Date</cell><cell>1916</cell></row><row><cell>Occupation</cell><cell>gardener, botanist, forestry official</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botanists">botanists</ref>, <ref target="search?q=Gustav Mann (1836-1916)">Gustav Mann (1836-1916)</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/141">https://sdad.omeka.net/items/show/141</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

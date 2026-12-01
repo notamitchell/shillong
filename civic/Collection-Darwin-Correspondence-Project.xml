@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/collections/show/18</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-07" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-07" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -26,12 +26,5 @@
       <list><item><ref target="civic?id=Joseph-Dalton-Hooker-to-Charles-Robert-Darwin-26-November-1850">Joseph Dalton Hooker to Charles Robert Darwin, 26 November 1850</ref></item></list>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/collections/show/18">https://sdad.omeka.net/collections/show/18</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

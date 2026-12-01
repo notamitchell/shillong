@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/221</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-25" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-25" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,12 +41,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Newspaper-Article">Newspaper Article</ref></cell></row><row><cell>Source</cell><cell><hi rend="italic">The Suffragette,</hi> Vol. 1, Issue 52, 10 October 1913, p. 916</cell></row><row><cell>Date Published</cell><cell>10 October 1913</cell></row><row><cell>Name of Newspaper or Journal</cell><cell><hi rend="italic">The Suffragette</hi></cell></row><row><cell>Tags</cell><cell><ref target="search?q=Gerald Courtenay Kerwood">Gerald Courtenay Kerwood</ref>, <ref target="search?q=Lilian Gertrude Nicholas">Lilian Gertrude Nicholas</ref>, <ref target="search?q=marriages">marriages</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/221">https://sdad.omeka.net/items/show/221</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

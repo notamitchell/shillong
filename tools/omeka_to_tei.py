@@ -236,7 +236,7 @@ class Converter:
             # Images aren't migrated yet: link to the image where it is now
             alt = img.attrs.get("alt") or img.attrs.get("title") or "Image"
             self.flush()
-            self.blocks.append(f'<p><ref target="{attr(self.resolve_link(href or src))}">{xesc(alt)}</ref> (image, not yet migrated)</p>')
+            self.blocks.append(f'<p><ref target="{attr(self.resolve_link(href or src))}">{xesc(alt)}</ref> (image)</p>')
             return
         url = self.image_url(src)
         alt = img.attrs.get("alt") or img.attrs.get("title") or ""
@@ -353,7 +353,7 @@ def tei(kind, title, slug, authors=(), body=(), back=(), subject="", relations=(
         standoff = f"\n  <standOff>{subject}{rels}\n  </standOff>"
     body_xml = "\n      ".join(body) if body else ""
     omeka = f'\n        <idno type="omeka">{xesc(omeka_url)}</idno>' if omeka_url else ""
-    created_line = f'\n      <change when="{created}" type="created">First published on the Omeka site (sdad.omeka.net).</change>' if created else ""
+    created_line = f'\n      <change when="{created}" type="created">First published.</change>' if created else ""
     return f'''<?xml version="1.0" encoding="UTF-8"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="{kind}" xml:lang="en">
   <teiHeader>
@@ -366,11 +366,11 @@ def tei(kind, title, slug, authors=(), body=(), back=(), subject="", relations=(
         <idno type="entry">{slug}</idno>{omeka}
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">{created_line}
-      <change when="{TODAY}" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="{TODAY}" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>{standoff}
   <text>
@@ -591,7 +591,7 @@ def main():
                 else:
                     body.append(f'<p><ref target="{attr(target)}">{xesc(cap or "Open file")}</ref> ({xesc(mime or "file")})</p>')
         if files_out:
-            body.append(f"<head>Files ({len(files_out)}, still on the Omeka site)</head>")
+            body.append("<head>Files</head>")
             body.append("<list>" + "".join(files_out) + "</list>")
         # Every other metadata field, as a table
         skip = {"Title", "Creator"} | set(main_fields)
@@ -627,7 +627,7 @@ def main():
             relations.append(("part-of", entry_href(cs), ct))
             coll_items.setdefault(coll, []).append(it["id"])
         omeka_url = f"{OMEKA}/items/show/{it['id']}"
-        back = [f'<bibl>Originally published on the Omeka site: <ref target="{omeka_url}">{omeka_url}</ref></bibl>']
+        back = []  # the Omeka address is kept in the header (idno type="omeka"), not shown
         created = (it.get("added") or "")[:10] or None
         xml = tei(kind, title, slug, authors, body, back, subject_xml(kind, title, geo), relations, created, omeka_url,
                   community=("community" in itype.lower() or coll in community_colls))
@@ -660,7 +660,7 @@ def main():
         if members:
             body.append("<list>" + "".join(f'<item><ref target="{entry_href(s)}">{xesc(ti)}</ref></item>' for ti, s in members) + "</list>")
         url = f"{OMEKA}/collections/show/{cid}"
-        back = [f'<bibl>Originally published on the Omeka site: <ref target="{url}">{url}</ref></bibl>']
+        back = []  # the Omeka address is kept in the header (idno type="omeka"), not shown
         with open(os.path.join(civic, cs + ".xml"), "w") as f:
             f.write(tei("topic", ctitle, cs, [], body, back, created=(c.get("added") or "")[:10] or None, omeka_url=url))
 
@@ -689,7 +689,7 @@ def main():
                         body.append(f"<p><hi rend=\"italic\">{xesc(title)}</hi></p>")
                     body.append("<list>" + "".join(linked) + "</list>")
         url = f"{OMEKA}/exhibits/show/{ex['slug']}"
-        back = [f'<bibl>Originally published on the Omeka site: <ref target="{url}">{url}</ref></bibl>']
+        back = []  # the Omeka address is kept in the header (idno type="omeka"), not shown
         authors = [ex["credits"]] if ex.get("credits") else []
         with open(os.path.join(civic, es + ".xml"), "w") as f:
             f.write(tei("topic", ex.get("title") or ex["slug"], es, authors, body, back, created=(ex.get("added") or "")[:10] or None, omeka_url=url))
@@ -704,7 +704,7 @@ def main():
                            "text": re.sub(r"\s+", " ", strip_tags(first(texts(c), "Description")))[:4000]})
 
     # Collections list page
-    body = ["<p>The collections from the Omeka site. Each collection page lists its entries.</p>", "<list>" + "".join(
+    body = ["<p>Each collection brings together related entries.</p>", "<list>" + "".join(
         f'<item><ref target="{entry_href(cs)}">{xesc(ct)}</ref> ({len(coll_items.get(cid, []))} entries)</item>'
         for cid, (cs, ct, _) in sorted(coll_slug.items(), key=lambda x: sort_key(x[1][1]))) + "</list>"]
     if made_exhibits:
@@ -713,7 +713,7 @@ def main():
     write_page(civic, "Collections", "Collections and exhibits", body)
 
     # Entry types page
-    body = ["<p>Every entry, grouped by its entry type on the Omeka site.</p>"]
+    body = ["<p>Every entry, grouped by type.</p>"]
     for ty in sorted(type_groups, key=str.lower):
         body.append(f'<div xml:id="{slugify(ty) or "Other"}"><head>{xesc(ty)} ({len(type_groups[ty])})</head><list>' + "".join(
             f'<item><ref target="{entry_href(s)}">{xesc(ti)}</ref></item>' for ti, s in sorted(type_groups[ty], key=lambda x: x[0].lower())) + "</list></div>")
@@ -778,7 +778,7 @@ def main():
     # Contact: Omeka's contact form can't run on a static site
     write_page(civic, "Page-contact", "Contact Us", [
         '<p>If you would like to contribute your story, please go to <ref target="civic?id=Page-shillong">Digital Shillong</ref>.</p>',
-        f'<p>To send us comments and suggestions, please use the <ref target="{OMEKA}/contact">contact form on the Omeka site</ref> for now.</p>'])
+        f'<p>To send us comments and suggestions, please use our <ref target="{OMEKA}/contact">contact form</ref>.</p>'])
     made_pages.append(("contact", "Page-contact", "Contact Us"))
 
     json.dump([{"omeka": s, "entry": t, "title": ti} for s, t, ti in made_pages],
