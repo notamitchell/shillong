@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Shillong Racecourse</title>
+        <author>Digital Shillong Collective</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Exhibit-shillong-racecourse</idno>
+        <idno type="omeka">https://sdad.omeka.net/exhibits/show/shillong-racecourse</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-10-12" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+      <p>Horse racing in Shillong became increasingly popular from the 1890s, and Calcutta racehorse owners saw the hills as a healthy place to spell their horses. The racecourse was expanded just prior to the 1897 earthquake, and by the end of the nineteenth century Shillong's up-country meeting attracted both the European and local population to the betting stands. Some of the former structures associated with the racecourse are visible in the grounds of the 67th Battalion Central Reserve Police Force Headquarters off Polo Road, some of which have been modified and repurposed as offices. These include starting gates, judging tower, concrete grandstand, ticket offices, and the old grandsdtand buiulding now used as the Officers' Mess.</p>
+      <head>Images over time</head>
+      <p><hi rend="italic">Images of the Shillong Racecourse</hi></p>
+      <list><item><ref target="civic?id=Shillong-Racecourse-grandstand">Shillong Racecourse grandstand</ref></item><item><ref target="civic?id=Shillong-Racecourse-starting-gates-and-judges-tower-March-2023">Shillong Racecourse starting gates and judge's tower, March 2023</ref></item><item><ref target="civic?id=Kissane-Keane-at-a-horse-race-in-Shillong-1937">Kissane Keane  at a horse race in Shillong, 1937</ref></item><item><ref target="civic?id=Kissane-Keane-and-a-smoking-man-at-a-horse-race-in-Shillong-1937">Kissane Keane  and a smoking man at a horse race in Shillong, 1937</ref></item><item><ref target="civic?id=Horse-racing-at-Shillong-1937">Horse racing at Shillong, 1937</ref></item><item><ref target="civic?id=Horse-racing-at-Shillong-1937-with-Kissane-Keane">Horse racing at Shillong, 1937, with  Kissane Keane</ref></item><item><ref target="civic?id=Christoph-von-Furer-Haimendorf-and-Kissane-Keane-at-a-horse-race-in-Shillong-1937">Christoph von  Fürer-Haimendorf and  Kissane Keane  at a horse race in Shillong, 1937</ref></item></list>
+      <head>Film footage, 1930</head>
+      <list><item><ref target="civic?id=Shillong-Racecourse-film-footage-1930">Shillong Racecourse film footage, 1930</ref> – Extract from Black &amp; White film shot in 1930 by Gerald P. Stewart includes brief scenes at the Shillong racecourse.</item></list>
+      <head>Stories</head>
+      <p>This is a story that is uplaoded as an "Item", and if you click on it a link will open to that item.</p>
+      <p>This is another story that is uploaded as an "Item", and if you click on it a link will open to that item.</p>
+      <p>This is a third, and it might look like this</p>
+      <p><ref target="civic?id=Shillong-Racecourse-ticket-counter">Sam remembering his aunty winning a fortune on the 1933 Laban Stakes.</ref></p>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/exhibits/show/shillong-racecourse">https://sdad.omeka.net/exhibits/show/shillong-racecourse</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

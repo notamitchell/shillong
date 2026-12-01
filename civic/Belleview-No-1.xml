@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Belleview, No. 1</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Belleview-No-1</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/305</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-08-18" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Belleview, No. 1</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Thackers-Indian-Directory-1902"><desc>Thacker's Indian Directory 1902</desc></relation>
+      <relation name="is-part-of" active="#subject" passive="civic?id=Cantonments"><desc>Cantonments</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>This is a stub entry - you can help us to add further information through a <ref target="index">Community Contribution</ref> or via Comments at the bottom of the page.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#House">House</ref></cell></row><row><cell>Source</cell><cell>Thacker's Indian Directory 1902 incorrectly lists this place under Kelsall Road. Instead it is part of Cantonments.</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/305">https://sdad.omeka.net/items/show/305</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

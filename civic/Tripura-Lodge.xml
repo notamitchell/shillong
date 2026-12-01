@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>'Tripura Lodge'</title>
+        <author>Leon Lyell</author>
+        <respStmt key="community">
+          <resp>Credited as</resp>
+          <name>Community Contribution</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Tripura-Lodge</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/2154</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-27" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">'Tripura Lodge'</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong-Community-Contributions"><desc>Digital Shillong Community Contributions</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>'Tripura Lodge' was a cottage built for herself in the 1970s by long-time resident Cynthia Showers, nee Grant-Gordon (1911-1975). She had been married to Eden Showers who returned to England in the 1950s. The cottage was across the road from the Indian Tea Association Office, Shillong branch office, where she was working as a secretary at that time. The Lodge seems not to exist anymore but it is hoped that some photos might be identified. The original site of the Indian Tea Association Assam, Shillong branch office, is not currently known though could be the current site on Dr B. Buruah Road. So far, no early pictures have been identified.</p>
+      <head>Details</head>
+      <table><row><cell>Date</cell><cell>28 November 2023</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/2154">https://sdad.omeka.net/items/show/2154</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

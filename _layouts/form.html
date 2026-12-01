@@ -659,7 +659,7 @@
   const KIND_TEXT = {
     person:        { from: 'Born', to: 'Died', dates: 'When they were born and died', occ: 'Occupation or trade', occHint: 'e.g. publican, tailor', occList: 'occupation-terms', occLabel: 'Occupation' },
     org:           { from: 'Opened', to: 'Closed', dates: 'When it opened and closed', occ: 'What it did', occHint: 'e.g. hotel, brewery, school', occList: 'function-terms', occLabel: 'Activity' },
-    family:        { from: 'From', to: 'To', dates: 'The years the family was in Carlton', occ: 'Occupation or trade', occHint: 'The family trade or business', occList: 'occupation-terms', occLabel: 'Occupation' },
+    family:        { from: 'From', to: 'To', dates: 'The years the family was in Shillong', occ: 'Occupation or trade', occHint: 'The family trade or business', occList: 'occupation-terms', occLabel: 'Occupation' },
     place:         { from: 'From', to: 'To', dates: 'When it was built or named, and demolished', occ: 'What it was used for', occHint: 'e.g. stables, shop, cottage', occList: 'use-terms', occLabel: 'Use' },
     '':            { from: 'From', to: 'To', dates: 'When it started and ended', occ: 'Occupation or trade', occHint: 'Or what a business did', occList: 'occupation-terms', occLabel: 'Occupation' }
   };
@@ -674,7 +674,7 @@
     otherNames: { add: 'Add another name', fields: [
       { k: 'name', label: 'Name', ph: 'e.g. Carlton Inn', wide: true }, ...YEARS] },
     places: { add: 'Add another address', fields: [
-      { k: 'address', label: 'Address', ph: 'e.g. 160 Leicester Street, Carlton', wide: true },
+      { k: 'address', label: 'Address', ph: 'e.g. Laitumkhrah Main Road', wide: true },
       ...YEARS,
       { k: 'role', label: 'Role', ph: 'e.g. Licensed premises', list: 'place-roles' },
       { k: 'lat', label: 'Latitude', ph: 'e.g. -37.8041' },
@@ -990,7 +990,7 @@
   function addressOf(record) {
     if (!record.street) return '';
     const num = String(record.listing || '').match(/^\s*(\d+[a-z]?(?:\s*-\s*\d+[a-z]?)?)\b/i);
-    return `${num ? num[1].replace(/\s+/g, '') + ' ' : ''}${record.street}, Carlton`;
+    return `${num ? num[1].replace(/\s+/g, '') + ' ' : ''}${record.street}, Shillong`;
   }
 
   function useAddress(record) {
@@ -1047,7 +1047,7 @@
     // One address row per address, covering every year it's listed
     const places = new Map();
     records.forEach((r) => {
-      const address = r.source === 'Electoral roll' && r.Address ? `${r.Address}, Carlton` : addressOf(r);
+      const address = r.source === 'Electoral roll' && r.Address ? `${r.Address}, Shillong` : addressOf(r);
       if (!address) return;
       const key = address.toLowerCase();
       const p = places.get(key) || { address, from: r.year, to: r.year };

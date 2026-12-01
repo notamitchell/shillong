@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Khasi nurses, Mission Hospital, Shillong</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Khasi-nurses-Mission-Hospital-Shillong</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/36</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-28" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Khasi nurses, Mission Hospital, Shillong</placeName>
+        <location>
+          <geo>25.576045 91.882528</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-University-of-Cambridge-Centre-of-South-Asian-Studies-Archive"><desc>University of Cambridge Centre of South Asian Studies Archive</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/33">Screen Shot 2021-05-28 at 4.31.15 pm.png</ref> (image/png)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Photograph">Photograph</ref></cell></row><row><cell>Source</cell><cell>University of Cambridge Centre of South Asian Studies Archive C. Pawsey papers Album C, 2, 1b</cell></row><row><cell>Date</cell><cell>c. 1926</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Author</cell><cell><ref target="https://sdad.omeka.net/items/show/35">Pawsey, Sir Charles (1894-1972)</ref></cell></row><row><cell>Format</cell><cell>Print</cell></row><row><cell>Context</cell><cell>In album</cell></row><row><cell>Colour or Black and White</cell><cell>Black and white</cell></row><row><cell>Caption or Inscriptions</cell><cell>KHASI NURSES MISSION HOSPITAL SHILLONG</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Mission Hospital">Mission Hospital</ref>, <ref target="search?q=nurses">nurses</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/36">https://sdad.omeka.net/items/show/36</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

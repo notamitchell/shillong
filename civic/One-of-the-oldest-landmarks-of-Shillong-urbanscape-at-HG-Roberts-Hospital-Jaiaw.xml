@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>One of the oldest landmarks of Shillong urbanscape at H.G. Roberts Hospital, Jaiaw.</title>
+        <respStmt key="community">
+          <resp>Credited as</resp>
+          <name>Community Contribution</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">One-of-the-oldest-landmarks-of-Shillong-urbanscape-at-HG-Roberts-Hospital-Jaiaw</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/2161</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2024-07-07" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">One of the oldest landmarks of Shillong urbanscape at H.G. Roberts Hospital, Jaiaw.</placeName>
+        <location>
+          <geo>25.584689 91.875080</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong-Community-Contributions"><desc>Digital Shillong Community Contributions</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/535">IMG_20240704_130421.jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Contributor</cell><cell>Barijuban Kharwanlang</cell></row><row><cell>Geo Location</cell><cell>25.58468941375602,91.8750804641968</cell></row><row><cell>Tags</cell><cell><ref target="search?q=H Gordon Roberts Hospital">H Gordon Roberts Hospital</ref>, <ref target="search?q=Welsh Mission Hospital">Welsh Mission Hospital</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/2161">https://sdad.omeka.net/items/show/2161</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

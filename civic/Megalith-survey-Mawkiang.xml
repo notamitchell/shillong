@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Megalith survey: 'Mawkiang'</title>
+        <author>SDAD Collective</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Megalith-survey-Mawkiang</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/2059</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-19" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Megalith survey: 'Mawkiang'</placeName>
+        <location>
+          <geo>25.607948 91.923633</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>'Mawkiang' at Mawpat are a set of 5 standing stones and 1 dolmen. These stones are said to have been erected as a reminder of a prohibition that disallows residents of 'Mawpat' village to intermarry with residents of 'Mawtawar' village.</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/436">1856_1392.jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Mawbynna">Mawbynna</ref></cell></row><row><cell>Contributor</cell><cell>Nathaniel Majaw</cell></row><row><cell>Type</cell><cell>Memorial Stones / Mawbynna</cell></row><row><cell>Geo Location</cell><cell>25.607948,91.923633</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/2059">https://sdad.omeka.net/items/show/2059</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

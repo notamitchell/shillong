@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Emily Cattell, Sora [Sohra] to Susan Cattell, 5 January 1852</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Emily-Cattell-Sora-Sohra-to-Susan-Cattell-5-January-1852</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/4</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-20" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Emily Cattell, Sora [Sohra] to Susan Cattell, 5 January 1852</placeName>
+        <location>
+          <geo>25.283797 91.719360</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-May-Collection"><desc>May Collection</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>Iing Maw Sora January 5th 1852</p>
+      <p>My dear Grandmamma; As Aunt Emily is writing to Benares I will write too. I returned to Chirra last week and am thankful to say feel all the better for the change. Every one at Sylhet were so very kind. Mr and Mrs Skipwith could not be more so if I were their own child and they being the head of the station everybody follows their example. I enjoyed my long rides with Mr Skipwith very much as there are such excellent roads. Mr Skipwith has given me a pony that I may have the exercise up here. We were glad to hear from William this morning that you were well and hope you continue so. I dare say you will be glad to have a long account of your little great-grandson and no subject could be more pleasing to me to write about; he is just come in with Susan and May looking as fresh as a little rosebud. Susan has been taking a sketch of our Bungalow for William and May has been catching Butterflies which Aunt Emily is collecting for Mrs Garstin. I was quite surprised to see him so much grown in such a short time he chatters away incessantly in English he counts up to ten as quick as possible in English, Bangalee and Kassiah and says the days of the week &amp; knows the sound of any two letters put together and is quite amused at spelling Baby and many words of four letters he picks out in his book. He is admired by every one who sees him for his lovely black eyes, he and his sister Ann Jane have lately seen each other she has been up with Mrs Pryse. When she saw him she exclaimed “Oh I never thought he was like this” as he is so much more intelligent than Mrs Pryse’s little Boy who is three months older than Thomas. I could write you much more about the young gentleman but must refrain as my paper will not hold out. Aunt Emily has gone to Mr Raban’s and I see by the sun on his conservatory that it is twelve o’clock so she will be soon home she seems quite to enjoy her pleasant walks. Mr and Mrs Raban are very agreeable people and their children very tractable little things they have been on a visit to Sylhet lately and I came up with them. Now dear Grandmamma I must wish you goodbye. With much love to yourself Aunt Mary Anne and all my cousins. Believe me Dear Grandmamma Ever your Affectionate Grandchild Emily Cattell</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Date</cell><cell>5 January 1852</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Format</cell><cell>Handwritten letter</cell></row><row><cell>Language</cell><cell>English</cell></row><row><cell>From</cell><cell>Emily Cattell</cell></row><row><cell>To</cell><cell>Susan Cattell</cell></row><row><cell>Date written</cell><cell>5 January 2852</cell></row><row><cell>Place written</cell><cell>Iing Mow [Stone House], Sora [Sohra]</cell></row><row><cell>Letter Author</cell><cell>Emily Cattell</cell></row><row><cell>Letter Addressee</cell><cell>Susan Cattell</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Ann Jane Jones">Ann Jane Jones</ref>, <ref target="search?q=Benares">Benares</ref>, <ref target="search?q=Bengali">Bengali</ref>, <ref target="search?q=bungalow">bungalow</ref>, <ref target="search?q=butterflies">butterflies</ref>, <ref target="search?q=Emily Halford">Emily Halford</ref>, <ref target="search?q=Fulwar Skipwith">Fulwar Skipwith</ref>, <ref target="search?q=Khasi">Khasi</ref>, <ref target="search?q=language">language</ref>, <ref target="search?q=Marion Cattell">Marion Cattell</ref>, <ref target="search?q=Mrs Pryse">Mrs Pryse</ref>, <ref target="search?q=Rebbecca Garstin">Rebbecca Garstin</ref>, <ref target="search?q=Sohra">Sohra</ref>, <ref target="search?q=Sylhet">Sylhet</ref>, <ref target="search?q=Thomas Cattell-Jones">Thomas Cattell-Jones</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/4">https://sdad.omeka.net/items/show/4</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

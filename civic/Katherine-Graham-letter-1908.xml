@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Katherine Graham letter, 1908</title>
+        <author>Katherine Graham (1861-1919)</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Katherine-Graham-letter-1908</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/134</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-07" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Katherine Graham letter, 1908</placeName>
+        <location>
+          <geo>27.071453 88.473224</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-National-Library-of-Scotland"><desc>National Library of Scotland</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>… We have an interesting addition to the school in the arrival of three girls from the   Hills. They are quite different to the people here. Their language too is absolutely different. They know few words of English also a few words of Bengali and that is about all. They are beginning to learn to read Roman Hindi so perhaps by and by we may be able to say more to them. There is a great conglomeration of races and languages in the lace hostel at present. A friend here calls it our miniature heaven …</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>Kalimpong Papers, Acc. 6039, Box 9, National Library of Scotland</cell></row><row><cell>Contributor</cell><cell>Andrew May, notes from research visit August 2007</cell></row><row><cell>Letter Author</cell><cell>Katherine Graham</cell></row><row><cell>Date written</cell><cell>22 September 1908</cell></row><row><cell>Letter Addressee</cell><cell>[her children]</cell></row><row><cell>Date</cell><cell>22 September 1908</cell></row><row><cell>Place written</cell><cell>Kalimpong</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Bengali">Bengali</ref>, <ref target="search?q=Dr Grahams Homes">Dr Grahams Homes</ref>, <ref target="search?q=Hindi">Hindi</ref>, <ref target="search?q=Kalimpong">Kalimpong</ref>, <ref target="search?q=Katherine Graham (1861-1919)">Katherine Graham (1861-1919)</ref>, <ref target="search?q=lace hostel">lace hostel</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/134">https://sdad.omeka.net/items/show/134</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

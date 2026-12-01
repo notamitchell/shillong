@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mary Philadelphia Skipwith (Stratford-on-Avon) to Mary Lewis, 22 July 1856</title>
+        <author>Mary Philadelphia Skipwith</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Mary-Philadelphia-Skipwith-Stratford-on-Avon-to-Mary-Lewis-22-July-1856</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/3</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-20" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Mary Philadelphia Skipwith (Stratford-on-Avon) to Mary Lewis, 22 July 1856</placeName>
+        <location>
+          <geo>52.161709 -1.635808</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Calvinistic-Methodist-Archive-National-Library-of-Wales-Aberystwyth-UK"><desc>Calvinistic Methodist Archive, National Library of Wales, Aberystwyth, UK</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>Tiddington House Stratford on Avon July 22. 1856 My dear Mrs Lewis I have been very long in England without writing to you, not from forgetfulness but because the numerous cares &amp; occupations of English life make writing more than ever fatiguing to me. We were delighted to receive your letter of Feb: inclosing one from Ca [nee Mon]. I think of you all constantly &amp; am so glad to hear of progress in the mission. By this time you will have been joined I hope by your new fellow labourer. I wish very much to hear of Ca na Bon’s marriage. she &amp; Loo if settled at Shella might do so much among the heathens besides their direct teaching by sharing to them a living picture of a Christian man &amp; wife dwelling among them. How I should like to visit Cherra for a day &amp; once more see you all face to face &amp; learn what has passed since we parted. Do not forget to tell me how far Mr Lewis has advanced this year in his New Testament. I am glad to hear of U Ramjan’s success at [Jowai]. I greatly value the manuscript of his experience which only arrived the other day in a box containing also my pretty little […] [which] are now duly placed in my cabinet, &amp; looked at with much intent. But I must now tell you something of [anxieties]. Mr Skipwith is not yet well, he is stronger than when he first arrived in England, […] quite free from pain &amp; able to employ himself much as he pleases but the […] still continues &amp; the Doctors say that it is nervous &amp; chronic &amp; that time &amp; climate &amp; care will be the [best] remedies under God’s blessing to which we must hope for cure. I think we may consider it certain [now] that he will not leave England for India in Oct. but must seek for further leave, &amp; tho’ we [wish] to see him well, I can scarcely regret a circumstance which may keep him still among us. Tho not robust looking, he does not look ill, his friends think him looking wonderfully better than they expected to see him. His spirits are excellent, &amp; tho now &amp; then depressed by the length of time that this illness has lasted, he is usually the life of every circle that we enter. […] dear children are a great source of happiness &amp; blessing to us, they are gentle affectionate, intelligent &amp; very conscientious &amp; the one desire of my heart is that the Lord may have them for ever in His keeping. I thank my God that they have been taught the Scriptures most diligently &amp; faithfully, &amp; I think Mr Lewis would be delighted to have them with him, &amp; to hear them answer his questions. For this I am deeply indebted to their Governess. In the above I speak chiefly of the three girls, the negligent system of public schools tutors having robbed my dear son of such advantages, but he reads daily now, [Barnes] on the [Romans], &amp; he will I hope in time reach high in such attainments. My strength is improved so that I usually superintend all family cares with much less fatigue than when I was at home before, but I am still often knocked up &amp; very rarely enter into any society but that of relations. Mr Skipwith has taken a nice little place for seven years, close to the house where his Father lived twenty years of his life, &amp; you may imagine how completely we are encircled by relations when I tell you that we are to join an archery party about [two] miles from hence today, &amp; that we expect to amount to between 20 &amp; 30 brothers &amp; sisters &amp; cousins, without one of my family (who live on the other side of the county) you may be sure that I shall not forget the last archery party at which I was present near [Li Harts] cottage. How astonished our acquaintances would be if we were suddenly to begin to dance round the target, &amp; taunt them in the fashion of our Kassiah friends. My garden is very pretty &amp; is just now full of geraniums &amp; flowers. My dear Mother is well, &amp; our home party is still a very happy one although many dear faces are now absent from it. Yet we trust that they are all safely housed in heavenly mansions so that their remembrance only brings with it a tender sadness that does not lessen present joy. My sister Mrs Adams was greatly shaken in health by her heavy sorrow but she is gradually recovering from the blow &amp; we seem to have only blessings on every side of us. With our kindest regards to Mr Lewis &amp; yourself &amp; remembrances to all your people who know us believe me our dear Mrs Lewis Yours very truly Mary P Skipwith We have not seen the Rabans but we hear from them often. Our direction I have given</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>CMA 27161 (A volume of letters, 1870-1874), National Library of Wales</cell></row><row><cell>Date</cell><cell>22 July 1856</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Rights</cell><cell>Transcription of original in National Library of Wales.</cell></row><row><cell>Language</cell><cell>English</cell></row><row><cell>Original Format</cell><cell>Handwritten letter, 8pp.</cell></row><row><cell>From</cell><cell>Mary Philadelphia Skipwith</cell></row><row><cell>To</cell><cell>Mary Lewis</cell></row><row><cell>Date written</cell><cell>22 July 1856</cell></row><row><cell>Place written</cell><cell>Tiddington House, Stratford on Avon [Stratford-upon-Avon], England, UK</cell></row><row><cell>Letter Author</cell><cell>Mary Philadelphia Skipwith</cell></row><row><cell>Letter Addressee</cell><cell>Mary Lewis</cell></row><row><cell>Tags</cell><cell><ref target="search?q=archery">archery</ref>, <ref target="search?q=Cherra">Cherra</ref>, <ref target="search?q=children">children</ref>, <ref target="search?q=flowers">flowers</ref>, <ref target="search?q=Fulwar Skipwith">Fulwar Skipwith</ref>, <ref target="search?q=gardens">gardens</ref>, <ref target="search?q=geraniums">geraniums</ref>, <ref target="search?q=Jowai">Jowai</ref>, <ref target="search?q=Ka Nabon">Ka Nabon</ref>, <ref target="search?q=Ka Nimon">Ka Nimon</ref>, <ref target="search?q=Kassiahs">Kassiahs</ref>, <ref target="search?q=Khasis">Khasis</ref>, <ref target="search?q=Mary Lewis">Mary Lewis</ref>, <ref target="search?q=Mary Philadelphia Skipwith">Mary Philadelphia Skipwith</ref>, <ref target="search?q=Mrs Adams">Mrs Adams</ref>, <ref target="search?q=New Testament">New Testament</ref>, <ref target="search?q=Raban">Raban</ref>, <ref target="search?q=scriptures">scriptures</ref>, <ref target="search?q=Shella">Shella</ref>, <ref target="search?q=Sohra">Sohra</ref>, <ref target="search?q=Stratford-on-Avon">Stratford-on-Avon</ref>, <ref target="search?q=Tiddington House">Tiddington House</ref>, <ref target="search?q=U Luh">U Luh</ref>, <ref target="search?q=U Ramjan">U Ramjan</ref>, <ref target="search?q=William Lewis">William Lewis</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/3">https://sdad.omeka.net/items/show/3</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

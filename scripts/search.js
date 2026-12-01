@@ -55,40 +55,15 @@
   }
 
   // ---- Load ------------------------------------------------------------
+  // Shillong: every entry's title, type and text come prebuilt in
+  // data/entries.json (tools/omeka_to_tei.py), one request instead of one
+  // per entry file. Tags count as occupations, so they're searchable too.
   async function loadEntries() {
-    const files = window.ENTRY_FILES || [];
-    const parsed = await Promise.all(files.map(async (name) => {
-      try {
-        const xml = new DOMParser().parseFromString(await (await fetch(`civic/${name}.xml`)).text(), 'application/xml');
-        let title, text, kind = '', occupations = [], robot = false;
-        if (xml.documentElement.localName === 'TEI') {
-          // TEI entries (schema/carlton.odd): the title, the article's text,
-          // and the subject's occupations, a business's activities or a
-          // place's uses
-          title = xml.getElementsByTagName('title')[0]?.textContent.trim();
-          kind = xml.documentElement.getAttribute('type') || '';
-          // Only a computer-assisted first draft so far: no named author, no community credit
-          const credits = [...xml.getElementsByTagName('respStmt')].map((r) => r.getAttribute('key'));
-          robot = credits.includes('computer-assisted-draft') && !credits.includes('community') && !xml.getElementsByTagName('author').length;
-          text = (xml.getElementsByTagName('body')[0]?.textContent || '').replace(/\s+/g, ' ').trim();
-          const subject = [...xml.getElementsByTagName('*')].find((e) => e.getAttribute('xml:id') === 'subject');
-          if (subject) {
-            occupations = [...subject.children]
-              .filter((e) => e.localName === 'occupation' || (e.localName === 'state' && ['activity', 'use'].includes(e.getAttribute('type'))))
-              .map((e) => ([...e.children].find((c) => c.localName === 'label') || e).textContent.replace(/\s+/g, ' ').trim())
-              .filter(Boolean);
-          }
-        } else {
-          // EAC-CPF entries: the first name part, and the HTML article in <abstract>
-          title = xml.getElementsByTagName('part')[0]?.textContent.trim();
-          const html = xml.getElementsByTagName('abstract')[0]?.textContent || '';
-          text = new DOMParser().parseFromString(html, 'text/html').body.textContent.replace(/\s+/g, ' ').trim();
-        }
-        title = title || name.replace(/-/g, ' ');
-        return { name, title, text, kind, robot, occupations: [...new Set(occupations)] };
-      } catch (e) { return null; }
-    }));
-    parsed.filter(Boolean).forEach((e) => { entries[e.name] = e; });
+    let rows = [];
+    try { rows = await (await fetch(`data/entries.json?v=${window.ENTRIES_V || ''}`)).json(); } catch (e) { rows = []; }
+    rows.filter((r) => !r.page).forEach((r) => {
+      entries[r.slug] = { name: r.slug, title: r.title, text: [r.text, r.type].filter(Boolean).join(' '), kind: r.kind || '', robot: false, occupations: r.tags || [] };
+    });
     index.addAll(Object.values(entries).map((e) => ({ id: 'e:' + e.name, kind: 'entry', title: e.title, text: e.text, occupation: e.occupations.join(' ') })));
   }
 
@@ -217,7 +192,7 @@
     const linked = groups['g:' + entry.title];
     const years = linked ? [...new Set(linked.records.map((r) => r.year))] : [];
     return `<li class="result result-entry">
-      <a class="result-title" href="civic?id=${encodeURIComponent(entry.title)}">${highlight(entry.title, terms)}</a>${entry.robot ? ' <span class="result-robot" role="img" aria-label="Computer-assisted first draft" title="Computer-assisted first draft: no one has added to it yet">🤖</span>' : ''}
+      <a class="result-title" href="civic?id=${encodeURIComponent(entry.name)}">${highlight(entry.title, terms)}</a>${entry.robot ? ' <span class="result-robot" role="img" aria-label="Computer-assisted first draft" title="Computer-assisted first draft: no one has added to it yet">🤖</span>' : ''}
       ${entry.occupations.length ? `<p class="result-occupation">${entry.occupations.map((o) => occupationLink(o, terms)).join(' · ')}</p>` : ''}
       <p class="result-snippet">${snippet(entry.text, terms)}</p>
       ${years.length ? `<p class="result-meta">Also in the directories: ${years.join(' · ')}</p>` : ''}

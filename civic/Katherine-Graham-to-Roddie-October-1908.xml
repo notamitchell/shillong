@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Katherine Graham to Roddie, October 1908</title>
+        <author>Katherine Graham (1861-1919)</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Katherine-Graham-to-Roddie-October-1908</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/135</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-07" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Katherine Graham to Roddie, October 1908</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-National-Library-of-Scotland"><desc>National Library of Scotland</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>My dear Roddie … Poor Mrs Jones (Shillong) could not come on here. She left her large family at Ghum, and then had to hurry on to Bombay to catch her boat. Poor woman she seemed to feel saying goodbye to the children very much. The children are all settling down quite nicely although at first they were very homesick. Hamilton &amp; Caradoc are in Elliott (Miss Pyle’s) while little [Eluneed] is up at the Steel Memorial. I had such a sweet kiss from Caradoc the other day – he is a pet. The Khassia girls are great friends. As they know no Hindi, they join the girlies and me at prayers in the evenings, we have royal times then. They are Droptimon, Hendrimai, &amp; Elisibon. I think Dropti is writing you to-night so I shall enclose her letter, I told her I was going to write you. They pray and pray in the evenings, often I step out, downstairs to dinner, and the girlies fall asleep and they go on and on. They like the quietness of my room, and I just love having them there. Hendrimai seems to have a wonderful gift of prayer. They are all such dear lassies. How happily we shall all be to-gether at Xmas when you come up!</p>
+      <p>K. Graham</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>Kalimpong Papers, Acc. 6039, Box 9, National Library of Scotland</cell></row><row><cell>Contributor</cell><cell>Andrew May, notes from research visit August 2007</cell></row><row><cell>Letter Author</cell><cell>Katherine Graham (1861-1919)</cell></row><row><cell>Place written</cell><cell>Kalimpong</cell></row><row><cell>Date written</cell><cell>15 October 1908</cell></row><row><cell>Letter Addressee</cell><cell>Roddie</cell></row><row><cell>Tags</cell><cell><ref target="search?q=boat">boat</ref>, <ref target="search?q=Bombay">Bombay</ref>, <ref target="search?q=Dr Grahams Homes">Dr Grahams Homes</ref>, <ref target="search?q=Droptimon">Droptimon</ref>, <ref target="search?q=Elisibon">Elisibon</ref>, <ref target="search?q=Ghoom">Ghoom</ref>, <ref target="search?q=Hendrimai">Hendrimai</ref>, <ref target="search?q=Hindi">Hindi</ref>, <ref target="search?q=Kalimpong">Kalimpong</ref>, <ref target="search?q=Katherine Graham (1861-1919)">Katherine Graham (1861-1919)</ref>, <ref target="search?q=prayer">prayer</ref>, <ref target="search?q=Shillong">Shillong</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/135">https://sdad.omeka.net/items/show/135</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>"Native village at the entrance to Shillong. Chapel for Kasia Christians".</title>
+        <author>Oscar Jean-Baptiste Mallitte (c.1829-1905)</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Native-village-at-the-entrance-to-Shillong-Chapel-for-Kasia-Christians</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/149</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-11" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">"Native village at the entrance to Shillong. Chapel for Kasia Christians".</placeName>
+        <location>
+          <geo>25.576045 91.882528</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-British-Library-London-UK"><desc>British Library, London, UK</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/129">019PHO000000913U00032000[SVC2].jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Photograph">Photograph</ref></cell></row><row><cell>Source</cell><cell>The British Library, Shelfmark: <ref target="http://www.bl.uk/onlinegallery/onlineex/apac/photocoll/n/largeimage57782.html">Photo 913/(32)</ref></cell></row><row><cell>Date</cell><cell>BL catalogue c. 1860s, likely 1870s</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Author</cell><cell>Oscar Jean-Baptiste Mallitte (c.1829-1905)</cell></row><row><cell>Format</cell><cell>Photographic print</cell></row><row><cell>Physical Dimensions</cell><cell>22.7 x 17.5 cm</cell></row><row><cell>Rights</cell><cell><ref target="https://www.bl.uk/help/how-to-reuse-images-of-unpublished-manuscripts">British Library Statement on Unpublished Materials and UK Copyright Law</ref> "For unpublished material created centuries ago, and out of copyright in nearly all other countries, the Library believes that publishing this material is very unlikely to offend anyone".</cell></row><row><cell>Tags</cell><cell><ref target="search?q=buildings">buildings</ref>, <ref target="search?q=chapels">chapels</ref>, <ref target="search?q=Christians">Christians</ref>, <ref target="search?q=dwellings">dwellings</ref>, <ref target="search?q=Shillong">Shillong</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/149">https://sdad.omeka.net/items/show/149</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="person" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ka Nimon (c.1830-1866)</title>
+        <author>Andrew May</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Ka-Nimon-c1830-1866</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/6</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-20" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="subject">
+        <persName type="main">Ka Nimon (c.1830-1866)</persName>
+      </person>
+    </listPerson>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-People"><desc>People</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>c. 1830</cell></row><row><cell>Biographical Text</cell><cell>Baptised 1849; relatives in Mawsmai</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Ka Nimon">Ka Nimon</ref>, <ref target="search?q=Mawsmai">Mawsmai</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/6">https://sdad.omeka.net/items/show/6</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

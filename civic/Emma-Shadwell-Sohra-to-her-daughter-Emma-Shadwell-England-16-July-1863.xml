@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Emma Shadwell (Sohra) to her daughter Emma Shadwell (England), 16 July 1863</title>
+        <author>Emma Shadwell</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Emma-Shadwell-Sohra-to-her-daughter-Emma-Shadwell-England-16-July-1863</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/1</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-20" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Emma Shadwell (Sohra) to her daughter Emma Shadwell (England), 16 July 1863</placeName>
+        <location>
+          <geo>25.283797 91.719360</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Loesch-Collection"><desc>Loesch Collection</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>Letter from Emma Shadwell from Cherra Poonjie [Sohra] to her daughter Emma Shadwell in England.</p>
+      <head>Text</head>
+      <p>Cherra Poonjee 16th July 1863 My own dear kind child My own darling Emma Dear Papa &amp; myself were very happy to get your letters Dated [Shannon] &amp; 19th May. We are very glad &amp; thankful my dear child that you are quite well. I hope you will like your school strive &amp; get on with your learning as fast as you can Papa &amp; I hope to go home in about three years when we hope you will be ready to come out with us we long to see our dear children very very much you must write my darling Emma to us very often &amp; tell dear Papa all you can about what you see the houses trees &amp; gardens have you any fruit trees in your garden if so let us know what fruit trees &amp; flowers I hope you will like the fruit […] Raban told me that he liked the fruit very much much better than the Indian fruit He has gone to Cachar with his Papa he comes very often to see me when he is up here. My darling child you will be glad to hear that dear Papa &amp; Mamma &amp; dear little Lily are quite well Lily begins to talk a little say a good deal in her own language which we don’t understand. She is a very good Baby I suppose you will have received her likeness before you get this She does not look at all well I will try &amp; get Capt Cordner to take another for me after the rains if he succeeds better I will send it to you we are having very pleasant weather but there a good deal of sickness among the Cosseeahs a great number have died from Cholera &amp; dear Papa was obliged to send all the prisoners to Surrareem because they were dying off so fast in the jail here Dear Emma do you go often to see dear Grandpapa when you see him kiss him for me &amp; give my very dear kind love to him Tell him my Emma that if I don’t see him again in this world I hope I shall meet him in Heaven I hope &amp; trust we shall all meet around our Heavenly Father’s Throne &amp; that Father will be able to say here am I and all that thou hast given me. Darling Emma be a good child strive to walk closely with God as you grow older daily I hope you will grow in the knowledge &amp; love &amp; favour of your Heavenly Father and of His dear son Jesus Christ your saviour be very kind &amp; gentle my darling Pet to your dear sister Flora help her all you can in her lessons &amp; teach her the good &amp; the right way in which she should walk to the heavenly Zion &amp; may God Almighty bless you my own darling child &amp; keep you under the shadow of the all protecting wings. Be very kind also dear Emma to your dear Brothers &amp; help them all you can kiss them very often for dear Papa &amp; myself talk about us a good deal so that dear little Henney &amp; Howie may not forget us. Be very kind to dear little Georgie &amp; Charlie Hudson help them to write to their Papa &amp; Sister do all you can to make them happy. Give my dear fond love to dear Auntie tell her that I have only received her letter of the 4th May &amp; none since I want a very long letter from her telling me a great deal about all at home give my dear fond love to all your dear Aunties &amp; thank them for me for all their kindness to you all with dearest &amp; fondest love &amp; kisses Believe us to be our darling Emma Your loving &amp; affectionate Papa &amp; Mamma John &amp; Emma Shadwell</p>
+      <head>Files (2, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/1">1863 July 16 to EMMA Sides 4 and  1 001.jpg</ref> (image/jpeg)</item><item><ref target="https://sdad.omeka.net/files/show/2">1863 July 16 to EMMA Sides 2 and  3002.jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Date</cell><cell>16 July 1863</cell></row><row><cell>Rights</cell><cell>Vivienne Loesch private collection</cell></row><row><cell>Format</cell><cell>Handwritten letter, 4pp with some cross hatching</cell></row><row><cell>Language</cell><cell>English</cell></row><row><cell>Type</cell><cell>Letter</cell></row><row><cell>Original Format</cell><cell>Handwritten letter</cell></row><row><cell>From</cell><cell>Emma Shadwell</cell></row><row><cell>To</cell><cell>Emma Shadwell</cell></row><row><cell>Date written</cell><cell>16 July 1863</cell></row><row><cell>Place written</cell><cell>Cherra Poonjee [Sohra], India</cell></row><row><cell>Place received</cell><cell>England, UK [implied]</cell></row><row><cell>Letter Author</cell><cell>Emma Shadwell</cell></row><row><cell>Letter Addressee</cell><cell>Emma Shadwell</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Cachar">Cachar</ref>, <ref target="search?q=Captain Cordner">Captain Cordner</ref>, <ref target="search?q=Charlie Hudson">Charlie Hudson</ref>, <ref target="search?q=children">children</ref>, <ref target="search?q=cholera">cholera</ref>, <ref target="search?q=Christianity">Christianity</ref>, <ref target="search?q=Cosseahs">Cosseahs</ref>, <ref target="search?q=disease">disease</ref>, <ref target="search?q=Emma Shadwell">Emma Shadwell</ref>, <ref target="search?q=Flora Shadwell">Flora Shadwell</ref>, <ref target="search?q=fruit">fruit</ref>, <ref target="search?q=gardens">gardens</ref>, <ref target="search?q=George Hudson">George Hudson</ref>, <ref target="search?q=heaven">heaven</ref>, <ref target="search?q=Howard Shadwell">Howard Shadwell</ref>, <ref target="search?q=jail">jail</ref>, <ref target="search?q=John Bird Shadwell">John Bird Shadwell</ref>, <ref target="search?q=Khasis">Khasis</ref>, <ref target="search?q=letters home">letters home</ref>, <ref target="search?q=Lily Shadwell">Lily Shadwell</ref>, <ref target="search?q=maternal love">maternal love</ref>, <ref target="search?q=parents">parents</ref>, <ref target="search?q=prisoners">prisoners</ref>, <ref target="search?q=Raban">Raban</ref>, <ref target="search?q=rain">rain</ref>, <ref target="search?q=religion">religion</ref>, <ref target="search?q=siblings">siblings</ref>, <ref target="search?q=Sohra">Sohra</ref>, <ref target="search?q=Sohrarim">Sohrarim</ref>, <ref target="search?q=Zion">Zion</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/1">https://sdad.omeka.net/items/show/1</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

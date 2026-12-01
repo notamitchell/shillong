@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>1880 Sketch Map of Shillong</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">1880-Sketch-Map-of-Shillong</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/297</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-08-09" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">1880 Sketch Map of Shillong</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="references" active="#subject" passive="civic?id=The-Shrubberies"><desc>The Shrubberies</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Rowlatt-Road"><desc>Rowlatt Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Snowy-View"><desc>Snowy View</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Annievilla"><desc>Annievilla</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Ashley-Hall"><desc>Ashley Hall</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Aquaduct-Road"><desc>Aquaduct Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Armourers-Shop"><desc>Armourers Shop</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Artillery-Barrack"><desc>Artillery Barrack</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Beauchamp-Lodge"><desc>Beauchamp Lodge</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Bishop-Cottons-Road"><desc>Bishop Cotton's Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Bivar-Road"><desc>Bivar Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Bivars-Estate"><desc>Bivar's Estate</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Bonnie-Brae-Road"><desc>Bonnie Brae Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Bonnie-Brae-House"><desc>Bonnie Brae House</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Boucher-Road"><desc>Boucher Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Chief-Commissioners-Cutcherry"><desc>Chief Commissioner's Cutcherry</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Cherra-Road"><desc>Cherra Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Commissariat-Godown"><desc>Commissariat Godown</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Cricket-Ground"><desc>Cricket Ground</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Crinoline-Falls-Road"><desc>Crinoline Falls Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Dispensary"><desc>Dispensary</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Droffats-Lodge"><desc>Droffats Lodge</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Dunedin"><desc>Dunedin</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Executive-Engineers-Bungalow"><desc>Executive Engineers Bungalow</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Gauhati-Road"><desc>Gauhati Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Gunners-Road"><desc>Gunners Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Hill-Side"><desc>Hill Side</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Hopkinsons-Tank"><desc>Hopkinsons Tank</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Ink-Pot"><desc>Ink Pot</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Jail-Road"><desc>Jail Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Jowai-Road"><desc>Jowai Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Keatinge-Road"><desc>Keatinge Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Kelsall-Road"><desc>Kelsall Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Laban"><desc>Laban</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=The-Chalet"><desc>The Chalet</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Leopards-Lane"><desc>Leopard's Lane</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=London-Villa"><desc>London Villa</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Lower-Umshyrpi-Bridge"><desc>Lower Umshyrpi Bridge</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Magazine"><desc>Magazine</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Marianburg"><desc>Marianburg</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Mess-House"><desc>Mess House</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Mess-House-Road"><desc>Mess House Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Mission-School"><desc>Mission School</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Mawkhar"><desc>Mawkhar</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Mawkhar-Bazaar"><desc>Mawkhar Bazaar</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Native-Infantry-Hospital"><desc>Native Infantry Hospital</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Nong-Malki-Road"><desc>Nong Malki Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Northbrook-Road"><desc>Northbrook Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Oaklands"><desc>Oaklands</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=The-Parsonage"><desc>The Parsonage</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Police-Lines"><desc>Police Lines</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Polo-Road"><desc>Polo Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Printing-Office"><desc>Printing Office</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Quarter-Guard"><desc>Quarter Guard</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Regimental-Bazaar"><desc>Regimental Bazaar</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Regimental-Lines"><desc>Regimental Lines</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Residency"><desc>Residency</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Rosewood"><desc>Rosewood</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Salusbury-Hill"><desc>Salusbury Hill</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Shatel-Cottage"><desc>Shatel Cottage</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Stewarts-Lane"><desc>Stewarts Lane</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Strawberry-Castle"><desc>Strawberry Castle</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Tara-Ghar"><desc>Tara Ghar</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Temple-Road"><desc>Temple Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Thannah-road"><desc>Thannah road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Dove-Cot"><desc>Dove Cot</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=The-Firs"><desc>The Firs</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=The-Hermitage"><desc>The Hermitage</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=The-Level"><desc>The Level</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Zigzag-Road"><desc>Zigzag Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Woodbine-Cottage"><desc>Woodbine Cottage</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Trevors-Lane"><desc>Trevor's Lane</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=The-Retreat"><desc>The Retreat</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=The-Tuins"><desc>The Tuins</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Treenursery-Lane"><desc>Treenursery Lane</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Umkhrah-River"><desc>Umkhrah River</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Umshyrpi-River"><desc>Umshyrpi River</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Upper-Umshyrpi-Bridge"><desc>Upper Umshyrpi Bridge</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=All-Saints-Cathedral-Rhino-Point-Cemetery"><desc>All Saints' Cathedral Rhino Point Cemetery</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=The-Zigzag"><desc>The Zigzag</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Iewduh-Bara-Bazaar"><desc>Iewduh / Bara Bazaar</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Jail"><desc>Jail</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Police-Station-Thannah"><desc>Police Station / Thannah</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Cutcherry"><desc>Cutcherry</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Post-Office"><desc>Post Office</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Telegraph-Office"><desc>Telegraph Office</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=All-Saints-Church"><desc>All Saints' Church</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Belle-Vue"><desc>Belle Vue</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Assam-State-Archives-Guwahati"><desc>Assam State Archives, Guwahati</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>A hand-drawn map of Shillong in 1880.</p>
+      <p>The map contains the following key information:</p>
+      <p>"Scale 12 = 1 mile."</p>
+      <p>The map is colour-coded, with some sections shaded red and yellow. The key to the shaded areas reads as follows:</p>
+      <p>"British boundaries shown thus.</p>
+      <p>"[Red] Is the portion of the Civil Station lying to eastwards of the Cantonments to which it is required that the Chapter IV of Act V (B.C.) of 1876 be extended."</p>
+      <p>"[Yellow] Suburbs of Mao-khar and Lábán which fall outside the British boundary, which from their proximity to the Station and Cantonments it is required should be brought under same sanitary regulations."</p>
+      <p>The map is signed 'W. I. Clarke.'</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/207">1880.jpeg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Map">Map</ref></cell></row><row><cell>Type</cell><cell>Map</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/297">https://sdad.omeka.net/items/show/297</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

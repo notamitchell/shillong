@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Grave of Robert Clarke</title>
+        <author>SDAD Collective</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Grave-of-Robert-Clarke</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/1976</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-17" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Grave of Robert Clarke</placeName>
+        <location>
+          <geo>25.569410 91.875890</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=All-Saints-Cathedral-Rhino-Point-Cemetery"><desc>All Saints' Cathedral Rhino Point Cemetery</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>In Loving memory of ROBERT CLARKE. DIED 25TH JULY 1899 AGED 40 YEARS</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/337">Clarke.jpeg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Gravestone">Gravestone</ref></cell></row><row><cell>Subject</cell><cell>Grave in All Saints Cemetery</cell></row><row><cell>Source</cell><cell>All Saints’ Cathedral Rhino Point Cemetery 8 November 2023</cell></row><row><cell>Date</cell><cell>1899</cell></row><row><cell>Geo Location</cell><cell>25.56941, 91.87589</cell></row><row><cell>Contributor</cell><cell>A. May</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/1976">https://sdad.omeka.net/items/show/1976</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

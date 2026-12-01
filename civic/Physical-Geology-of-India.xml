@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Physical Geology of India</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Physical-Geology-of-India</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/127</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Physical Geology of India</placeName>
+        <location>
+          <geo>25.242619 91.731314</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Newspaper-extracts"><desc>Newspaper extracts</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>PHYSICAL GEOLOGY OF INDIA.—Geological appearances tend to confirm the general statement that, in most parts of India there have been long-continued intervals of time, during which the denuding and degrading action of oceanic forces has continued, and has produced in several places great tableland or expanses of flat country. In other places, the same action has produced a remarkable uniformity in the general elevation of the country, however broken that general elevation may seem to be by isolated peaks, or by separate but minor ranges, or river valleys, and other depressions. Deep and narrow gorges or valleys form a peculiar feature in the Khasi Hills. In these the rivers in the northern portion of the hills find their courses to the plains, and the level of the stream under one station is 3,000 feet below it. Littoral or ordinary marine action could scarcely have produced these long, deep, and sinuous gorges. They appear to have been excavated almost entirely by the force of the streams which have flowed, and do now flow, impetuously through them. They, probably, present a striking example, on a grand scale, of the almost incredible power of degrading and removing, which atmospheric agents may exert under peculiarly favourable circumstances. The surveyor gives us an instance. After a sudden and heavy fall of rain, he visited one of the streams in these hills. The water had then risen only 13 feet above the level at which it stood a few days previously; yet the rush was tremendous. Hugh blocks of stone, measuring several feet across, were rolled along with an awful crashing impulse, almost as easily as pebbles in an ordinary stream. In one night, a block of granite, estimated to weigh upwards of 350 tons, was moved onwards for more than a hundred yards; while the torrent was actually turbid with large pebbles, which were suspended in it like mud in flooding waters. Not only do these roaring and rushing waters sweep soil and stones from the surface of the flats, and excavate deep basins beneath, but they dash through numerous fissures and clefts in the sandstone and limestone, and spring from the solid face of the rocks at different levels, tearing down fragments of the hardest masses, and precipitating them into the gorges below. Vast amounts of suspended matter are carried down by the hill-streams. Some which in drier weather were beautifully pellucid, become in bad seasons so turbid, that a white card is invisible at the depth of an inch and a half. The sediment on being measured in one or two instances amounted to one-fifth, and nearly one-third of the total bulk. Another proof on a large scale of the wearing power of water is found in the steady retrogression of the Mawsmai Falls, at the calculated rate of five feet in the year. A conjectural estimate of the lapse of time during the retrogression of these falls from their original flow at this general face of the rocky scarp of the hills to their present position, gives the period as 5,700 years.—Survey of India.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Newspaper-Article">Newspaper Article</ref></cell></row><row><cell>Source</cell><cell>"SCIENTIFIC MEMORANDA, &amp;c." <hi rend="italic">Reading Mercury</hi>, 11 June 1859, p. 1. British Library Newspapers.</cell></row><row><cell>Date</cell><cell>11 June 1859</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Date Published</cell><cell>11 June 1859</cell></row><row><cell>Title of Article</cell><cell>Physical Geology of India</cell></row><row><cell>Name of Newspaper or Journal</cell><cell><hi rend="italic">Reading Mercury</hi></cell></row><row><cell>Tags</cell><cell><ref target="search?q=geology">geology</ref>, <ref target="search?q=gorges">gorges</ref>, <ref target="search?q=Mawsmai Waterfall">Mawsmai Waterfall</ref>, <ref target="search?q=rain">rain</ref>, <ref target="search?q=rivers">rivers</ref>, <ref target="search?q=stone">stone</ref>, <ref target="search?q=Survey of India">Survey of India</ref>, <ref target="search?q=valleys">valleys</ref>, <ref target="search?q=weather">weather</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/127">https://sdad.omeka.net/items/show/127</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

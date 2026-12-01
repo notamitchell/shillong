@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>I was born and brought up in a locality called Jaiaw.</title>
+        <author>Madeline Tham</author>
+        <respStmt key="community">
+          <resp>Credited as</resp>
+          <name>Community Contribution</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">I-was-born-and-brought-up-in-a-locality-called-Jaiaw</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/365</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-10-24" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">I was born and brought up in a locality called Jaiaw.</placeName>
+        <location>
+          <geo>25.586186 91.876939</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong-Community-Contributions"><desc>Digital Shillong Community Contributions</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>I was born and brought up in a locality called Jaiaw. My family ancestors initially lived at Mission Compound, Mawkhar  as this was the place of safety for  converts. As the Presbyterian Church grew, our cottage was demolished to provide the space for the Mawkhar Presbyterian Church and  my ancestors bought the property, right next to the house of the Medical Superintendent  of the Welsh Mission. Jaiaw became the  centre for Welsh missionary work in the field of education and medicine. Interesting trivia: Jaiaw people are avid gardeners and surprisingly  the Khasi name of Chrysanthemum is 'U tiew Jaiaw', whilst Dahlias are called 'U tiew Laban'.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Date</cell><cell>17 October 2023</cell></row><row><cell>Geo Location</cell><cell>25.586186, 91.876939</cell></row><row><cell>Tags</cell><cell><ref target="search?q=chrysanthemums">chrysanthemums</ref>, <ref target="search?q=dahlias">dahlias</ref>, <ref target="search?q=education">education</ref>, <ref target="search?q=gardening">gardening</ref>, <ref target="search?q=Jaiaw">Jaiaw</ref>, <ref target="search?q=Mawkhar">Mawkhar</ref>, <ref target="search?q=Mawkhar Presbyterian Church">Mawkhar Presbyterian Church</ref>, <ref target="search?q=medicine">medicine</ref>, <ref target="search?q=Mission Compound">Mission Compound</ref>, <ref target="search?q=Welsh mission">Welsh mission</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/365">https://sdad.omeka.net/items/show/365</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

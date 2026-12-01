@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="org" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Morello's Bakery / Hotel</title>
+        <author>SDAD collective</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Morellos-Bakery-Hotel</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/673</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-06" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listOrg>
+      <org xml:id="subject">
+        <orgName type="main">Morello's Bakery / Hotel</orgName>
+        <place type="location">
+          <placeName>25.572825362831228,91.88425116435087</placeName>
+          <location>
+            <geo>25.572825 91.884251</geo>
+          </location>
+        </place>
+      </org>
+    </listOrg>
+    <listRelation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=View-of-the-General-Post-office-covered-with-pine-trees-and-AV-Morello-the-only-Italian-caterer-of-Shillong"><desc>View of the General Post office covered with pine-trees and A.V. Morello, the only Italian caterer of Shillong.</desc></relation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Shillong-Guide-Map-1925"><desc>Shillong Guide Map 1925</desc></relation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Shillong-Guide-Map-1946"><desc>Shillong Guide Map 1946</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>Morello's was a well-known Italian bakery in Shillong dating from c. 1909. The location is featured in the legend of the Shillong Guide Map (1925), located between the Post Office and the Survey of India.</p>
+      <p>Albert Vincent Morello was born in Italy c. 1883. A Mrs Morello of Shillong, born in Italy in 1888, is on a 1929 <ref target="https://archives.assam.gov.in/sites/default/files/swf_utility_folder/departments/archives_webcomindia_org_oid_3/this_comm/Report_0.pdf">list of British passport files</ref> and may be a related family member.</p>
+      <p>There are references to a Morello running a restaurant in Park Street, Calcutta in 1911. Three years earlier, another reference notes Messrs Morello and Co., Confectioners, in Park Street Calcutta in 1908, where a four-foot-long cobra attacked a girl who had just come out of the shop (<hi rend="italic">Englishman's Overland Mail</hi>, 2 July 1908).</p>
+      <p>In 1909, some Europeans in Shillong were bemoaning the demise of weekly "At Home" teas that were often given by ladies of the Station, remarking that 'the substitution of a paid firm of caterers even as good as Messrs. Morello can in no way, fill the gap' (<hi rend="italic">Englishman's Overland Mail</hi>, 29 April 1909). In 1912, Messrs Morello made an enormous three-decker cake for the Shillong wedding of <ref target="https://www.npg.org.uk/collections/search/portrait/mw173624/Frank-David-Ascoli">Frank David Ascoli</ref> I.C.S. (an Indian civil servant in the revenue department, and later rubber expert) and Mary Isabel Anderson (<hi rend="italic">Englishman's Overland Mail</hi>, 31 October 1912), and a photograph of the era shows Morello's next to the Post Office.</p>
+      <p>A son, Francis Victor Morello, was born in Shillong on 21 May 1916. He was a <ref target="https://en.wikipedia.org/wiki/No._453_Squadron_RAAF">Squadron Leader in World War 2</ref>, having joined the RAF as a cadet in 1925.</p>
+      <p>In 1918 there is a record of a proposal for the leasing of the Umlyngka fruit garden to A.V. Morello (Assam State Archive, Agriculture B, A - 206 Ag of 1918). Mr and Mrs A.V. Morello and two children were recorded as passengers on a "homeward" ship in 1922 (<hi rend="italic">Civil &amp; Military Gazette</hi>, 15 February 1922).</p>
+      <p>Albert Vincent Morello died on 29 September 1936 and is buried in All Saints Cemetery.</p>
+      <p>Later the business A. V. Morello &amp; Co. was sold to Mr. Shankar Lal Goenka that continued the bakery for sometime that added Indian sweets to their repertoire.</p>
+      <p>Peak Hotel run by Mr. A.C. Sen was established in the same compound.</p>
+      <head>Files (2, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/264">View of the General Post office covered with pine-trees and A.V. Morello, the only Italian caterer of Shillong.</ref> (image/png)</item><item><ref target="https://sdad.omeka.net/files/show/265">IMG_1375.jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Business">Business</ref></cell></row><row><cell>Source</cell><cell>This place was featured in the legend of the Shillong Guide Map (1925).</cell></row><row><cell>Source</cell><cell>Shillong Guide Map Surveyed 1939-1940. Scale 4 Inches to a Mile. Published under the direction of Brigadier Sir E.O. Wheeler, M.C., Surveyor General of India. Third Edition (1946). The Shillong Guide Map 1946 lists this place under the heading Accommodations &amp; Hotels.</cell></row><row><cell>Geo Location</cell><cell>25.572825362831228,91.88425116435087</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/673">https://sdad.omeka.net/items/show/673</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

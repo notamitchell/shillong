@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Depot Lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Depot-Lines</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/466</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-02" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Depot Lines</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Shillong-Guide-Map-1925"><desc>Shillong Guide Map 1925</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>This is a stub entry - you can help us to add further information through a <ref target="index">Community Contribution</ref> or via Comments at the bottom of the page.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Place">Place</ref></cell></row><row><cell>Source</cell><cell>This place was featured in the legend of the Shillong Guide Map (1925).</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/466">https://sdad.omeka.net/items/show/466</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

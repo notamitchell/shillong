@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Chaplain for Tea Country</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Chaplain-for-Tea-Country</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/123</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Chaplain for Tea Country</placeName>
+        <location>
+          <geo>25.576045 91.882528</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Newspaper-extracts"><desc>Newspaper extracts</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>CHAPLAIN FOR TEA COUNTRY A former Broughty Ferry minister, Rev. Benjamin Sibbald, is en route for Assam. He will be chaplain to tea planters. Mr Sibbald is a son of the late Mr James Sibbald, C.E. and architect, Dundee. He was educated at Harris Academy and Dundee University College and qualified as a practising solicitor. He passed through the Congregational Theological Hall with honours in all subjects. At Aberfeldy Congregational Church he ministered for two and a half years. Mr Sibbald was later appointed assistant to Rev. G. E. Troup, West U.F. Church, Broughty Ferry. He served at Moss Street U.F. Church, Elgin, and Orr Square Church, Paisley. For his new duties he will have his headquarters in Shillong. Visits to his scattered congregation will entail long journeys by car.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Newspaper-Article">Newspaper Article</ref></cell></row><row><cell>Source</cell><cell>"Chaplain for Tea Country." <hi rend="italic">Evening Telegraph</hi>, 7 Feb. 1948, p. 5. British Library Newspapers.</cell></row><row><cell>Date</cell><cell>7 February 1948</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Date Published</cell><cell>7 February 1948</cell></row><row><cell>Title of Article</cell><cell>Chaplain for Tea Country</cell></row><row><cell>Name of Newspaper or Journal</cell><cell><hi rend="italic">Evening Telegraph</hi></cell></row><row><cell>Tags</cell><cell><ref target="search?q=chaplain">chaplain</ref>, <ref target="search?q=Rev. Benjamin Sibbald">Rev. Benjamin Sibbald</ref>, <ref target="search?q=Shillong">Shillong</ref>, <ref target="search?q=tea planters">tea planters</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/123">https://sdad.omeka.net/items/show/123</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

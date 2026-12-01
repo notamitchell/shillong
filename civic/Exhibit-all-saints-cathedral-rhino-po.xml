@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>All Saints' Cathedral Rhino Point Cemetery</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Exhibit-all-saints-cathedral-rhino-po</idno>
+        <idno type="omeka">https://sdad.omeka.net/exhibits/show/all-saints--cathedral-rhino-po</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-20" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+      <head>Images</head>
+      <list><item><ref target="civic?id=All-Saints-Cathedral-Rhino-Point-Cemetery-BASA-tablet">All Saints' Cathedral Rhino Point Cemetery (BASA tablet)</ref></item><item><ref target="civic?id=All-Saints-Cathedral-Rhino-Point-Cemetery-general-view-4">All Saints' Cathedral Rhino Point Cemetery (general view #4)</ref></item><item><ref target="civic?id=All-Saints-Cathedral-Rhino-Point-Cemetery-general-view-3">All Saints' Cathedral Rhino Point Cemetery (general view #3)</ref></item><item><ref target="civic?id=All-Saints-Cathedral-Rhino-Point-Cemetery-general-view-2">All Saints' Cathedral Rhino Point Cemetery (general view #2)</ref></item><item><ref target="civic?id=All-Saints-Cathedral-Rhino-Point-Cemetery-general-View-1">All Saints' Cathedral Rhino Point Cemetery (general View #1)</ref></item></list>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/exhibits/show/all-saints--cathedral-rhino-po">https://sdad.omeka.net/exhibits/show/all-saints--cathedral-rhino-po</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

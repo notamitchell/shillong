@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>The grave of our great grandfather Charles Ramage Blake and his wife Nelsie Kharshing.</title>
+        <author>Alison Benson</author>
+        <respStmt key="community">
+          <resp>Credited as</resp>
+          <name>Community Contribution</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">The-grave-of-our-great-grandfather-Charles-Ramage-Blake-and-his-wife-Nelsie-Kharshing</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/2149</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-21" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">The grave of our great grandfather Charles Ramage Blake and his wife Nelsie Kharshing.</placeName>
+        <location>
+          <geo>25.569170 91.876100</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong-Community-Contributions"><desc>Digital Shillong Community Contributions</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>In the cemetery is the grave of our great grandfather Charles Ramage Blake and his wife Nelsie Kharshing. It says, In loving memory of our Dad, Charles Ramage Blake 1885-1959 and our Mother Nelsie 1884- 1973. "Their children rise up and call them blessed" Bob, Betty, Jim, Peter, Nellie.</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/523">Grave (1).jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Date</cell><cell>19 November 2023</cell></row><row><cell>Geo Location</cell><cell>25.56917, 91.87610</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/2149">https://sdad.omeka.net/items/show/2149</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Digital Shillong Community Contributions</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Collection-Digital-Shillong-Community-Contributions</idno>
+        <idno type="omeka">https://sdad.omeka.net/collections/show/22</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-10-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+      <head>Entries in this collection (18)</head>
+      <list><item><ref target="civic?id=Tripura-Lodge">'Tripura Lodge'</ref></item><item><ref target="civic?id=A-GIFT-FROM-LEONG-YAP-CONTRACTOR-OF-THE-CHURCH">A GIFT FROM LEONG YAP CONTRACTOR OF THE CHURCH</ref></item><item><ref target="civic?id=AA-Guedetti-sons-Italian-bakers">A.A. Guedetti &amp; sons, Italian bakers</ref></item><item><ref target="civic?id=At-Nan-Polok-Wards-Lake">At Nan Polok (Ward's Lake).</ref></item><item><ref target="civic?id=Clouds-over-Umiam">Clouds over Umiam.</ref></item><item><ref target="civic?id=Footbridge-over-NH6">Footbridge over NH6</ref></item><item><ref target="civic?id=Grave-of-Cynthia-Mary-Winifred-Grant-Showers-nee-Gordon-at-All-Saints-Cathedral-Old-Cemetery">Grave of Cynthia Mary Winifred Grant Showers nee Gordon at All Saints Cathedral Old Cemetery.</ref></item><item><ref target="civic?id=I-was-born-and-brought-up-in-a-locality-called-Jaiaw">I was born and brought up in a locality called Jaiaw.</ref></item><item><ref target="civic?id=Khyndai-Lad">Khyndai Lad</ref></item><item><ref target="civic?id=Ktieh">Ktieh</ref></item><item><ref target="civic?id=One-of-the-oldest-landmarks-of-Shillong-urbanscape-at-HG-Roberts-Hospital-Jaiaw">One of the oldest landmarks of Shillong urbanscape at H.G. Roberts Hospital, Jaiaw.</ref></item><item><ref target="civic?id=Public-Announcements-made-during-2020-COVID19-Pandemic">Public Announcements made during 2020 COVID19 Pandemic</ref></item><item><ref target="civic?id=Shillong-Public-School-fete">Shillong Public School fete</ref></item><item><ref target="civic?id=Shillong-holds-a-special-place-in-my-familys-history">Shillong holds a special place in my family's history</ref></item><item><ref target="civic?id=The-grave-of-our-great-grandfather-Charles-Ramage-Blake-and-his-wife-Nelsie-Kharshing">The grave of our great grandfather Charles Ramage Blake and his wife Nelsie Kharshing.</ref></item><item><ref target="civic?id=The-old-Mawkhar-Christian-High-School-building-at-Mawkhar-Main-Road-Motphran-junction">The old Mawkhar Christian High School building at Mawkhar Main Road-Motphran junction.</ref></item><item><ref target="civic?id=Visit-to-SBI-Branch">Visit to SBI Branch</ref></item><item><ref target="civic?id=We-visited-the-golf-club-in-January-2017">We visited the golf club in January 2017</ref></item></list>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/collections/show/22">https://sdad.omeka.net/collections/show/22</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

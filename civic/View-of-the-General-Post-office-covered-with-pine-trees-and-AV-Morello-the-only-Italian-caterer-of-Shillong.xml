@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>View of the General Post office covered with pine-trees and A.V. Morello, the only Italian caterer of Shillong.</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">View-of-the-General-Post-office-covered-with-pine-trees-and-AV-Morello-the-only-Italian-caterer-of-Shillong</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/674</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-06" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">View of the General Post office covered with pine-trees and A.V. Morello, the only Italian caterer of Shillong.</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="references" active="#subject" passive="civic?id=Morellos-Bakery-Hotel"><desc>Morello's Bakery / Hotel</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-University-of-Cambridge-Centre-of-South-Asian-Studies-Archive"><desc>University of Cambridge Centre of South Asian Studies Archive</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Details</head>
+      <table><row><cell>Source</cell><cell>Shillong Panoramic Views, Samuel Ray &amp; Sons, Photographers, Shillong, n.d.</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/674">https://sdad.omeka.net/items/show/674</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ka Programme Jingiaseng Ka Khasi Jaintia Presbyterian Assembly Kaba lai Ha ka Balang Pynthorumkhrah District Mawkhar, Shillong Ri Lum Presbytery, K.J.P. Synod Sepngi, April 12th-15th 2007</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Ka-Programme-Jingiaseng-Ka-Khasi-Jaintia-Presbyterian-Assembly-Kaba-lai-Ha-ka-Balang-Pynthorumkhrah-District-Mawkhar-Shillong-Ri-Lum-Presbytery-KJP-Synod-Sepngi-April-12th-15th-2007</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/8</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-21" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Ka Programme Jingiaseng Ka Khasi Jaintia Presbyterian Assembly Kaba lai Ha ka Balang Pynthorumkhrah District Mawkhar, Shillong Ri Lum Presbytery, K.J.P. Synod Sepngi, April 12th-15th 2007</placeName>
+        <location>
+          <geo>25.581189 91.876010</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Jan-and-Mike-Harris-Edge-Collection"><desc>Jan and Mike Harris-Edge Collection</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/4">new doc 35 copy.pdf</ref> (application/pdf)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Pamphlet-or-Brochure">Pamphlet or Brochure</ref></cell></row><row><cell>Date Produced or Published</cell><cell>2007</cell></row><row><cell>Number of Pages</cell><cell>4</cell></row><row><cell>Author</cell><cell>The Presbyterian Church of India</cell></row><row><cell>Date</cell><cell>2007</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Khasi Jaintia Presbyterian Assembly">Khasi Jaintia Presbyterian Assembly</ref>, <ref target="search?q=Shillong">Shillong</ref>, <ref target="search?q=Thomas Jones (1810-1849)">Thomas Jones (1810-1849)</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/8">https://sdad.omeka.net/items/show/8</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

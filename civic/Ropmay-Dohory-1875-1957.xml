@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="person" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ropmay, Dohory (1875-1957)</title>
+        <author>Andrew May</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Ropmay-Dohory-1875-1957</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/40</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-01" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="subject">
+        <persName type="main">Ropmay, Dohory (1875-1957)</persName>
+      </person>
+    </listPerson>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-People"><desc>People</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Biographical Text</head>
+      <p><hi rend="bold">ROPMAY, Dohory [Duari]</hi></p>
+      <p>1875-1957</p>
+      <p>Rai Bahadur [British honour title]</p>
+      <p>Khasi Church leader and civil servant</p>
+      <p>1875 born in Nongwar; from a wealthy family; his father owned apple groves around Shella</p>
+      <p>1888 went to Normal School at Cherra when J. Ceredig Evans was headmaster</p>
+      <p>1891 moved to Shillong</p>
+      <p>1894 entered Duff College, Calcutta</p>
+      <p>1895 baptised by missionary E.H. Williams, and began to preach</p>
+      <p>1897 earthquake destroyed Nongwar; moved with his family to Mustoh, near Shella</p>
+      <p>1898 claimed as the first Khasi to obtain a university degree; 1st class honours in English, University of Calcutta (also U Solomon Blah)</p>
+      <p>1902 ordained at Laitkynsew [Morris, p. 206]</p>
+      <p>1906 co-editor with P.R.T. Gurdon and U Hajom Kissor Singh of Nissor Singh’s <hi rend="italic">Khasi-English Dictionary</hi></p>
+      <p>1907 With Chandra Nath Roy, son of Jeebon Roy (founder of the Seng Khasi movement), established the Synjuk Khasi-Synteng (Khasi-Synteng United Guild) as precursor to the Khasi National Durbar founded in 1923 [Singh, p.275).</p>
+      <p>1915 Extra Assistant Commissioner [unclear which year appointed]</p>
+      <p>1916 invested with the powers of a Magistrate of the first class (previously Assistant Magistrate)</p>
+      <p>1917 "Yn y cyfarfod hwn cawsom y pleser o wrando ar Mr. Dohory Ropmay, B.A., yr hwn sydd yn Assistant Commissioner, ac yn Deputy Magistrate i Fryniau Khasia a Jaintia.. Y mae'r gwr hwn yn gynrychiolydd ardderchog o bobpeth goreu Cristnogaeth y wlad. Y mae o feddwl galluog a disglaer, ac ar yr un pryd yn ddiymhongar, ac yn weithiwr difrifol, duwiolfrydig, a gostyngedig dros Grist. Yr oedd ei anerchiadau i ni yn ddatguddiad o araeth yddiaeth Khasiaidd,—yn llawn dwyster, 'humour' a dyfnder teimlad" [translation: "This man is an excellent representative of all things Christian in the country. He is of an able and bright mind, and at the same time modest, and a serious, pious, and humble worker for Christ. His speeches to us were a revelation of Khasi tradition, full of intensity, ‘humor’ and depth of feeling"] [<hi rend="italic">Y Goleuad</hi>).</p>
+      <p>1921 Moderator at Laitkynsew Assembly, February 1921 (Holinson Khongwir, Secretary)</p>
+      <p>1927 Office Bearers, Presbyterian Church in the Khasi and Jaintia Hills: Ordination Service for Ministers (Reading and Prayers), Rev Duary Ropmay</p>
+      <p>Settled in Jaiaw, Shillong, where he was a church elder</p>
+      <p>1930 at Jowai, advised Assembly to proceed with plan towards self-governance; selected as Financial Secretary, with U Wilson Reade as Treasurer [Mawphlang, pp. 33-34]</p>
+      <p>1940 wrote <hi rend="italic">Ka Centenary History Ka Balang Presbyterian Ha Ri Khasi-Jaintia Naduh 1841 Haduh 1940</hi> (Shillong: KJP Synod, 1940) [The Presbyterian Church in thre Khasi-jaintia Hills 1840-1940]</p>
+      <p>1957 died 31 May at Jaiaw, buried 2 June.</p>
+      <p>Sources</p>
+      <p>D. Ben Rees (ed.), “ROPMAY, (Rai Bahadur) Dohory (1875-1957)”, <hi rend="italic">Vehicles of grace &amp; hope: Welsh missionaries in India 1800-1970</hi> (William Carey Library, 2002), pp. 202-203, citing the following sources:</p>
+      <list><item>Llewellyn Jones, ‘Rai Bahadur D. Ropmay’, <hi rend="italic">Y Cenhadwr</hi>, Vol. XXXV, no. 7, July 1957, pp. 97-98.</item><item>D. Ropmay, ‘Atgofion am Y Parch J.C. Evans’ (Memories of the Revd J.C. Evans), Op. cit. pp. 98-99.</item><item>E.H. Williams, ‘Marwolaeth hen gyfaill’ (The death of an old friend), <hi rend="italic">Y Cenhadwr</hi>, Vol. XXXVI, no. 8, August 1957, pp. 122-124.</item></list>
+      <p>John Hughes Morris, <hi rend="italic">The history of the Welsh Calvinistic Methodists’ Foreign Mission, to the end of the year 1904</hi> (New Delhi: Indus Publishing Company, 1996, first published Liverpool, 1910).</p>
+      <p>Banalari Lyngdoh Mawphlang, 'Role of indigenous church leaders in the Presbyterian Church in the Khasi-Jaintia Hills (1849-1969)', MPhil NEHU 2012, Chapter 3, ‘Emergence of Indigenous church leaders in the Presbyterian Church’.</p>
+      <p>Arpita Sen, ‘Pedagogy for religion: missionary education, evangelization and the conversion of the Khasis in 19th century colonial India’, <hi rend="italic">Proceedings of the Indian History Congress</hi> 76 (2015): p. 538.</p>
+      <p>G.P. Singh, <hi rend="italic">Historical researches into some aspects of the culture and civilization of north-east India</hi> (New Delhi: Gyan Publishing, 2009).</p>
+      <p>Assam secretariat, Judicial Department, Judicial — A, December 1916, Nos. 1-46: Administration of criminal and Civil Justice within the Town of Shillong, p. 20.</p>
+      <p><hi rend="italic">Y Goleuad</hi>, 4 Ionawr 1918, p. 4.</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/37">Screen Shot 2021-06-01 at 11.59.56 am.png</ref> (image/png)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>1875</cell></row><row><cell>Birthplace</cell><cell>Nongwar</cell></row><row><cell>Death Date</cell><cell>31 May 1957</cell></row><row><cell>Occupation</cell><cell>Khasi Church leader and civil servant</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Calcutta">Calcutta</ref>, <ref target="search?q=Chandra Nath Roy">Chandra Nath Roy</ref>, <ref target="search?q=Duff College">Duff College</ref>, <ref target="search?q=earthquake">earthquake</ref>, <ref target="search?q=Edward Hugh Williams (1865-1962)">Edward Hugh Williams (1865-1962)</ref>, <ref target="search?q=Jaiaw">Jaiaw</ref>, <ref target="search?q=John Ceredig Evans (1855-1936)">John Ceredig Evans (1855-1936)</ref>, <ref target="search?q=Laitkynsew">Laitkynsew</ref>, <ref target="search?q=Mustoh">Mustoh</ref>, <ref target="search?q=Nongwar">Nongwar</ref>, <ref target="search?q=Shella">Shella</ref>, <ref target="search?q=Shillong">Shillong</ref>, <ref target="search?q=Synjuk Khasi-Synteng (Khasi-Synteng United Guild)">Synjuk Khasi-Synteng (Khasi-Synteng United Guild)</ref>, <ref target="search?q=U Hajom Kissor Singh">U Hajom Kissor Singh</ref>, <ref target="search?q=U Solomon Blah">U Solomon Blah</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/40">https://sdad.omeka.net/items/show/40</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

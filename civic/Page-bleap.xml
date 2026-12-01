@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>British Library Endangered Archive Project</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Page-bleap</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+      <p>British Library Endangered Archive Project</p>
+      <p><hi rend="bold"><hi rend="italic"><hi rend="underline">Endangered Archives Projek</hi></hi></hi></p>
+      <p><hi rend="bold"><hi rend="italic">Ka jinglum jingtip kyrpang bad pynneh pynsah ia ka kolshor khana pateng jong ka Ri Khasi bad Jaintia</hi></hi></p>
+      <p><hi rend="bold">Ka mut aiu kane ka projek?</hi></p>
+      <p>Ka jingthmu ka long kumno ban buh kopi (da kaba shon dur digital) ïa ka kolshor bad ki dulir ne jingthoh kiba pynshong nongrim ïa ki jingjia ba mynshuwa (historial materials) kiba long trai da ki shimet ne ki seng. Ïa ki jingthoh digital yn pynneh pynsah da ka British Library (London), da ka Skul Bah NEHU (North-Eastern Hill University Shillong) bad ka Skul Bah (University) jong ka Melbourne (Australia), ïa kiba lah ban ioh lyngba ka internet (online) da kiba kwah tip shaphang ki jingthoh sah kynmaw ïa ki jingjia ter ter bad kolshor jong ka phang shatei lam mihngi. Ka jing lum lang kyrpang ia kine ki jingthoh, ban pynneh pynsah bad ban ïa sam ïa ki, lem bad ka jingiasnoh kti jong ka ïing jong phi, ka im lang sah lang ne seng, kan iarap ban kyntiew ïaka jingtip bad ñiewkor ïa ka kolshor bad khana pateng jong ka phang shatei lam mih ngi.</p>
+      <head>Kiba kumno ki jingthoh ngi donkam?</head>
+      <p>Ki jingthoh kiba la pynmih kot ha kano kano ka jait ktien, kynthup ïa ki dur, ki shithi, ki kot khubor, ki kot lyngkdop, ki kot buh jingkynmaw, ki kot shimet, ki kot ki bym kham don shuh, ki khana pateng ka long ïing bad kino kino ki jingthoh sakhi ne ki kot buh sah kynmaw kiba iadei bad ka jingthmu.</p>
+      <head>Kaei kaba nga hap ban leh?</head>
+      <p>Ki nongwad jingtip jong ka NEHU kin wan ïa kynduh ban ïa kren bad phi shaphang ki jingthoh kiba phi kwah ban ai na ka bynta ka jingthmu. Ngi lah ban wanrah ïa ki kor sha ïing jong phi lada phi kwah ban shna kopi khnang ban pynneh pynsah ïa ki, lada kam biang ïa phi ngi lah ruh ban rah ïa ki jingthoh ban shon dur ha NEHU. Ngin kylli jing kylli ruh ïaphi shaphang ki jingthoh ban ïarap ïa ngi ban kham sngewthuh shaphang jong ki. Ynda dep ki nongwad jingtip ban shon kopi ïa ki jingthoh jongphi, ngin ai kopi (ba la shon lane ha ka CD ne Memory stick). Lada phi kwah phi lah ban ai sngewbha ïa ki jingthoh jong phi ban buh bha da ka Library jong ka NEHU hynrei phim da donkam ban leh ïa kata. Ngin kmen ruh ban ioh ïa ki jingthoh kiba bha.</p>
+      <head><hi rend="underline">Mano ba bei tyngka </hi>ï<hi rend="underline">a kane ka projek?</hi></head>
+      <p>Ïa kane ka projek la pyniaid da ka British Library Endangered Archives Programme, la kyrshan ruh da ka Arcadia Fund, ka jingiarap bai seng leh isynei jong ka Lisbet Rausing bad Peter Baldwin. Ngi la pyndonkam ia ka bai seng ha kaba thied ia ki kor ban shondur (digitise) ïa ki jingthoh, bad ban kyrshan ia ki nong shondur ha NEHU.</p>
+      <p>The website will shortly include materials digitised through a pilot grant from the British Library Endangered Archives Program EAP1238.</p>
+      <p>Project Team</p>
+      <list><item>Professor Andrew J. May (University of Melbourne, Australia)</item><item>Professor Desmond Kharmawphlang (North-Eastern Hill University, Shillong, India)</item><item>Conrad Syiem</item><item>Dr Natalie Diengdoh</item><item>Tarun Bhartiya</item><item>Wanphrang Diengdoh</item><item>Helen Morgan</item></list>
+      <p>This project is administered by the British Library and supported by Arcadia, a charitable fund of Lisbet Rausing and Peter Baldwin.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Browse by Entry Type</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Page-category</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+      <p><ref target="civic?id=Entry-types#Church-Temple-Mosque">Church, Temple, Mosque</ref></p>
+      <p><ref target="civic?id=Entry-types#Cinema">Cinema</ref></p>
+      <p><ref target="civic?id=Entry-types#Club">Club</ref></p>
+      <p><ref target="civic?id=Entry-types#Farm-Orchard-Agricultural-Station">Farm, Orchard, Agricultural Station</ref></p>
+      <p><ref target="civic?id=Entry-types#Hotel-Accommodation-Guest-House-">Hotel, Accommodation, Guest House</ref></p>
+      <p><ref target="civic?id=Entry-types#House">House, Private Dwelling</ref></p>
+      <p><ref target="civic?id=Entry-types#Mawbynna">Megalith, Mawbynna</ref></p>
+      <p><ref target="civic?id=Entry-types#Ride-or-Bridle-Path">Ride, Bridle Path</ref></p>
+      <p><ref target="civic?id=Entry-types#Road-Street-Path-or-Lane">Road, Street, Path, Lane</ref></p>
+      <p><ref target="civic?id=Entry-types#School-or-College">School or College</ref></p>
+      <p><ref target="civic?id=Entry-types#Sports-Ground-Course-Pavilion">Sports Ground, Course, Pavilion</ref></p>
+      <p><ref target="civic?id=Entry-types#Waterfall">Waterfall</ref></p>
+      </div>
+    </body>
+  </text>
+</TEI>

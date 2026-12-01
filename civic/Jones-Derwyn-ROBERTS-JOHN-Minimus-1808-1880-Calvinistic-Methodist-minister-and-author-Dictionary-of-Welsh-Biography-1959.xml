@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="person" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jones, Derwyn, "ROBERTS, JOHN (Minimus; 1808 - 1880), Calvinistic Methodist minister, and author",  Dictionary of Welsh Biography  (1959).</title>
+        <author>Derwyn Jones</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Jones-Derwyn-ROBERTS-JOHN-Minimus-1808-1880-Calvinistic-Methodist-minister-and-author-Dictionary-of-Welsh-Biography-1959</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/18</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-23" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="subject">
+        <persName type="main">Jones, Derwyn, "ROBERTS, JOHN (Minimus; 1808 - 1880), Calvinistic Methodist minister, and author",  Dictionary of Welsh Biography  (1959).</persName>
+      </person>
+    </listPerson>
+    <listRelation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Roberts-John-1808-1880"><desc>Roberts, John (1808-1880)</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Bibliography"><desc>Bibliography</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>Second son of Richard Roberts, a ship's chandler, of Liverpool. He became elder (1827?) of Bedford Street C.M. church, began to preach in 1830, and was ordained in 1857 at the Dolgellau Association. He married, in 1849, Elizabeth Milnes, of Oswestry (died 1865). His youngest sister, Ann, became the second wife of the Rev. David Charles (1803 - 1880). While continuing in the employ of sail shipping company, he became, in 1840, the unpaid secretary of the newly-formed C.M. Foreign Missions Society (see Thomas Jones,, 1810 - 1849); from 1861 till his wife's death he lived near Mold. In 1866 his connection with the C.M. Missions was severed, and he removed to Edinburgh, as secretary of the ' Scottish Sabbath Observance Society '. He died there 6 January 1880, and was buried in S. James's cemetery, Liverpool. A daughter survived him. Minimus wrote much for the C.M. periodicals, e.g. Y Traethodydd and Y Drysorfa - he edited the latter in 1846, and afterwards, jointly with Roger Edwards, till 1852. With Richard Williams (1802 - 1842) he edited Y Pregethwr, 1835-8. He collaborated with John Jones (1790 - 1855) in a biography of John Elias, and wrote two other biographies; he also wrote hymns, one of which, beginning ' Bywha dy waith … ' which first appeared in Y Drysorfa in 1840, is still sung.</p>
+      <p>Sources</p>
+      <list><item><hi rend="italic">Y Drysorfa</hi>, 1840 and 1880</item><item><hi rend="italic">Y Goleuad</hi>, 17 January 1880</item><item>J. Hughes Morris, <hi rend="italic">Hanes Methodistiaeth Liverpool</hi> (Liverpool 1929-1932), i, and <hi rend="italic">The history of the Welsh Calvinistic Methodists' foreign mission to the end of the year 1904</hi> (1910)</item><item>John Roberts, <hi rend="italic">Lizzi Milnes; a Memoir of a Beloved Wife, with selections from her letters</hi> (Edinburgh 1876)</item><item>J. Thickens, <hi rend="italic">Emynau a'u Hawduriaid</hi> (1945)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Biographical-Entry-in-Published-Resource">Biographical Entry in Published Resource</ref></cell></row><row><cell>Source</cell><cell><ref target="https://biography.wales/article/s1-ROBE-JOH-1808">https://biography.wales/article/s1-ROBE-JOH-1808</ref></cell></row><row><cell>Publisher</cell><cell>The National Library of Wales</cell></row><row><cell>Rights</cell><cell><ref target="http://rightsstatements.org/vocab/InC-RUU/1.0/">http://rightsstatements.org/vocab/InC-RUU/1.0/</ref></cell></row><row><cell>Author</cell><cell>Derwyn Jones</cell></row><row><cell>Date of Publication</cell><cell>1959</cell></row><row><cell>URL</cell><cell><ref target="https://biography.wales/article/s1-ROBE-JOH-1808">https://biography.wales/article/s1-ROBE-JOH-1808</ref></cell></row><row><cell>Full Citation</cell><cell>Jones, D., (1959). ROBERTS, JOHN (Minimus; 1808 - 1880), Calvinistic Methodist minister, and author. Dictionary of Welsh Biography. Retrieved 23 May 2021, from https://biography.wales/article/s1-ROBE-JOH-1808</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/18">https://sdad.omeka.net/items/show/18</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

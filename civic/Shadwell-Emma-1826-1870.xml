@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="person" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Shadwell, Emma (1826-1870)</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Shadwell-Emma-1826-1870</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/2</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-20" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="subject">
+        <persName type="main">Shadwell, Emma (1826-1870)</persName>
+      </person>
+    </listPerson>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-People"><desc>People</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Biographical Text</head>
+      <p>Emma Shadwell was born in Leyton, Essex, UK in 1826, daughter of William Brockway (c.1779-1864, a journeyman carpenter) and Elizabeth Mitchell. On 31 January 1851 she married John Bird Shadwell in the cathedral at Calcutta. They had six children: Emma (b 1850 Cherrapunji) St Clair Brockway (1852-1917) Flora Elizabeth Darley (b 1854) Howard Brockway (1856 - 1905) Lilian Brockway (b. 1862) May Brockway (b.1867) In 1862, the couple sent their first four children—Emma, St Clair, Flora and Howard—to Walthamstow to be brought up by Emma's sister Martha Brockway, and the youngest two followed after their mother's death.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Birth Date</cell><cell>1826</cell></row><row><cell>Birthplace</cell><cell>Leyton, Essex, United Kingdom</cell></row><row><cell>Death Date</cell><cell>1870</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/2">https://sdad.omeka.net/items/show/2</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

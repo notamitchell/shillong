@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Newspaper extracts</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Collection-Newspaper-extracts</idno>
+        <idno type="omeka">https://sdad.omeka.net/collections/show/15</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+      <head>Entries in this collection (15)</head>
+      <list><item><ref target="civic?id=Alastair-Summers-birth-notice">Alastair Summers, birth notice</ref></item><item><ref target="civic?id=Arthur-birth-notice">Arthur: birth notice</ref></item><item><ref target="civic?id=Assamwanted-minister">Assam—wanted, minister</ref></item><item><ref target="civic?id=Boyack-birth-notice">Boyack, birth notice</ref></item><item><ref target="civic?id=Cannon-Shadwell-marriage-notice">Cannon — Shadwell: marriage notice</ref></item><item><ref target="civic?id=Chaplain-for-Tea-Country">Chaplain for Tea Country</ref></item><item><ref target="civic?id=Letter-from-the-Khasi-Hills-9-March-1871">Letter from the Khasi Hills, 9 March 1871</ref></item><item><ref target="civic?id=Marriages-KERWOODNICHOLAS">Marriages: KERWOOD—NICHOLAS</ref></item><item><ref target="civic?id=Marriages-MACWHIRTERMcRAE">Marriages: MACWHIRTER—McRAE</ref></item><item><ref target="civic?id=Norma-Lunan-birth-notice">Norma Lunan, birth notice</ref></item><item><ref target="civic?id=Physical-Geology-of-India">Physical Geology of India</ref></item><item><ref target="civic?id=Shadwell-appointment">Shadwell appointment</ref></item><item><ref target="civic?id=The-British-Association">The British Association</ref></item><item><ref target="civic?id=The-Kings-Birthday-Week">The King’s Birthday Week</ref></item><item><ref target="civic?id=Travelling-Villages">Travelling Villages</ref></item></list>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/collections/show/15">https://sdad.omeka.net/collections/show/15</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Charles Baron Clarke to Turner Poulter Clarke, 1885</title>
+        <author>Charles Baron Clarke (1832-1906)</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Charles-Baron-Clarke-to-Turner-Poulter-Clarke-1885</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/137</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-07" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Charles Baron Clarke to Turner Poulter Clarke, 1885</placeName>
+        <location>
+          <geo>25.576045 91.882528</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-American-Philosophical-Society-Library-Philadelphia-PA-USA"><desc>American Philosophical Society Library, Philadelphia, PA, USA</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>Charles Baron Clarke papers, 1832-1906, Mss.B.C555, American Philosophical Society Library <ref target="https://search.amphilsoc.org/collections/view?docId=ead%2FMss.B.C555-ead.xml">https://search.amphilsoc.org/collections/view?docId=ead%2FMss.B.C555-ead.xml</ref></cell></row><row><cell>Date</cell><cell>9 March 1885</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Letter Author</cell><cell>Charles Baron Clarke</cell></row><row><cell>Place written</cell><cell>Shillong, Assam</cell></row><row><cell>Date written</cell><cell>9 March 1885</cell></row><row><cell>Letter Addressee</cell><cell>Turner Poulter Clarke</cell></row><row><cell>Summary</cell><cell>Agriculture in Assam is on different terms than in England: much land, but little labor. Assam was depopulated by the Burmese and they do not accept vaccination, so smallpox has rendered them low. The newspapers criticize the Torys for exaggerating the losses in Egypt, but Clarke feels such losses cannot be exaggerated. Met "that very downy youth," Randolph Churchill in Calcutta</cell></row><row><cell>Tags</cell><cell><ref target="search?q=agriculture">agriculture</ref>, <ref target="search?q=Burmese">Burmese</ref>, <ref target="search?q=Calcutta">Calcutta</ref>, <ref target="search?q=Charles Baron Clarke (1832-1906)">Charles Baron Clarke (1832-1906)</ref>, <ref target="search?q=Randolph Churchill">Randolph Churchill</ref>, <ref target="search?q=Shillong">Shillong</ref>, <ref target="search?q=smallpox">smallpox</ref>, <ref target="search?q=vaccination">vaccination</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/137">https://sdad.omeka.net/items/show/137</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

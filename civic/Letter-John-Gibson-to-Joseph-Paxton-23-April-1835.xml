@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Letter:  John Gibson  to Joseph Paxton, 23 April 1835</title>
+        <author>John Gibson</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Letter-John-Gibson-to-Joseph-Paxton-23-April-1835</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/168</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Letter:  John Gibson  to Joseph Paxton, 23 April 1835</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Devonshire-Manuscripts-Collection-Chatsworth-Bakewell-Derbyshire-UK"><desc>Devonshire Manuscripts Collection, Chatsworth, Bakewell, Derbyshire UK</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>[embossed stamp “James Smith, Darley Dale nurseries Nr Matlock”]</p>
+      <p>Cheswick Gardens</p>
+      <p>April 23, 1835</p>
+      <p>Sir</p>
+      <p>It was my intention to have written to you yesterday but I was desirous of attaining a little more information about my voyage. Likewise to inform you how I have settled about my birth in the ship, and Outfit. You will understand from Mr Baileys letter yesterday that I have got every thing made ready for the voyage. Mr Lindsey went with me to the [ship] on tuesday. She is now [laying] at Woolwich—we saw Capt à’Court in London that morning and he sent us to Liet Byron to the vessel—they were both very kind to me. I saw the boatswain and my birth. I like it very much, it will be very comfortable. The boatswain seems to be quite an inteligent civil man. I shall be quite retired from the rest part of the crew. I have had to provide all my own bedding, towells, soap, and several other little things, which I did not expect.</p>
+      <p>I shall in my next letter send you a list of all the Outfit, with all the expences.</p>
+      <p>Capt à’Court wishes me to be on board the Jupiter on Tuesday next, but he does not expect to sail from Woolwich before tomorrow week.</p>
+      <p>Lord Heytesbury and suite will embark at Portsmouth we call at Madera, and Rio Janeiro, and I hope that I shall reap a good harvest at Rio, as we stay there a month. I shall have time to go in the interior to collect and I hope to fill my [expection] […] satisfaction in that Island that so much abounds with plants.</p>
+      <p>I think from the information I have gained that we are likely to put in at all the British settlements on our way to Calcutta, as the Governor is likely to make himself as much known as he can.</p>
+      <p>…</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/148">01b.pdf</ref> (application/pdf)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 1b in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>23 April 1835</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell><ref target="https://sdad.omeka.net/items/show/165">John Gibson</ref></cell></row><row><cell>Place written</cell><cell>Chiswick Gardens</cell></row><row><cell>Date written</cell><cell>23 April 1835</cell></row><row><cell>Letter Addressee</cell><cell>Joseph Paxton</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botanists">botanists</ref>, <ref target="search?q=botany">botany</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=sea voyage">sea voyage</ref>, <ref target="search?q=ships">ships</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/168">https://sdad.omeka.net/items/show/168</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

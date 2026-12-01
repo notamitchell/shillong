@@ -55,9 +55,9 @@
 window.TEIEntry = (function () {
   const NS = 'http://www.tei-c.org/ns/1.0';
   const XML_NS = 'http://www.w3.org/XML/1998/namespace';
-  const PUBLISHER = 'Carlton Common Ground';
+  const PUBLISHER = 'Digital Shillong';
   // Rough centre of Carlton, for the "is this coordinate nearby?" check
-  const CARLTON = { lat: -37.800, lng: 144.967 };
+  const CARLTON = { lat: 25.5788, lng: 91.8933 }; // Shillong
 
   const has = (v) => v !== undefined && v !== null && String(v).trim() !== '';
   const trim = (v) => (has(v) ? String(v).trim() : '');
@@ -354,7 +354,7 @@ window.TEIEntry = (function () {
     } else if (kind === 'family') {
       subject = el('listPerson', null, el('personGrp', { 'xml:id': 'subject', role: 'family' },
         mainName, altNames,
-        Object.keys(lifespan).length ? el('state', { type: 'presence', ...lifespan }, el('label', null, 'In Carlton')) : null,
+        Object.keys(lifespan).length ? el('state', { type: 'presence', ...lifespan }, el('label', null, 'In Shillong')) : null,
         occupations.map((r) => el('occupation', range(r.from, r.to), trim(r.term))),
         legal.map((r) => state('legal', r)),
         places.map((p) => el('residence', range(p.from, p.to), el('placeName', null, trim(p.address) || 'Unnamed'), geo(p)))));
@@ -442,7 +442,7 @@ window.TEIEntry = (function () {
       [f, t].forEach((d) => {
         if (d && !d.iso) out.push({ level: 'warn', text: `${label}: we couldn't find a year in "${d.text}".` });
         const y = d && Number(d.iso.slice(0, 4));
-        if (y && (y < 1800 || y > new Date().getFullYear())) out.push({ level: 'warn', text: `${label}: ${y} looks unusual for Carlton. Is it right?` });
+        if (y && (y < 1800 || y > new Date().getFullYear())) out.push({ level: 'warn', text: `${label}: ${y} looks unusual. Is it right?` });
       });
       if (f && t && f.iso && t.iso && f.iso.slice(0, 4) > t.iso.slice(0, 4)) {
         out.push({ level: 'warn', text: `${label}: the end date is before the start date.` });
@@ -469,7 +469,7 @@ window.TEIEntry = (function () {
         const lat = Number(p.lat); const lng = Number(p.lng);
         if (!isFinite(lat) || !isFinite(lng)) out.push({ level: 'warn', text: `${label}: coordinates should be numbers, like -37.8004 144.9671.` });
         else if (Math.hypot((lat - CARLTON.lat) * 111, (lng - CARLTON.lng) * 88) > 5) {
-          out.push({ level: 'warn', text: `${label}: these coordinates are more than 5 km from Carlton.` });
+          out.push({ level: 'warn', text: `${label}: these coordinates are more than 5 km from Shillong.` });
         }
       }
     });
@@ -519,6 +519,11 @@ window.TEIEntry = (function () {
           return `<${tag}>${mixed(c)}</${tag}>`;
         }
         if (c.localName === 'ref') return link(c.getAttribute('target'), mixed(c));
+        // A list inside a list item (nested lists)
+        if (c.localName === 'list') {
+          const tag = c.getAttribute('rend') === 'numbered' ? 'ol' : 'ul';
+          return `<${tag}>${kids(c, 'item').map((i) => `<li>${mixed(i)}</li>`).join('')}</${tag}>`;
+        }
         return mixed(c);
       }).join('');
     }

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>All Saints' Cathedral Rhino Point Cemetery</title>
+        <author>SDAD Collective</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">All-Saints-Cathedral-Rhino-Point-Cemetery</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/445</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-02" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">All Saints' Cathedral Rhino Point Cemetery</placeName>
+        <location>
+          <geo>25.569090 91.875700</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Shillong-Guide-Map-1925"><desc>Shillong Guide Map 1925</desc></relation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=1880-Sketch-Map-of-Shillong"><desc>1880 Sketch Map of Shillong</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Jo-White"><desc>Grave of Jo White</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Robert-Edward-Nicholls-Thompson"><desc>Grave of Robert Edward Nicholls Thompson</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-William-Marillier"><desc>Grave of William Marillier</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Nancy-Kilburn"><desc>Grave of Nancy Kilburn</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Emma-Mary-Whitting"><desc>Grave of Emma Mary Whitting…</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Frederick-Raoul-Virgo"><desc>Grave of Frederick Raoul Virgo</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-HRW-Thompson"><desc>Grave of H.R.W. Thompson</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Frederick-William-Higgins"><desc>Grave of Frederick William Higgins</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Audrey-Doris-Peterson"><desc>Grave of [Audrey] Doris Peterson</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Beryl-Daphne-Toogood"><desc>Grave of Beryl Daphne Toogood</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Arnold-David-Smith"><desc>Grave of Arnold David Smith</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Louisa-Harriet-Gwythyr"><desc>Grave of Louisa Harriet Gwythyr</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Wellesley-de-Courcy-Ashe"><desc>Grave of Wellesley de Courcy Ashe</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-CF-Petts"><desc>Grave of C.F. Petts</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Marjorie-Mabel-Jennings"><desc>Grave of Marjorie Mabel Jennings</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-John-Rowland-Jacob"><desc>Grave of John Rowland Jacob</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Winifred-Mary-Jacob"><desc>Grave of Winifred Mary Jacob</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Evan-A-Evans"><desc>Grave of Evan A. Evans</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Elizabeth-Mary-Crozier"><desc>Grave of Elizabeth Mary Crozier</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Ann-Elizabeth-Ward"><desc>Grave of Ann Elizabeth Ward</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Millie-Steen"><desc>Grave of Millie Steen</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Henry-Weir"><desc>Grave of Henry Weir</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-John-Wallace-McKay"><desc>Grave of John Wallace McKay</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Ernest-Malcolm-Patterson"><desc>Grave of Ernest Malcolm Patterson</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Thomas-Shaw"><desc>Grave of Thomas Shaw</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Joan-Taylor"><desc>Grave of Joan Taylor</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Robert-Dewar-Nicol"><desc>Grave of Robert Dewar Nicol</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Roland-Bird"><desc>Grave of Roland Bird</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Gerald-Stapledon"><desc>Grave of Gerald Stapledon</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Isabella-Wingrove"><desc>Grave of Isabella Wingrove</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Elizabeth-May-Webster"><desc>Grave of Elizabeth [May] Webster</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-William-Banks-Gwyther"><desc>Grave of William Banks Gwyther</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-George-Scuddamore-Oddie"><desc>Grave of George Scuddamore Oddie</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Ewan-Alexander-Macleod"><desc>Grave of Ewan Alexander Macleod</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Katie-Scott"><desc>Grave of Katie Scott</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Patience-Keane"><desc>Grave of Patience Keane</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Noel-Hamden-Woods"><desc>Grave of Noel Hamden Woods</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-William-Shaw"><desc>Grave of William Shaw</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Marjorie-Campbell"><desc>Grave of Marjorie Campbell</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Thomas-Herbert-Roffey"><desc>Grave of Thomas Herbert Roffey</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Jessie-May-Honora-Calthrop"><desc>Grave of Jessie May Honora Calthrop</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Henry-Rushton"><desc>Grave of Henry Rushton</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Henry-Wood-Priestley"><desc>Grave of Henry Wood Priestley</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Herbert-Arthur-Murphy"><desc>Grave of Herbert Arthur Murphy</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Rita-Pauline-Beryl-Cooper"><desc>Grave of Rita Pauline Beryl Cooper</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Robert-Clarke"><desc>Grave of Robert Clarke</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Emily-Theresa-Elder"><desc>Grave of Emily Theresa Elder</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Fanny-Sisson"><desc>Grave of Fanny Sisson</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-William-Charles-Rossenrode"><desc>Grave of William Charles Rossenrode</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Robert-Blair-McCabe"><desc>Grave of Robert Blair McCabe</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Francis-Chester-Macnaghten"><desc>Grave of Francis Chester Macnaghten</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Jonathan-Jahans"><desc>Grave of Jonathan Jahans</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Mildred-Savedra"><desc>Grave of Mildred Savedra</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Kathleen-Savedra"><desc>Grave of Kathleen Savedra</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Charles-Graham-Francis"><desc>Grave of Charles Graham Francis</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Edmund-Harrison"><desc>Grave of Edmund Harrison</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Helen-Sophia-Augusta-Gray"><desc>Grave of Helen Sophia Augusta Gray</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Charles-Albert-Eglinton"><desc>Grave of Charles Albert Eglinton</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Lorie-MacKenzie-Campbell"><desc>Grave of Lorie MacKenzie Campbell</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-George-R-Nicholls"><desc>Grave of George R. Nicholls</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Joan-Gordon-Maxwell"><desc>Grave of Joan Gordon Maxwell</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Ranald-David-Davidson"><desc>Grave of Ranald David Davidson</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Mary-McCulloch"><desc>Grave of Mary McCulloch</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Fanny-Fitzpatrick"><desc>Grave of Fanny Fitzpatrick</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Arthur-Frederick-Daukes"><desc>Grave of Arthur Frederick Daukes</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Charles-L-Chennell"><desc>Grave of Charles L. Chennell</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Ellen-Adeline-Berrington"><desc>Grave of Ellen Adeline Berrington</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Thomas-Joseph-Willans"><desc>Grave of Thomas Joseph Willans</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Cecil-Vaughan-Hamilton"><desc>Grave of Cecil Vaughan Hamilton</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Grace-Walker"><desc>Grave of Grace Walker</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Constance-Spring"><desc>Grave of Constance Spring</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Lucy-Agnes-Rossenrode"><desc>Grave of Lucy Agnes Rossenrode</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-William-McCulloch"><desc>Grave of William McCulloch</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Robert-Duval-Prazer"><desc>Grave of Robert Duval Prazer</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Alfred-Underhill-Goldney"><desc>Grave of Alfred Underhill Goldney</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Gerald-Hamilton-Ridsdale-Ward"><desc>Grave of Gerald Hamilton Ridsdale Ward</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Melville-Clarke"><desc>Grave of Melville Clarke</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Sylvia-Lucy-Lyall"><desc>Grave of Sylvia Lucy Lyall</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Sophia-Margaret-Sutherland-Sherriff"><desc>Grave of Sophia Margaret Sutherland Sherriff</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Marianne-Mann"><desc>Grave of Marianne Mann</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Henry-Beverley"><desc>Grave of Henry Beverley</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Richard-Frederick-Ridgeway"><desc>Grave of Richard Frederick Ridgeway</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Douglas-Stephen-Gray"><desc>Grave of Douglas Stephen Gray</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-William-Mansfield-Badgley"><desc>Grave of William Mansfield Badgley</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-William-George-Maitland"><desc>Grave of William George Maitland</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Albert-Edward-Sowerby"><desc>Grave of Albert Edward Sowerby</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Rose-Kathleen-Skene"><desc>Grave of Rose Kathleen Skene</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-FH-Williams"><desc>Grave of F.H. Williams</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Alice-Edith-Sowerby"><desc>Grave of Alice Edith Sowerby</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Helen-Skene"><desc>Grave of Helen Skene</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Cecil-Lambert-Skene"><desc>Grave of Cecil Lambert Skene</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Donald-MacDonald"><desc>Grave of Donald MacDonald</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Harriet-Keatinge"><desc>Grave of Harriet Keatinge</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Jaemins-Senr"><desc>Grave of Jaemins Senr.</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Helen-Yuille-Buchanan"><desc>Grave of Helen Yuille Buchanan</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Elizabeth-Blair-Hughes"><desc>Grave of Elizabeth Blair Hughes</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-J-C-Dickson"><desc>Grave of J. C. Dickson</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Lieutenant-Colonel-SB-Cookson"><desc>Grave of Lieutenant-Colonel S.B. Cookson</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Captain-JF-Cookesley"><desc>Grave of Captain J.F. Cookesley</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-George-Andrew-Stewart"><desc>Grave of George Andrew Stewart</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-D-Starling"><desc>Grave of D. Starling</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Samuel-Hugh-James-Davies"><desc>Grave of Samuel Hugh James Davies</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Grave-of-Charles-Bell"><desc>Grave of Charles Bell</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>Consecrated on 19 August 1866 by Bishop George Edward Lynch Cotton, Bishop of Calcutta Anglican Church.</p>
+      <p>Some early burials are listed in C. Francis, <hi rend="italic">List of Inscriptions on Tombs or Monuments in Assam</hi> (1902).</p>
+      <p>A site survey undertaken in November 2023 located and photographed 103 extant headstones that are older than 100 years old (predating 1924). Links to photographs and transcriptions are at the bottom of this page.</p>
+      <p>The following original headstones noted in Francis (1902) could not be located:</p>
+      <p>Charles Bell</p>
+      <p>Melville Clarke</p>
+      <p>Charles Graham Francis</p>
+      <p>Edmund Harrison</p>
+      <p>Jonathan Jahans</p>
+      <p>Henry Wood Priestley</p>
+      <p>William Charles Rossenrode</p>
+      <p>Albery Edward Sowerby</p>
+      <p>Alice Edith Sowerby</p>
+      <p>D. Starling</p>
+      <p>The cemetery also contains a number of memorial stones brought from Silchar Anglican Church by the British Association for cemeteries in South Asia in 1981.</p>
+      <p>Age at death from 100 headstones (39 female, 61 male) reveals the following mortality patterns:</p>
+      <p>Mean age at death (all): 28</p>
+      <p>Mean age at death (F): 22</p>
+      <p>Mean age at death (M): 35</p>
+      <p>17% of burials were babies under the age of 12 months. A further 12% were babies aged 1-2 years.</p>
+      <p><ref target="civic?id=Exhibit-all-saints-cathedral-rhino-po">LINK TO IMAGE CAROUSEL</ref></p>
+      <head>Files (2, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/269">IMG_1257.jpeg</ref> (image/jpeg)</item><item><ref target="https://sdad.omeka.net/files/show/409">AgeAtDeath.jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Cemetery-or-Graveyard">Cemetery or Graveyard</ref></cell></row><row><cell>Source</cell><cell>This place was featured in the legend of the Shillong Guide Map (1925) as Church of England Cemetery.</cell></row><row><cell>Source</cell><cell>This place was featured on the 1880 Sketch Map of Shillong as "Grveyard". It is shown to the west of the Cricket Ground and south-east of N. I. Hospital.</cell></row><row><cell>Contributor</cell><cell>A. May</cell></row><row><cell>Geo Location</cell><cell>25.56909, 91.87570</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/445">https://sdad.omeka.net/items/show/445</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

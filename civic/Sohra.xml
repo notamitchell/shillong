@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sohra</title>
+        <author>Andrew May</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Sohra</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/9</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-21" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Sohra</placeName>
+        <location>
+          <geo>25.283797 91.719360</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Places"><desc>Places</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>Previously known as Cherrapunjee (“land of oranges”), Sohra is a Census Town city in the East Khasi Hills district, Meghalaya. The name “Cherra” was a colonial corruption of the original native name Sohra, which was officially reinstated in 2007. At the 2011 Indian National census, the Cherrapunjee Census Town had a population of 11,722 (5,615 males, 6,107 females). Religious affiliation was Christian (71.36%), Others (24.4%), Hindu (3.97%), Not Stated (0.15%), Muslim (0.08%), Sikh (0,03%), Buddhist (0.02%).</p>
+      <p>Variants of the name occur in official and unofficial sources:</p>
+      <p>Cherra Cherrapoonjee Cherrapoonjie Cherrapunjee Cherrapunji Cherrapunjie Chirra Saurah</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/5">K098.jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Place">Place</ref></cell></row><row><cell>Geo Location</cell><cell>25.284°N 91.721°E</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Cherra">Cherra</ref>, <ref target="search?q=Cherrapoonjee">Cherrapoonjee</ref>, <ref target="search?q=Cherrapoonjie">Cherrapoonjie</ref>, <ref target="search?q=Cherrapunjee">Cherrapunjee</ref>, <ref target="search?q=Cherrapunji">Cherrapunji</ref>, <ref target="search?q=Chirra">Chirra</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/9">https://sdad.omeka.net/items/show/9</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

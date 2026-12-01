@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Letter: Dr Nathaniel Wallich to Duke of Devonshire, 26 August 1836</title>
+        <author>Dr Nathaniel Wallich</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-26-August-1836</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/188</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Letter: Dr Nathaniel Wallich to Duke of Devonshire, 26 August 1836</placeName>
+        <location>
+          <geo>22.572672 88.363882</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Devonshire-Manuscripts-Collection-Chatsworth-Bakewell-Derbyshire-UK"><desc>Devonshire Manuscripts Collection, Chatsworth, Bakewell, Derbyshire UK</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>…enclosing four letters which I have received from Gibson since his arrival at Chirra Punjee on the Khasseea range — the grand scene of his present operations…</p>
+      <p>…</p>
+      <p>I do not wonder at the difficulties he meets with in drying specimens &amp;c; the present time of the year is the rainy season, and on the Khassea hills the rains are remarkably long continued &amp; heavy, when every thing — living or dead — is saturated with moisture — and when even the letter-mail, much more so the packet-mail, is frequently drenched through and through before reaching Calcutta; on which occasions anything in the shape of seeds or roots or Orchideae, must posses a strong degree of vitality to resist putrefaction during the 8 or 10 days of heat, damp and confinement which the Chirra post commonly takes to reach Calcutta...</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/169">24.pdf</ref> (application/pdf)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 24 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>26 August 1836</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell>Dr Nathaniel Wallich</cell></row><row><cell>Place written</cell><cell>Botanic Garden, Calcutta</cell></row><row><cell>Date written</cell><cell>26 August 1836</cell></row><row><cell>Letter Addressee</cell><cell>Duke of Devonshire</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Calcutta">Calcutta</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=orchids">orchids</ref>, <ref target="search?q=postal service">postal service</ref>, <ref target="search?q=rain">rain</ref>, <ref target="search?q=Sohra">Sohra</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/188">https://sdad.omeka.net/items/show/188</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

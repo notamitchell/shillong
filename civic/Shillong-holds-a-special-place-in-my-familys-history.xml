@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Shillong holds a special place in my family's history</title>
+        <author>Jane Donaldson</author>
+        <respStmt key="community">
+          <resp>Credited as</resp>
+          <name>Community Contribution</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Shillong-holds-a-special-place-in-my-familys-history</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/666</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Shillong holds a special place in my family's history</placeName>
+        <location>
+          <geo>25.568920 91.883130</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong-Community-Contributions"><desc>Digital Shillong Community Contributions</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>Shillong holds a special place in my family's history. My daughter's grandfather (Neil McDougall Donaldson) was a Scot, born in Glasgow in 1899, the 4th of 9 children. Neil took up employment in the Dalgaon tea estate in the mid 1920s in what is now North Bengal. He established a new life for himself and returned to Scotland only twice on leave in the next 20 years. We believe he saw active army service in WW2 on the north-east frontier. He sadly died in 1947 on a hospital ship bound for England and was buried at sea. He left behind family in Shillong, the younger son (Allan Joseph Donaldson) whom I met and married in the 1970s in London. In turn we had 2 children and spent some time ourselves in 1977 visiting Shillong and reuniting with the now much enlarged family including Neil's oldest son Sri Maclean Rapthap who had 8 children including Dr Madeline Tham. Madeline and my daughter Jo are direct cousins. We visited Shillong again in 2005 and were happily able to meet even more of the family, too many to mention here! Beyond family connections, when I worked at the University of East Anglia in the UK I met several academics who had collaborative research projects with counterparts at NEHU. Anyone who visits Shillong can never forget its charm and the friendliness of everyone one meets.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Date</cell><cell>1 November 2023</cell></row><row><cell>Geo Location</cell><cell>25.56892, 91.88313</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/666">https://sdad.omeka.net/items/show/666</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

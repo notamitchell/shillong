@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bonnie Brae House</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Bonnie-Brae-House</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/681</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-07" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Bonnie Brae House</placeName>
+        <location>
+          <geo>25.564790 91.884380</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Thackers-Indian-Directory-1902"><desc>Thacker's Indian Directory 1902</desc></relation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=1880-Sketch-Map-of-Shillong"><desc>1880 Sketch Map of Shillong</desc></relation>
+      <relation name="is-part-of" active="#subject" passive="civic?id=Bonnie-Brae-Road"><desc>Bonnie Brae Road</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>This is a stub entry - you can help us to add further information through a <ref target="index">Community Contribution</ref> or via Comments at the bottom of the page.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#House">House</ref></cell></row><row><cell>Source</cell><cell>Thacker's Indian Directory 1902 lists Bonnie Brae House as "Bonnie Brae House (W. A. Elder), F. W. Eicke."</cell></row><row><cell>Source</cell><cell>This place was featured on the 1880 Sketch Map of Shillong where it was listed as simply "Bonnie Brae".</cell></row><row><cell>Geo Location</cell><cell>25.56479,91.88438</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/681">https://sdad.omeka.net/items/show/681</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

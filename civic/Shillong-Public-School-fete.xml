@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Shillong Public School fete</title>
+        <author>Barijuban Kharwanlang</author>
+        <respStmt key="community">
+          <resp>Credited as</resp>
+          <name>Community Contribution</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Shillong-Public-School-fete</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/2159</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2024-02-27" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Shillong Public School fete</placeName>
+        <location>
+          <geo>25.573018 91.898548</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong-Community-Contributions"><desc>Digital Shillong Community Contributions</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>Since our teenage days in the seventies, fetes have always been important social dates that we looked forward to and welcomed with great enthusiasm – youngsters and grown-ups alike. Apart from the various games and food stalls, the live rock band has always been the highlight of the occasion.</p>
+      <p>Here, students form the home-grown band at the Shillong Public School fete Sept 2023.</p>
+      <p>Apart from the fun and entertainment it’s also an opportunity for young musicians to try out their performances and some have gone on to become full-fledged rock bands.</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/533">Shillong_Public_School_fete_1_low.jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Geo Location</cell><cell>25.57301752784204,91.89854800701141</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/2159">https://sdad.omeka.net/items/show/2159</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

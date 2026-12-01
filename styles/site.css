@@ -122,7 +122,7 @@ body {
 .banner-image {
     position: absolute;
     inset: 0;
-    background-image: url("../images/dq000147.jpg");
+    background-image: url("../images/banner-placeholder.svg");
     background-repeat: no-repeat;
     background-size: cover;
     /* Rest state: bottom third of the image visible */

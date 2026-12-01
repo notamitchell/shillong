@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sdad</title>
+        <author>Desmond L. Kharmawphlang</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Sdad</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/366</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-10-24" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Sdad</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p><hi rend="italic">Sdad</hi> is the Khasi word for confluence, when two or more streams and rivers meet. The <hi rend="italic">sdad</hi> or point of confluence is considered to be important and is a much sought after spot by anglers and fishermen who believe that such places teem with fish. It is obvious that these places also represent diversity in topography, soil and hydrological formation. Rivers that spring from the same geographical area are believed to be siblings and all of them are considered to be female deities. The most prominent among these are the rivers Umiam and Umkhen flowing to the Brahmaputra valley in Assam and the rivers Umngot and Umiew flowing to the Great Bengal-Gangetic plain. An interesting belief is that the sister rivers should flow separately and should not meet at any point of time – they maintain their individuality. Their meeting is considered <hi rend="italic">sang</hi> or taboo. To prove this point, let me cite an example from what took place in 1969-70: the then government of Assam was contemplating the construction of a dam named the Tyrso Valley Project in the Ri Bhoi area on the Umkhen river which would join the two small streams of Umler and Umlet and facilitate their diversion to the Umiam river. The people living on the banks of these water bodies protested. They were led by Olim Sing, the then Syiem of Khyrim. The government had to abandon the plan.</p>
+      <head>Details</head>
+      <table><row><cell>Date</cell><cell>24 October 2023</cell></row><row><cell>Tags</cell><cell><ref target="search?q=deities">deities</ref>, <ref target="search?q=fishermen">fishermen</ref>, <ref target="search?q=Khyrim">Khyrim</ref>, <ref target="search?q=Olim Sing">Olim Sing</ref>, <ref target="search?q=Ri Bhoi">Ri Bhoi</ref>, <ref target="search?q=rivers">rivers</ref>, <ref target="search?q=sang">sang</ref>, <ref target="search?q=sdad">sdad</ref>, <ref target="search?q=taboo">taboo</ref>, <ref target="search?q=Tyrso Valley Project">Tyrso Valley Project</ref>, <ref target="search?q=Umiam">Umiam</ref>, <ref target="search?q=Umiew">Umiew</ref>, <ref target="search?q=Umkhen">Umkhen</ref>, <ref target="search?q=Umler">Umler</ref>, <ref target="search?q=Umlet">Umlet</ref>, <ref target="search?q=Umngot">Umngot</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/366">https://sdad.omeka.net/items/show/366</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

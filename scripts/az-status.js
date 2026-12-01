@@ -99,7 +99,28 @@
             toCheck.get(slug).push(link);
         }
 
-        toCheck.forEach(function (links, slug) {
+        // Shillong: the migrated entries are listed with their Omeka "added"
+        // date in data/entries.json, so only entries added since then (not in
+        // that list) are fetched one by one.
+        function badgeNew(links, created) {
+            if (!created || isNaN(created) || created.getTime() < cutoff) return;
+            const added = created.toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
+            links.forEach(function (link) { addBadge(link, 'new', '✦', ' New', 'Added ' + added, true); });
+        }
+        fetch('data/entries.json')
+            .then(function (res) { return res.ok ? res.json() : []; })
+            .catch(function () { return []; })
+            .then(function (rows) {
+                const known = new Map(rows.map(function (r) { return [r.slug, r.added]; }));
+                const rest = new Map();
+                toCheck.forEach(function (links, slug) {
+                    if (known.has(slug)) badgeNew(links, known.get(slug) ? new Date(known.get(slug)) : null);
+                    else rest.set(slug, links);
+                });
+                checkFiles(rest);
+            });
+
+        function checkFiles(map) { map.forEach(function (links, slug) {
             fetch('civic/' + slug + '.xml')
                 .then(function (res) { return res.ok ? res.text() : Promise.reject(); })
                 .then(function (text) {
@@ -116,7 +137,7 @@
                     });
                 })
                 .catch(function () { /* leave the link unmarked */ });
-        });
+        }); }
     }
 
     // The "Can you help?" section: featured pages that need more writing.

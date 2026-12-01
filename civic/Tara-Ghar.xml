@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tara Ghar</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Tara-Ghar</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/721</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-08" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Tara Ghar</placeName>
+        <location>
+          <geo>25.575939 91.887904</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=1880-Sketch-Map-of-Shillong"><desc>1880 Sketch Map of Shillong</desc></relation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Thackers-Indian-Directory-1895"><desc>Thacker's Indian Directory 1895</desc></relation>
+      <relation name="is-part-of" active="#subject" passive="civic?id=Bivar-Road"><desc>Bivar Road</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>This is a stub entry - you can help us to add further information through a <ref target="index">Community Contribution</ref> or via Comments at the bottom of the page.</p>
+      <p>The listed Geo Location is approximate, based on historical maps which are sometimes hand-drawn.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#House">House</ref></cell></row><row><cell>Source</cell><cell>This place was featured on the 1880 Sketch Map of Shillong as "Tara Ghur". It is shown near Bivar Road, west of Dunedin, and south-west of Beauchamp Lodge.</cell></row><row><cell>Source</cell><cell>Thacker's Indian Directory 1895 lists this place under Bivar Road as: "Taraharh (Mrs. Raj Kumar. Agt., A Dassier), Mr and Mrs. E. J. Moore. "</cell></row><row><cell>Geo Location</cell><cell>25.57593869121464, 91.88790448879956</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/721">https://sdad.omeka.net/items/show/721</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Grave of Edmund Harrison</title>
+        <author>SDAD Collective</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Grave-of-Edmund-Harrison</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/1966</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-17" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Grave of Edmund Harrison</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=All-Saints-Cathedral-Rhino-Point-Cemetery"><desc>All Saints' Cathedral Rhino Point Cemetery</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>E. H. 31-5-93.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Gravestone">Gravestone</ref></cell></row><row><cell>Subject</cell><cell>Grave in All Saints Cemetery</cell></row><row><cell>Source</cell><cell>C. Francis. List of Inscriptions on Tombs or Monuments in Assam. Shillong 1902. (unable to locate original headstone November 2023)</cell></row><row><cell>Date</cell><cell>1893</cell></row><row><cell>Contributor</cell><cell>A. May</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/1966">https://sdad.omeka.net/items/show/1966</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

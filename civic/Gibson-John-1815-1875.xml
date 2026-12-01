@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="person" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gibson, John (1815-1875)</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Gibson-John-1815-1875</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/165</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-15" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="subject">
+        <persName type="main">Gibson, John (1815-1875)</persName>
+      </person>
+    </listPerson>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-People"><desc>People</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Biographical Text</head>
+      <p><hi rend="bold">John Gibson (1815-1875)</hi></p>
+      <p>1815 Born Cheshire</p>
+      <p>Career began under supervision of his father Thomas Gibson, who had been employed by Sir Edmund Antrobus, Eaton Hall, near Congleton, Cheshire</p>
+      <p>Aged 17, apprenticed to Joseph Paxton at Chatsworth</p>
+      <p>3 October 1835 Sailed for India on plant collecting expedition on the Jupiter, in the retinue of George Eden, Lord Auckland</p>
+      <p>March 1836 Arrived India</p>
+      <p>31 July 1836 Arrived at Cherrapunji [Sohra]</p>
+      <p>4 March 1837 sailed for England from Calcutta on the <hi rend="italic">Zenobia</hi></p>
+      <p>After return to England, appointed foreman of the exotic plant department, Chatsworth</p>
+      <p>Appointed superintendent of Victoria Park (1849), Greenwich Park (1850), Battersea Park (1858); also Kennington Park, the grounds of Chelsea Hospital and the Royal Military Asylum</p>
+      <p>Took active part in the London International Horticultural Exhibition and Congress (1866)</p>
+      <p>Afflicted with paralysis</p>
+      <p>Died 11 January 1875 at his home, Argyll Lodge, Gloucester Terrace, South Kensington</p>
+      <p>Sources and references</p>
+      <p>Portrait illustration: Ken Lemmon, ‘Bringing His Grace’s orchids by canal’, <hi rend="italic">Country Life</hi>, 7 August 1986, p. 452. [452-454]</p>
+      <p>Merle A. Reinikka, <hi rend="italic">A History of the Orchid</hi> (Portland, 1995), pp. 193–5.</p>
+      <p>Tyler Whittle, <hi rend="italic">The Plant Hunters</hi> (London, 1970), pp. 129–32.</p>
+      <p><hi rend="italic">Gardeners’ Chronicle</hi>, 1872. John Gibson, No. 26</p>
+      <p><hi rend="italic">Gardeners’ Chronicle</hi>, 1875. Obituary, Vol. 3, No. 55.</p>
+      <p>Archives</p>
+      <p>The Chatsworth Archives contain a bound volume of correspondence from Gibson to head gardener Joseph Paxton related to his India trip. Titled "Indian Correspondence 1835-7", it contains 60 numbered letters from John Gibson and Nathaniel Wallich, as well as Gibson's instructions.</p>
+      <table><row><cell>Preface</cell><cell>20 April 1835</cell><cell></cell><cell>Memorandum for Mr John Gibson</cell></row><row><cell>1a</cell><cell>20 April 1835</cell><cell>London</cell><cell>Duke of Devonshire to Dr Wallich</cell></row><row><cell>1b</cell><cell>23 April 1835</cell><cell>Chiswick Gardens</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>2</cell><cell>19 May 1835</cell><cell>Chiswick</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>3</cell><cell>12 September 1835</cell><cell>Chiswick Garden</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>4</cell><cell>1 October 1835</cell><cell>H.M.S. Jupiter, Spit Head, Nr Portsmouth</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>5</cell><cell>16 October 1835</cell><cell>Madeira</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>6</cell><cell>20 November 1835</cell><cell>Rio de Janeiro</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>7</cell><cell>20 December 1835</cell><cell>Cape of Good Hope</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>8</cell><cell>16 March 1836</cell><cell>Botanic Gardens, Calcutta</cell><cell>John William Masters to Joseph Paxton</cell></row><row><cell>9</cell><cell>2 April 1836</cell><cell>Botanic Garden, Calcutta</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>10</cell><cell>4 April 1836</cell><cell>Botanic Garden, Calcutta</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>11</cell><cell>9 May 1836</cell><cell>Botanic Garden, Calcutta</cell><cell>Nathaniel Wallich to [Joseph Paxton]</cell></row><row><cell>13</cell><cell>15 May 1835</cell><cell>Botanic Garden, Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>14</cell><cell>21 May 1836</cell><cell>Calcutta Botanic Garden</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>15</cell><cell>3 July 1836</cell><cell>H.C. Botanical Garden Calcutta</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>16</cell><cell>3 July 1836</cell><cell>H.C. Botanic Garden Calcutta</cell><cell>John Gibson to Duke of Devonshire</cell></row><row><cell>17</cell><cell>6 July 1836</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>18</cell><cell>6 July 1836</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Joseph Paxton</cell></row><row><cell>19</cell><cell>2 August 1836</cell><cell>Chirrapungie</cell><cell>John Gibson to Nathaniel Wallich</cell></row><row><cell>20-21</cell><cell>15 August 1836</cell><cell>Chirra-poongie</cell><cell>John Gibson to Nathaniel Wallich</cell></row><row><cell>22</cell><cell>16 August 1836</cell><cell>Chirrapungee</cell><cell>John Gibson to Nathaniel Wallich</cell></row><row><cell>23</cell><cell>18 August 1836</cell><cell>Chirrapoongie</cell><cell>John Gibson to Nathaniel Wallich</cell></row><row><cell>24</cell><cell>26 August 1836</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>25</cell><cell>27 September 1836</cell><cell>Calcutta</cell><cell>Extract Miss Eden</cell></row><row><cell>26</cell><cell>September 1836</cell><cell>Chirra-Punjee</cell><cell>John Gibson to Duke of Devonshire</cell></row><row><cell>27</cell><cell>8 October 1836</cell><cell>Calcutta</cell><cell>Lord Auckland to Duke of Devonshire</cell></row><row><cell>28</cell><cell>7 October 1836</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>29</cell><cell>11 October 1836</cell><cell>Chirra Poonjie</cell><cell>John Gibson to Nathaniel Wallich</cell></row><row><cell>30-31</cell><cell>2 November 1836</cell><cell>On board the Orient</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>32</cell><cell>8 November 1836</cell><cell>Chirra Poonjie</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>33</cell><cell>December 1836</cell><cell></cell><cell>Nathaniel Wallich to Dr Lindley</cell></row><row><cell>34</cell><cell>20 December 1836</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>35</cell><cell>31 December 1836</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>36</cell><cell>9 January 1837</cell><cell>Pondooa, Foot of the Khosseea hills, E. India</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>37</cell><cell>18 January 1837</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>38</cell><cell>21 January 1837</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>39</cell><cell>21 January 1837</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>40</cell><cell>5 February 1837</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>41</cell><cell>9 February 1837</cell><cell>Botanic Garden Calcutta</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>42</cell><cell>11 February 1837</cell><cell></cell><cell>Nathaniel Wallich to Lord Auckland</cell></row><row><cell>43</cell><cell>13 February 1837</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>44</cell><cell>13 February 1837</cell><cell>Calcutta</cell><cell>Lord Auckland to Duke of Devonshire</cell></row><row><cell>45</cell><cell>13 &amp; 23 February 1837</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>47-8</cell><cell>3 &amp; 4 March 1837</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>49</cell><cell>14 July 1837</cell><cell>Ship Zenobia off Plymouth</cell><cell>John Gibson to Duke of Devonshire</cell></row><row><cell>50</cell><cell>14 July 1837</cell><cell>Ship Zenobia off Plymouth</cell><cell>John Gibson to Duke of Devonshire, PS to #49</cell></row><row><cell>51</cell><cell>3 March 1837</cell><cell>Botanic Garden Calcutta</cell><cell>Nathaniel Wallich to Duke of Devonshire</cell></row><row><cell>52</cell><cell>14 July 1837</cell><cell>Ship Zenobia off Plymouth</cell><cell>John Gibson to Joseph Paxton</cell></row><row><cell>54</cell><cell>19 July 1837</cell><cell>London</cell><cell>Duke of Devonshire to Sir James Rivett-Carnac</cell></row><row><cell>55</cell><cell>19 July 1837</cell><cell>Chatsworth</cell><cell>Joseph Paxton to Duke of Devonshire</cell></row><row><cell>58</cell><cell>Thursday</cell><cell>Regent Street</cell><cell>John Lindley to Duke of Devonshire</cell></row><row><cell>59</cell><cell>31 July 1837</cell><cell>East India House</cell><cell>Sir James Rivett-Carnac to Duke of Devonshire</cell></row><row><cell>60</cell><cell>5 September 1837</cell><cell>Chatsworth</cell><cell>Duke of Devonshire to Sir James Rivett-Carnac</cell></row></table>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/145">Screen Shot 2021-06-15 at 1.30.49 pm.png</ref> (image/png)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>1815</cell></row><row><cell>Birthplace</cell><cell>Cheshire</cell></row><row><cell>Death Date</cell><cell>11 January 1875</cell></row><row><cell>Occupation</cell><cell>gardener</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botanists">botanists</ref>, <ref target="search?q=botany">botany</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=Sohra">Sohra</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/165">https://sdad.omeka.net/items/show/165</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Noh Synñiang Lem</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Page-shillong_khasi</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+      <p>Kane kan dei ka thup jingtip jong ki jaka sor (Shillong) (lane ka Urban Encyclopaedia) bad ka map ka ban don online. Ngin ïa lum lang ki khana bad ki jing kynmaw ban kynshew sha kane ka synnñiang jingtip digital. Ki jingshem jong phi ki long kiba don kam bad ki lkhit—ki Ikhai baroh.</p>
+      <list><item>Hato phi don i khana, i dur, ne i video ba lyngkot shaphang ki jingtei ne ka mariang ha ki por barim jong ka sor Shillong?</item><item>Lehse phi don i jingkynmaw ba kyrpang shaphang kano kano ka ïing ne jaka ba la shah pynpra ne lah kylla?</item><item>Kiei kita ki jaidbynriew kiba la pyn wandur lem ïa ka Shillong?</item></list>
+      <p><hi rend="bold"><ref target="https://protect-au.mimecast.com/s/vDHDCZYMPyCM2EAK1fzprPl?domain=melbourneuni.au1.qualtrics.com">Noh Synñiang Lem</ref></hi></p>
+      <p>Da kaba phi sam lem ïa ita i khana ne jingjia ne i dur shaphang ka Shillong, phin ïarap ban tei ïa kane ka jinglum jong ka shnong ka thaw bad ban buh sah jingkynmaw shirta ïa ka mynnor bad ki riti dustur jong kane ka sor.</p>
+      <p>Kum ki wah rit-wah duid ba tuid ha kylleng ka Shillong, kane ka sor jong ngi ka long ka jaka ba tuid bun bah ki khanatang, ki khanapateng, ki ba tuid bad tyllun kawei halor kawei pat bad ki ai ïa kane ka sor jong ngi ïa la ka jingithuh-ithaw. Ngi thmu ban pynneh-pynsah ïa kine ki khana jong ka sor ha ki jing kyllaiñ jong ki baroh.</p>
+      <p>Lada phi kwah ban peit ïa ki synñiang ba la dep ai kiwei ban ïoh mynsiem lane ban ai jingmut lem, phi lah ban "<ref target="https://protect-au.mimecast.com/s/XOGqC1WZKqhp51xJrFGWNbr?domain=sdad.omeka.net">Khmih ïa ki Synñiang</ref>" lane "<ref target="https://protect-au.mimecast.com/s/INmcC2xZLrckOvW5LfBONPd?domain=sdad.omeka.net">Khmih sa kiwei</ref>"</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Marriages: KERWOOD—NICHOLAS</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Marriages-KERWOODNICHOLAS</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/221</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-25" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Marriages: KERWOOD—NICHOLAS</placeName>
+        <location>
+          <geo>25.576045 91.882528</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Newspaper-extracts"><desc>Newspaper extracts</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>Marriages KERWOOD—NICHOLAS.—On September 30, at Shillong, Gerald Courtenay, I.C.S., Sibsagar, Assam, India, eldest son of Mr. and Mrs. Alfred Kerwood, Watling House, Barnet Green, to Lilian Gertrude, eldest daughter of Mr. and Mrs. Charles Alfred Nicholas, Ealing, London. (By cable)</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Newspaper-Article">Newspaper Article</ref></cell></row><row><cell>Source</cell><cell><hi rend="italic">The Suffragette,</hi> Vol. 1, Issue 52, 10 October 1913, p. 916</cell></row><row><cell>Date Published</cell><cell>10 October 1913</cell></row><row><cell>Name of Newspaper or Journal</cell><cell><hi rend="italic">The Suffragette</hi></cell></row><row><cell>Tags</cell><cell><ref target="search?q=Gerald Courtenay Kerwood">Gerald Courtenay Kerwood</ref>, <ref target="search?q=Lilian Gertrude Nicholas">Lilian Gertrude Nicholas</ref>, <ref target="search?q=marriages">marriages</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/221">https://sdad.omeka.net/items/show/221</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

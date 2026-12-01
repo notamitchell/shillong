@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Letter:  John Gibson  to Joseph Paxton, 21 May 1836</title>
+        <author>John Gibson</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Letter-John-Gibson-to-Joseph-Paxton-21-May-1836</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/180</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Letter:  John Gibson  to Joseph Paxton, 21 May 1836</placeName>
+        <location>
+          <geo>22.572672 88.363882</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Devonshire-Manuscripts-Collection-Chatsworth-Bakewell-Derbyshire-UK"><desc>Devonshire Manuscripts Collection, Chatsworth, Bakewell, Derbyshire UK</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>Dear Sir</p>
+      <p>I am happy to embrace the first opportunity of informing you of the return of Dr Wallich from Assam — but more particularly to inform you of the decision to which Dr Wallich and Lord Auckland have come with regard to my Mission. In the first place Dr Wallich proposes sending me to Silhet and <hi rend="underline">Cheerepunge</hi> where Orchideae abound in the greatest profusion — it is famous for Dendrobea...</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/160">14.pdf</ref> (application/pdf)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 14 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>21 May 1836</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell><ref target="https://sdad.omeka.net/items/show/165">John Gibson</ref></cell></row><row><cell>Place written</cell><cell>Calcutta Botanic Garden</cell></row><row><cell>Date written</cell><cell>21 May 1836</cell></row><row><cell>Letter Addressee</cell><cell>Joseph Paxton</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=Sohra">Sohra</ref>, <ref target="search?q=Sylhet">Sylhet</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/180">https://sdad.omeka.net/items/show/180</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

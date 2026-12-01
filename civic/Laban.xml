@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Laban</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Laban</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/288</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-08-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Laban</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Thackers-Indian-Directory-1902"><desc>Thacker's Indian Directory 1902</desc></relation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Thackers-Indian-Directory-1901"><desc>Thacker's Indian Directory 1901</desc></relation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Thackers-Indian-Directory-1900"><desc>Thacker's Indian Directory 1900</desc></relation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Thackers-Indian-Directory-1896"><desc>Thacker's Indian Directory 1896</desc></relation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Thackers-Indian-Directory-1897"><desc>Thacker's Indian Directory 1897</desc></relation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Thackers-Indian-Directory-1898"><desc>Thacker's Indian Directory 1898</desc></relation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=Thackers-Indian-Directory-1899"><desc>Thacker's Indian Directory 1899</desc></relation>
+      <relation name="has-part" active="#subject" passive="civic?id=Cricket-View"><desc>Cricket View</desc></relation>
+      <relation name="has-part" active="#subject" passive="civic?id=Mable-Bowers"><desc>Mable Bowers</desc></relation>
+      <relation name="has-part" active="#subject" passive="civic?id=Senge-Villa"><desc>Senge Villa</desc></relation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=1880-Sketch-Map-of-Shillong"><desc>1880 Sketch Map of Shillong</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>This is a stub entry - you can help us to add further information through a <ref target="index">Community Contribution</ref> or via Comments at the bottom of the page.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Place">Place</ref></cell></row><row><cell>Source</cell><cell>Thacker's Indian Directory 1896 lists Laban. Thacker's Indian Directory 1897 lists Laban. Thacker's Indian Directory 1898 lists Laban. Thacker's Indian Directory 1899 lists Laban. Thacker's Indian Directory 1900 lists Laban. Thacker's Indian Directory 1901 lists Laban. Thacker's Indian Directory 1902 lists Laban.</cell></row><row><cell>Source</cell><cell>This place was featured on the 1880 Sketch Map of Shillong. The inscription on the map reads "[Yellow] Suburbs of Mao-khar and Lábán which fall outside the British boundary, which from their proximity to the Station and Cantonments it is required should be brought under same sanitary regulations." The yellow highlighted section labelled Laban contains no structures in the 1880 sketch map. The area is bordered by the Umsharpee river to the north. The area stops before Zigzg Road in the east.</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/288">https://sdad.omeka.net/items/show/288</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

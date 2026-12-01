@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="person" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Clarke, Charles Baron (1832-1906)</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Clarke-Charles-Baron-1832-1906</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/14</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-22" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="subject">
+        <persName type="main">Clarke, Charles Baron (1832-1906)</persName>
+      </person>
+    </listPerson>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-People"><desc>People</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Biographical Text</head>
+      <p>Adm. pens. (age 20) at TRINITY, Feb. 18, 1852. School, King's College, London. Matric. Michs. 1852. Migrated to Queens', May 8, 1854; B.A. (3rd Wrangler) 1856; M.A. 1859. Fellow of Queens', 1857. Lecturer in Mathematics, 1858-65 Adm. at Lincoln's Inn, May 3, 1856. Called to the Bar, 1860. Entered the Uncovenanted Bengal Service, joining the staff of Presidency College, Calcutta, 1865 Inspector of Schools in Eastern Bengal (1866-1887) Superintendent of the Calcutta Botanical Garden (1869-1871) Transfer to Darjeeling 1875 Return home on furlough (1877-1879) Assisted Sir Joseph Hooker at Kew in his Flora of British India (1879-1883) Returned to India 1883, resumed duties as inspector of schools, assigned to Shillong (1883-1997) Retired from the Indian Civil Service in 1887 and settled at Kew F.G.S., 1868. F.L.S., 1867; F.R.S., 1882. President of the Linnean Society, 1894-1899 Worked at Royal Botanic Gardens, Kew, England, UK until his death. Never married. Address at death 13 Kew Gardens Road, Surrey Probate to his brother, solicitor Spencer Clarke, solicitor, and Edward Clarke, vestry-clerk, effects £5314 6s 6d</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/121">Screen Shot 2021-06-08 at 8.34.55 am.png</ref> (image/png)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>17 June 1832</cell></row><row><cell>Birthplace</cell><cell>Andover, Hampshire England, UK.</cell></row><row><cell>Death Date</cell><cell>25 August 1906</cell></row><row><cell>Occupation</cell><cell>Botanist</cell></row><row><cell>Bibliography</cell><cell><ref target="https://en.wikipedia.org/wiki/Charles_Baron_Clarke">https://en.wikipedia.org/wiki/Charles_Baron_Clarke</ref> <ref target="https://search.amphilsoc.org/collections/view?docId=ead%2FMss.B.C555-ead.xml">https://search.amphilsoc.org/collections/view?docId=ead%2FMss.B.C555-ead.xml</ref> Cambridge University Alumni 1261-1900 England &amp; Wales, National Probate Calendar (Index of Wills and Administrations), 1858-1995</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Source</cell><cell>Image source: The Royal Society RS-7846</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=Charles Baron Clarke (1832-1906)">Charles Baron Clarke (1832-1906)</ref>, <ref target="search?q=education">education</ref>, <ref target="search?q=flora">flora</ref>, <ref target="search?q=Inspector of Schools">Inspector of Schools</ref>, <ref target="search?q=Shillong">Shillong</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/14">https://sdad.omeka.net/items/show/14</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

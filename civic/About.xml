@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>About</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">About</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+      <p>The Sdad initiative is an ongoing collaboration between Professor Andrew J. May (School of Historical &amp; Philosophical Studies, The University of Melbourne, Australia) and scholars and practitioners in Meghalaya and elsewhere to share research data and build a repository of archives, stories and images exploring the history and heritage of the Khasi Hills.</p>
+      <p><hi rend="bold">Digital Shillong </hi></p>
+      <p>The Digital Shillong project is funded through a Unnati Research Collaboration Grant, administered by the Australia India Institute and funded by the Australian Government Department of Education.</p>
+      <p>The Digital Shillong project is a collaboration between a group of researchers located in Shillong and Australia. We are a group of historians, artists, archivists, urban heritage professionals and data scientists. What we have in common is a shared interest in the way that communities narrate, preserve and remember their histories.</p>
+      <p>Project Team</p>
+      <list><item>Professor Andrew J. May (University of Melbourne, Australia)</item><item>Professor Desmond Kharmawphlang (North-Eastern Hill University, Shillong, India)</item><item>Dr Madeline Tham, convenor of the Meghalaya Chapter of INTACH (Indian National Trust for Art and Cultural Heritage)</item><item>Nathaniel Majaw (North-East India Audio-Visual Archive)</item><item>Tarun Bhartiya</item><item>Dr Mitchell Harrop (The University of Melbourne)</item><item>Dr Henry Reese (The University of Melbourne)</item></list>
+      </div>
+    </body>
+  </text>
+</TEI>

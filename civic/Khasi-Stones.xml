@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Khasi Stones</title>
+        <author>Brigadier Frank Reginald Lindsay Goadby (1899-1985)</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Khasi-Stones</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/10</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-21" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Khasi Stones</placeName>
+        <location>
+          <geo>25.576045 91.882528</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-University-of-Cambridge-Centre-of-South-Asian-Studies-Archive"><desc>University of Cambridge Centre of South Asian Studies Archive</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/6">Screen Shot 2021-05-21 at 12.59.48 pm.png</ref> (image/png)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Photograph">Photograph</ref></cell></row><row><cell>Source</cell><cell>University of Cambridge Centre of South Asian Studies Archive Goadby Collection A45, Album 15</cell></row><row><cell>Date</cell><cell>November 1938</cell></row><row><cell>Author</cell><cell>Brigadier Frank Reginald Lindsay Goadby OBE (1899-1985)</cell></row><row><cell>Format</cell><cell>Print</cell></row><row><cell>Context</cell><cell>In album</cell></row><row><cell>Colour or Black and White</cell><cell>Black and White</cell></row><row><cell>Caption or Inscriptions</cell><cell>Khasi Stones</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Brigadier Frank Reginald Lindsay Goadby (1899-1985)">Brigadier Frank Reginald Lindsay Goadby (1899-1985)</ref>, <ref target="search?q=mawbynna">mawbynna</ref>, <ref target="search?q=Shillong">Shillong</ref>, <ref target="search?q=stones">stones</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/10">https://sdad.omeka.net/items/show/10</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

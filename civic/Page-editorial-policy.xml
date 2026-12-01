@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Editorial Policy</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Page-editorial-policy</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+      <p>We are committed to providing accurate and engaging information about the history of Shillong through crowd-sourced and academic contributions. This editorial policy outlines the guidelines and standards for the content contributed by our community.</p>
+      <head>Editorial Collective</head>
+      <p>All contributions to Digital Shillong will be assessed by the editorial collective committee. The editorial collective is a collaborative group of scholars based at several different institutions. Any contribution that is selected to be a part of the website will be done so in accordance with the policies of our host institutions and the principles outlined here. You can find out more about the host institutions in the ‘<ref target="about">About Us</ref>’ sections.</p>
+      <head>Contributor Guidelines</head>
+      <p>We are interested in contributions about all aspects of Shillong’s history, heritage and cultures. Personal stories and anecdotes are encouraged, but they should be clearly identified as such and not presented as historical facts.</p>
+      <p>We are looking for content that is original, authentic and/or appropriately attributed. If you provide any third-party content (for example, a quote or image from a published book, a recording of a popular song, an artwork) please include proper attribution or permissions information. This will help us to identify the origin and accuracy of the source and include such information on the website for everyone to see.</p>
+      <p>Contributors must not submit content that violates copyright or intellectual property rights.</p>
+      <p>Offensive, illegal, discriminatory, or inappropriate content will not be accepted.</p>
+      <p>All contributors will be acknowledged and credited for their submissions, unless they indicate they want to remain anonymous.</p>
+      <p>In submitting content to the Digital Shillong website, you agree not to deliberately provide false or misleading information, or to post on behalf of someone other than yourself without their full permission.</p>
+      <p>Please be aware that material submitted to this website may be available publically. If you have any concerns about privacy, please contact the editorial collective.</p>
+      <p>We reserve the right to refuse or take down any post that violates the spirit of these guidelines.</p>
+      <head>Content Selection and Review</head>
+      <p>All submissions go through a review process by our editorial collective. The editors will evaluate submitted content for accuracy, relevance, suitability to the project, and overall quality. Submissions that do not meet our standards may be edited for clarity or simply not added to the website. Please be aware that your contribution will not automatically feature on the website. All decisions by the editorial collective are final.</p>
+      <p>We will aim to assess all submissions within a reasonable time. Please be aware that the Editors are often working on this website on a voluntary basis and that replies may take several business days.</p>
+      <p>Contributors are encouraged to provide accurate and verifiable information. The editorial team may fact-check submissions, and may contact contributors in search of sources and/or further information where necessary. Contributors will be notified if and when their submissions go live on the website.</p>
+      <p>Please be aware that this project is an ongoing collaboration and our research priorities are subject to change and grow over time. We cannot accept all contributions. If your submission does not appear on the website, this does not mean that your contribution is not valuable or important! Relevant material may be used in a future iteration of this website.</p>
+      <head>Editorial principles</head>
+      <p>We are guided by principles of inclusivity, accessibility, discoverability, responsiveness, ethics, and collaboration.</p>
+      <p>The nature of crowdsourcing is such that we may receive the same or similar information from multiple contributors. As editors we will make all reasonable efforts to reconcile, merge, curate and present content in a way that reflects the aims of the Digital Shillong project.</p>
+      <p>Please be aware that your contribution may be used, in whole or in part, as part of a broader curated resource on the website. In curating this crowdsourced historical database, we aim to strike a balance between the diversity of the voices of our contributors, and the need to create a concise and user-friendly online resource.</p>
+      <p>This website is not intended to stand as the definitive history of Shillong. We encourage interested users to conduct their own research into the history of Shillong.</p>
+      <p>We are committed to inclusivity and diversity. We prioritise sourcing contributions that reflect the city's diverse multicultural history and give space for underrepresented voices.</p>
+      <p>Please be aware that disagreements and multiple interpretations are possible regarding historical material. Historical interpretations can be contested and controversial. Talking through these issues and their implications is part of the review process.</p>
+      <p>Please be aware that some of the material hosted on this website may contain terms that reflect the views of people from a different historical period. These views may not be considered appropriate today. All information is provided in a historical context. Any views expressed in the contributions to this website are not necessarily the views of the editorial collective.</p>
+      <p>The editorial team reserves the right to make final decisions on content selection, editing, and publication.</p>
+      <head>Takedown requests</head>
+      <p>We are guided by the National and State Libraries Australia (NSLA) position statement on requests to take down content from our site. The NSLA position statement expresses commitment to freedom of expression and universal access to information. It recognises that there may be occasions when material made available online breaches copyright or other relevant law, or contains information that is culturally sensitive. If you find material on our site which you believe infringes your rights, or, for example, contravenes privacy law, is defamatory, or in breach of copyright, you may submit a takedown request <ref target="contact">contact us</ref>. We will take whatever action we deem appropriate.</p>
+      <head>In conclusion</head>
+      <p>Please be aware that the Digital Shillong website may not remain accessible indefinitely in its current form. We reserve the right to transfer responsibility for the website to a respected archive or collecting institution in future. This editorial policy may be updated as needed without notice. By adhering to this editorial policy, Digital Shillong aims to create a valuable resource for the history of the city through the collective efforts of our community. If you have any questions or concerns about these editorial guidelines or the Digital Shillong project more broadly, please feel free to <ref target="contact">Contact Us</ref>.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Marriages: MACWHIRTER—McRAE</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Marriages-MACWHIRTERMcRAE</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/219</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-25" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Marriages: MACWHIRTER—McRAE</placeName>
+        <location>
+          <geo>25.576045 91.882528</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Newspaper-extracts"><desc>Newspaper extracts</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>MACWHIRTER—McRAE.—On March 27, at All Saints' Church, Shillong, Assam, by the Rev. C.G. Stokoe, Dudley Macwhirter, only son of Mrs. Balfour, of Parbutpore, Sylhet, to Jessie McRae, daughter of Colonel H.N. McRae, C.B., A.D.C., of Shillong, Assam.</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/200">Screen Shot 2021-06-25 at 3.36.05 pm.png</ref> (image/png)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Newspaper-Article">Newspaper Article</ref></cell></row><row><cell>Source</cell><cell><hi rend="italic">The Gentlewoman and Modern Life</hi>, Vol. 30, No. 773, 29 April 1905, p. 3.</cell></row><row><cell>Date</cell><cell>29 April 1905</cell></row><row><cell>Date Published</cell><cell>29 April 1905</cell></row><row><cell>Title of Article</cell><cell>Marriages. MACWHIRTER—McRAE</cell></row><row><cell>Name of Newspaper or Journal</cell><cell>The Gentlewoman and Modern Life</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Dudley Macwhirter">Dudley Macwhirter</ref>, <ref target="search?q=Jessie McCrae">Jessie McCrae</ref>, <ref target="search?q=marriages">marriages</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/219">https://sdad.omeka.net/items/show/219</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% if page.url == "/" %}Carlton Common Ground{% else %}Carlton Common Ground - {{ page.title }}{% endif %}</title>
+    <title>{% if page.url == "/" %}Digital Shillong{% else %}Digital Shillong - {{ page.title }}{% endif %}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -22,11 +22,11 @@
              source image, then drifts upward as the page scrolls
              (see scripts/banner-parallax.js) -->
         <header class="banner-container">
-            <!-- Source: State Library Victoria, https://handle.slv.vic.gov.au/10381/92019 -->
-            <div class="banner-image" role="img" aria-label="Historic survey plan of Carlton, showing the street grid, allotments and owners' names, the University Reserve and the Carlton Gardens"></div>
+            <!-- Placeholder banner (images/banner-placeholder.svg) until images are migrated -->
+            <div class="banner-image" role="img" aria-label="Layered hills (placeholder image)"></div>
             <div class="masthead">
-                <a class="site-title" href="index">Carlton Common Ground</a>
-                <p class="site-tagline">Community histories of the campus precinct, 1850s&ndash;1950s</p>
+                <a class="site-title" href="index">Digital Shillong</a>
+                <p class="site-tagline">Sdad: Shillong Digital Archives Directory</p>
             </div>
         </header>
 
@@ -36,10 +36,10 @@
                 <li><a href="index"{% if here == '/' or here == '/index' %} aria-current="page"{% endif %}>Home</a></li>
                 <li><a href="aToZ"{% if here == '/aToZ' or here == '/civic' %} aria-current="page"{% endif %}>Entries</a></li>
                 <li><a href="map"{% if here == '/map' %} aria-current="page"{% endif %}>Map</a></li>
-                <li><a href="map3d"{% if here == '/map3d' %} aria-current="page"{% endif %}>3D Map</a></li>
+                <li><a href="civic?id=Collections">Collections</a></li>
+                <li><a href="civic?id=Page-shillong_khasi" lang="kha">Noh Synñiang Lem</a></li>
                 <li><a href="search"{% if here == '/search' %} aria-current="page"{% endif %}>Search</a></li>
                 <li><a href="about"{% if here == '/about' %} aria-current="page"{% endif %}>About</a></li>
-                <li><a href="resources"{% if here == '/resources' %} aria-current="page"{% endif %}>Resources</a></li>
             </ul>
         </nav>
 
@@ -47,7 +47,7 @@
         <aside class="wip-notice" aria-label="Work in progress">
             <p>
                 <span class="wip-badge">Work in progress</span>
-                <span class="wip-text">We're still building Carlton Common Ground, and you can help. Know something about a person or place here? Add it using the form at the bottom of any entry, or <a href="new">suggest a new entry</a>. <a href="about#contribute">How to contribute</a></span>
+                <span class="wip-text">This is a development copy of Digital Shillong, migrated from <a href="https://sdad.omeka.net/shillong">sdad.omeka.net</a>. Know something about a place, person or community in Shillong? Add it using the form at the bottom of any entry, or <a href="new">suggest a new entry</a>.</span>
             </p>
         </aside>
 
@@ -64,25 +64,24 @@
         <!-- Footer Module -->
         <footer class="main-footer">
             <div class="footer-content">
-                <p class="footer-title"><a href="index">Carlton Common Ground</a></p>
+                <p class="footer-title"><a href="index">Digital Shillong</a></p>
                 <ul class="footer-links">
                     <li><a href="index">Home</a></li>
                     <li><a href="aToZ">Entries</a></li>
-                    <li><a href="electoral-rolls">Electoral rolls</a></li>
+                    <li><a href="civic?id=Collections">Collections</a></li>
+                    <li><a href="civic?id=Entry-types">Entry types</a></li>
+                    <li><a href="civic?id=Page-editorial-policy">Editorial policy</a></li>
+                    <li><a href="civic?id=Page-content-warning">Content warning</a></li>
+                    <li><a href="civic?id=Page-bleap1238">Endangered Archives Project</a></li>
                     <li><a href="new">Suggest a new entry</a></li>
                     <li><a href="about">About</a></li>
-                    <li><a href="resources">Resources</a></li>
                         <li><a href="admin/">Admin</a></li>
                 </ul>
                 <div class="footer-attribution">
-                    Produced and published by the <a href="https://melbournehistoryworkshop.com/">Melbourne History Workshop</a>, 
-                    <a href="https://arts.unimelb.edu.au/school-of-historical-and-philosophical-studies">School of Historical & Philosophical Studies</a>, The University of Melbourne, 
-                    in collaboration with the 
-                    <a href="http://www.cchg.asn.au/">Carlton Community History Group</a>.
+                    Sdad: Shillong Digital Archives Directory. Migrated from the Omeka site at <a href="https://sdad.omeka.net/">sdad.omeka.net</a>.
                 </div>
                 <div class="footer-funding">
                     <a href="https://www.unimelb.edu.au/" class="footer-crest"><img src="images/unimelb-logo.svg" alt="The University of Melbourne" width="96" height="96"></a>
-                    <p>This project was funded through the University of Melbourne Civic and Community Impact Fund.</p>
                 </div>
             </div>
         </footer>

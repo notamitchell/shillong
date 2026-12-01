@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Shops</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Shops</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/690</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-07" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Shops</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>This is a stub entry about shops in Shillong - you can help us to add further information through a <ref target="index">Community Contribution</ref> or via Comments at the bottom of the page.</p>
+      <table><row><cell>NAME</cell><cell>Location</cell><cell>Things sold</cell><cell>Founder</cell><cell>Founding Year</cell><cell>Closing Year</cell><cell>Comments</cell><cell></cell></row><row><cell>Mascot</cell><cell>Police Bazar</cell><cell>Book</cell><cell>Murli Melwani</cell><cell></cell><cell></cell><cell>Started as Wool Shop</cell><cell></cell></row><row><cell>Modern Book Depot</cell><cell>Police Bazar</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Theodore</cell><cell>Iewduh</cell><cell>Boots</cell><cell></cell><cell></cell><cell></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/690">https://sdad.omeka.net/items/show/690</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

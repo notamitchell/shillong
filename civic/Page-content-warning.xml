@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Content Warning</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Page-content-warning</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+      <p>Some of the items in this website represent outdated depictions of peoples and cultures in the past, including language or attitudes which are clearly offensive to modern sensibilities and may be upsetting for some users.</p>
+      <p>We acknowledge that colonial-era archives and their record-keeping systems, while including important cultural material of interest in the present, are inherently biased.</p>
+      <p>We do not condone such material but include it as a historical resource which provides evidence of the past in its various forms and attitudes.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

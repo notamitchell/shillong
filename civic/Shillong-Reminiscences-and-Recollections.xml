@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Shillong Reminiscences and Recollections</title>
+        <author>SDAD Collective</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Shillong-Reminiscences-and-Recollections</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/749</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-12" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Shillong Reminiscences and Recollections</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>Current and former residents of Shillong have publish memories of time and place in these online sources.</p>
+      <head>Details</head>
+      <table><row><cell>Source</cell><cell>Bhalerao, Ravindra. 'Shillong 1974: First Impressions', <ref target="https://themeghalayan.com/shillong-1974-first-impressions/">The Meghalayan (online), 11 November 2023</ref>. 'The author arrived in Shillong as a schoolboy in 1974 and would remain here up to 1987'.</cell></row><row><cell>Source</cell><cell>Bhalerao, Ravindra. 'Fond memories of Shillong', <ref target="https://themeghalayan.com/fond-memories-of-shillong/">The Meghalayan (online), 21 October 2023.</ref></cell></row><row><cell>Source</cell><cell><ref target="https://serialsjournals.com/abstract/97375_2.pdf">Ghosh, </ref><ref target="https://serialsjournals.com/abstract/97375_2.pdf">Sharmila</ref><ref target="https://serialsjournals.com/abstract/97375_2.pdf">. 'Shillong: an anthropological journey", <hi rend="italic">The Eastern Anthropologist</hi> 67: 1-2 (2014), 17-38.</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/749">https://sdad.omeka.net/items/show/749</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

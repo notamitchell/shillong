@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>A NEW HYMN BOOK FOR THE KHASSIS, BY THE MISSIONARIES OF THE WELSH CALVINISTIC METHODISTS, KHASSIA AND JAINTIAH HILLS.
+KA KOT JINGRÜAI BA'N MANE IA U BLEI HA RI KHASSI, DA KI NONGHIKAI KA KTIN U BLEI HA KA RI KHASSI BAD SYNTENG.</title>
+        <author>MISSIONARIES OF THE WELSH CALVINISTIC METHODISTS</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">A-NEW-HYMN-BOOK-FOR-THE-KHASSIS-BY-THE-MISSIONARIES-OF-THE-WELSH-CALVINISTIC-METHODISTS-KHASSIA-AND-JAINTIAH-HILLS-KA-KOT-JINGRUAI-BAN-MANE-IA-U-BLEI-HA-RI-KHASSI-DA-KI-NONGHIKAI-KA-KTIN-U-BLEI-HA-KA-RI-KHASSI-BAD-SYNTENG</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/223</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-06-03" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">A NEW HYMN BOOK FOR THE KHASSIS, BY THE MISSIONARIES OF THE WELSH CALVINISTIC METHODISTS, KHASSIA AND JAINTIAH HILLS.
+KA KOT JINGRÜAI BA'N MANE IA U BLEI HA RI KHASSI, DA KI NONGHIKAI KA KTIN U BLEI HA KA RI KHASSI BAD SYNTENG.</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Bibliography"><desc>Bibliography</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/204">Hymnal1876.pdf</ref> (application/pdf)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Book">Book</ref></cell></row><row><cell>Subject</cell><cell>Hymnal</cell></row><row><cell>Publisher</cell><cell>Dolgelley: D.H. Jones</cell></row><row><cell>Date</cell><cell>[1876]</cell></row><row><cell>Language</cell><cell>Khasi</cell></row><row><cell>Tags</cell><cell><ref target="search?q=hymnal">hymnal</ref>, <ref target="search?q=hymns">hymns</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/223">https://sdad.omeka.net/items/show/223</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

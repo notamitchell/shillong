@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="person" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mann, Gustav (1836-1916)</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Mann-Gustav-1836-1916</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/141</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-09" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="subject">
+        <persName type="main">Mann, Gustav (1836-1916)</persName>
+      </person>
+    </listPerson>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-People"><desc>People</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Biographical Text</head>
+      <p>Joined the Indian Forest Service in 1864</p>
+      <p>Assistant Conservator for British Sikkim</p>
+      <p>First conservator of the Forest of Assam in 1868 Later deputy conservator of forests.</p>
+      <p>Naturalized British subject 1871</p>
+      <p>Retired from British colonial service 1891</p>
+      <p>"put his botanical expertise into practice amidst the tea and cinchona plantations at Darjeeling and Assam, always aiming at improving the commercial cultivation of cash crops in northern India. Among other things, Mann was one of the first to predict that the natural rubber resources in Assam would soon be exhausted. He ordered the large-scale plantation of rubber trees in 1873, which ten years later already encompassed an area of some 900 acres, and would increase still further until the early years of the twentieth century."</p>
+      <p>Dr. Moritz von Brescius, Modern History, University of Bern, ‘Gustav Mann and bioprospecting in West Africa 1859-1863: a digital history compilation”, accessed 9 June 2021.</p>
+      <p><ref target="http://omeka.unibe.ch/s/bioprospecting/page/Biography">http://omeka.unibe.ch/s/bioprospecting/page/Biography</ref></p>
+      <p>[possible relating to a son]</p>
+      <p>“One of the most elusive figures is that of Gustav Mann (1864—1921), who came to Oxford to work with the then Waynflete professor of physiology Francis Gotch (1853-1913) in 1894. During his time at Oxford, Mann conducted much of the experimental work which was later integrated into his important book <hi rend="italic">Physiological Histology</hi>, published in 1652. Six years later he left these shores forever to become professor of physiology at Tulane University in New Orleans. Intriguingly, Gustav Mann was born at Darjeeling in India. His father was German by birth but English by adoption, while his mother died when he was only two years old. Sent to Germany for his schooling, the young Mann was brought up in the household of a strict Lutheran minister in Göttingen, before entering the University of Edinburgh to study medicine in 1885.”</p>
+      <p>Philip Beeley, ‘A forgotten slide”, posted 6 March 2014, History of Medical Sciences Project, Department of Physiology, Anatomy and Genetics at the University of Oxford, <ref target="https://history.medsci.ox.ac.uk/author/philipbeeley">https://history.medsci.ox.ac.uk/author/philipbeeley</ref>, accessed 9 June 2021.</p>
+      <p>Other sources and references</p>
+      <p>Source of Portrait: ‘Obituary’, <hi rend="italic">Gardeners’ Chronicle: A Weekly Illustrated Journal of Horticulture and Allied Subjects</hi>, 7 October 1916, p. 176 at <ref target="http://omeka.unibe.ch/s/bioprospecting/page/Biography">http://omeka.unibe.ch/s/bioprospecting/page/Biography</ref></p>
+      <p>Nationality and Naturalisation: Mann, Heinrich Gustav Adolph (known as Gustav Mann), from Brunswick. Certificate AA4 issued 13 July 1871, National Archives, Kew (UK), HO 45/9289/5209</p>
+      <p><ref target="https://discovery.nationalarchives.gov.uk/details/r/C4734873">https://discovery.nationalarchives.gov.uk/details/r/C4734873</ref></p>
+      <p>Gustav Mann departed Bombay for Southampton 1880 on the Thibet, with 1 child (<hi rend="italic">Times of India</hi> 9 October 1880, <ref target="https://www.fibis.org/">FIBIS</ref> database)</p>
+      <p>Martin Cheek bio at <ref target="http://apps.kew.org/herbcat/gotoMann.do">http://apps.kew.org/herbcat/gotoMann.do</ref></p>
+      <p>Durgesh Verma, Dilip Kr Roy &amp; , Bk Sinha, 'Gustav Mann’s Contribution to “ASSAM” Herbarium, Shillong, Meghalaya, India', <hi rend="italic">Pleione</hi> 7, 1 (2013): 175-218.</p>
+      <p>Hussain Ahmed Barbhuiya &amp; R. Gogoi, 'Plant collections from Bangladesh in the Herbarium at Shillong (Assam), India', <hi rend="italic">Bangladesh J. Plant Taxon.</hi> 17, 2 (2010): 141-165.</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/123">1d870b4518cda0dff137963b1f494fb1d2e6b143.jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>1836</cell></row><row><cell>Birthplace</cell><cell>Hanover</cell></row><row><cell>Death Date</cell><cell>1916</cell></row><row><cell>Occupation</cell><cell>gardener, botanist, forestry official</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botanists">botanists</ref>, <ref target="search?q=Gustav Mann (1836-1916)">Gustav Mann (1836-1916)</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/141">https://sdad.omeka.net/items/show/141</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

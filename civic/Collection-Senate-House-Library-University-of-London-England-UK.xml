@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Senate House Library, University of London, England, UK</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Collection-Senate-House-Library-University-of-London-England-UK</idno>
+        <idno type="omeka">https://sdad.omeka.net/collections/show/13</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-26" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+      <head>Entries in this collection (1)</head>
+      <list><item><ref target="civic?id=Letter-from-JH-Lorrain-to-Margaret-Lewin-21-July-1917">Letter from J.H. Lorrain to Margaret Lewin, 21 July 1917.</ref></item></list>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/collections/show/13">https://sdad.omeka.net/collections/show/13</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

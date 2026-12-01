@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Thacker's Indian Directory 1895</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Thackers-Indian-Directory-1895</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/274</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-08-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Thacker's Indian Directory 1895</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="references" active="#subject" passive="civic?id=The-Mall"><desc>The Mall</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Ankerdine"><desc>Ankerdine</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Bachelors-Chambers"><desc>Bachelor's Chambers</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Hermitage"><desc>Hermitage</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Bivar-Road"><desc>Bivar Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Northbrook-Road"><desc>Northbrook Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Bayley-Lodge"><desc>Bayley Lodge</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Inglesby"><desc>Inglesby</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Overseers-Bungalow"><desc>Overseer's Bungalow</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Rookwood"><desc>Rookwood</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=The-Firs"><desc>The Firs</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Temple-Road"><desc>Temple Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Cresswell-Lodge"><desc>Cresswell Lodge</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Joy-Villa"><desc>Joy Villa</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Jowai-Road"><desc>Jowai Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Trevors-Lane"><desc>Trevor's Lane</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Ashley-Hall"><desc>Ashley Hall</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Esperanza"><desc>Esperanza</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Claremont-Cottage"><desc>Claremont Cottage</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Oaklands"><desc>Oaklands</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Sams-Lodge"><desc>Sam's Lodge</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Jail-Road"><desc>Jail Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=London-Villa"><desc>London Villa</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Snowy-View"><desc>Snowy View</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Crinoline-Falls-Road"><desc>Crinoline Falls Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Villa-Domittilla"><desc>Villa Domittilla</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Droffats-Lodge"><desc>Droffats Lodge</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=The-Chalet"><desc>The Chalet</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Mess-House"><desc>Mess House</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Tara-Ghar"><desc>Tara Ghar</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Dove-Cot"><desc>Dove Cot</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Heath-Bank"><desc>Heath Bank</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Dassiers-Lodge"><desc>Dassiers Lodge</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Directories"><desc>Directories</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Book">Book</ref></cell></row><row><cell>Date</cell><cell>1895</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/274">https://sdad.omeka.net/items/show/274</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Letter: Dr Nathaniel Wallich to Duke of Devonshire, 2 November 1836</title>
+        <author>Dr Nathaniel Wallich</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-2-November-1836</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/194</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Letter: Dr Nathaniel Wallich to Duke of Devonshire, 2 November 1836</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Devonshire-Manuscripts-Collection-Chatsworth-Bakewell-Derbyshire-UK"><desc>Devonshire Manuscripts Collection, Chatsworth, Bakewell, Derbyshire UK</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>…he is absolutely indefatigable in his reseaches; he has sent the most magnificent collection of Orchideae … to me, a still greater collection is at this moment under way ... In short there never was anything equal to this seen in India—I had almost said anywhere else.</p>
+      <p>…</p>
+      <p>Gibson writes to me every fourth or fifth day—and I take care to keep him active in that way, knowing the good effect a brisk correspondence has. He seems to be in a continued trance of rapture and admiration and I can readily enter into his feelings when he says that it is with pain that he is forced to leave <hi rend="underline">some</hi> <hi rend="underline">few</hi> Orchideae &amp;c behind him. He would be glad to send them forests and all if he could. In short he is in every possible respect the very best man whom Your Grace could have sent out on the business on which he is engaged.</p>
+      <p>…</p>
+      <p>Among others I am extremely anxious to have some large tubers of the genuine Ipomoea jalapa. Lord Auckland brought out one which has been in fine blossom; so has the Chatsworth Beauty Dahlia! brought out by Gibson and for which I heartily thank Your Grace. Roots of Conv. scammonia; plants of the ...in short whatever you may favour us with will be most thankfully received. Capt. Whte will also deliver to Your Grace a box of seeds prepared by Gibson at the garden, and partly containing some seeds which he has sent from Chirra pungi.</p>
+      <p>…</p>
+      <p>I entreat you to pardon this badly written letter. I have had dreadful sickness in my family for 4 ½ months and am now seeing them safely at sea (Mrs &amp; Miss Wallich and three small children) on the Orient. This distressing separation—desolation of my house—will I know well plead in my favour as an apology on this occasion.</p>
+      <p>…</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/175">30.pdf</ref> (application/pdf)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 30-31 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>2 November 1836</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell>Nathaniel Wallich</cell></row><row><cell>Place written</cell><cell>On board the Orient</cell></row><row><cell>Date written</cell><cell>2 November 1836</cell></row><row><cell>Letter Addressee</cell><cell>Duke of Devonshire</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=orchids">orchids</ref>, <ref target="search?q=Sohra">Sohra</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/194">https://sdad.omeka.net/items/show/194</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

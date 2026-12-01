@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Letter:  John Gibson  to Dr Nathaniel Wallich, 2 August 1836</title>
+        <author>John Gibson</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Letter-John-Gibson-to-Dr-Nathaniel-Wallich-2-August-1836</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/132</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-05" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Letter:  John Gibson  to Dr Nathaniel Wallich, 2 August 1836</placeName>
+        <location>
+          <geo>25.283797 91.719360</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Devonshire-Manuscripts-Collection-Chatsworth-Bakewell-Derbyshire-UK"><desc>Devonshire Manuscripts Collection, Chatsworth, Bakewell, Derbyshire UK</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>Chirrapungie August 2nd 1836</p>
+      <p>Dr Wallich</p>
+      <p>Sir,</p>
+      <p>I am happy to inform you of our arrival at Chirra on the 31st July we had great difficulty to get from Pondooa to Thariah Ghaut, the stream being so powerful at the foot of the hills, and in several places a short distance from Thariah Ghaut we where [sic] obliged to take the water. The mule which Mr Inglis sent to convey me up the hills I found very useful. I have got a small Bungalo to myself which is situated about half way between Mr Inglis &amp; Capt Lister, for which I have to pay 30 Rs per month, being the property of a private Gentleman. I am glad to tell you that the Gentlemen to whom you so kindly addressed your letters, promise to render every assistance I may require or ask for. Mr Inglis has given me a Chuprasee and a Khus[seir] to attend upon me The rain still prevails which renders it very unfavourable for collecting, for which I am very sorry. I never saw nor could I believe that there was such a fertile place under the Heavens had I not the inexpressible pleasure of seeing it, and I think the whole of the plants are entirely new to the European Collections — In consequence of incessant rains we shall not be able to collect many seeds at present; but we will direct our attention towards the Orchidacea, Parasitical &amp; Terestrial [sic], likewise prepare other plants, of which we cannot get seeds. For these operations we could not have more favourable weather; and in the course of one month we shall be able to commence our operations on the seeds. The whole of the vegetation is now in flower which forms one complete mass of flowers all over the plains &amp; jungle — The next time I write I hope to be able to give some account of our collections &amp; operations as we have scarcely commenced as yet. That beautiful […] Parasite is now in flower, the one which I mentioned in my last letter to you. I expect this is one of the [Cyrtandranous] plants which you mention in your notes as being so truly beautif[ul]. I am glad to say that all is well and I hope the same is the case as the [botanical] gardens. I remain Sir Your obedient &amp; humble servant John Gibson</p>
+      <p>The accompanying note from Ramchand — […] Sircir will deliver it</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/165">19.pdf</ref> (application/pdf)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 19 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Letter Author</cell><cell><ref target="https://sdad.omeka.net/items/show/165">John Gibson</ref></cell></row><row><cell>Place written</cell><cell>Chirrapungie</cell></row><row><cell>Date written</cell><cell>2 August 1836</cell></row><row><cell>Letter Addressee</cell><cell>Dr [Nathaniel] Wallich</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Date</cell><cell>2 August 1836</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=bungalow">bungalow</ref>, <ref target="search?q=Chatsworth">Chatsworth</ref>, <ref target="search?q=Dr Nathaniel Wallich">Dr Nathaniel Wallich</ref>, <ref target="search?q=flora">flora</ref>, <ref target="search?q=Harry Inglis">Harry Inglis</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=orchids">orchids</ref>, <ref target="search?q=Pandua (Bholaganj)">Pandua (Bholaganj)</ref>, <ref target="search?q=plants">plants</ref>, <ref target="search?q=rain">rain</ref>, <ref target="search?q=Therriaghat">Therriaghat</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/132">https://sdad.omeka.net/items/show/132</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

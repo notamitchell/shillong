@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="person" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Keane, Pamela Kissane (1913-2012)</title>
+        <author>Andrew May</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Keane-Pamela-Kissane-1913-2012</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/47</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-02" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="subject">
+        <persName type="main">Keane, Pamela Kissane (1913-2012)</persName>
+      </person>
+    </listPerson>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-People"><desc>People</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Biographical Text</head>
+      <p>Born Pamela Kissane Keane in Agra, daughter of Sir Michael Keane and Joyce Lovett Thomas. Sir Michael Keane was Governor of Assam (1932-1937). Joyce Keane was patron of Lady Keane College for Girls in Shillong. In 1946, Kissane Keane married illustrator and cartoonist Peter Clive Probyn (1915-1991). She died in 2012 in Hassocks, Sussex, England UK.</p>
+      <p>References</p>
+      <p>Vyvyen Brendon. <hi rend="italic">Children of the Raj</hi> (Hachette UK, 2015).</p>
+      <p>Kissane Keane ‘Tul’si Das who sang the songs of Rama 1532-1623”, in L.F. Rushbrook Williams (ed.), <hi rend="italic">Great men of India</hi> (The Home Library Club), pp. 531-541.</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/44">Screen Shot 2021-06-02 at 10.55.30 am.png</ref> (image/png)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>1913</cell></row><row><cell>Birthplace</cell><cell>Agra</cell></row><row><cell>Death Date</cell><cell>2012</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Kissane Keane">Kissane Keane</ref>, <ref target="search?q=Sir Michael Keane">Sir Michael Keane</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/47">https://sdad.omeka.net/items/show/47</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

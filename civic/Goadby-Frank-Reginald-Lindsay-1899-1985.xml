@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="person" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Goadby, Frank Reginald Lindsay (1899-1985)</title>
+        <author>Andrew May</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Goadby-Frank-Reginald-Lindsay-1899-1985</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/24</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-28" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="subject">
+        <persName type="main">Goadby, Frank Reginald Lindsay (1899-1985)</persName>
+      </person>
+    </listPerson>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-People"><desc>People</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Biographical Text</head>
+      <p>Brigadier Frank Reginald Lindsay Goadby O.B.E.</p>
+      <p>Soldier, historian</p>
+      <p>Born 29 March 1899, Reading, Berkshire, England, UK (son of Allan Lindsay Goadby, dental surgeon, and Edith Monk) Married 24 November 1919 Reading, Berkshire, England, UK to Kathleen Mary Clark Died 5 February 1985, Kidlington, Oxfordshire, England, UK</p>
+      <p>Royal Engineers from 1918 Royal Corps of Signals from 1921. Joined Indian Army 1926, serving in the 2/3rd Silch Pioneers. During 1933 he transferred to the 1st Battalion, 6th Rajputana Rifles. Later served in Southern Command, India; Simla; Calcutta; Bihar; and Bombay.</p>
+      <p>Wrote a short history of Standlake church, St. Giles Church, Standlake, Oxon. (Abingdon, Abbey Press, 1965).</p>
+      <p>Papers are held at Cambridge South Asia Archive, including an album with photographs from Shillong and surrounds in 1938.</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/21">The Wire   [The Corps Magazine of the Royal Corps of Signals and the Official Organ of the Signals Association], Vol. 4, No. 42 (1923) p. 167. https://www.royalsignalsmuseum.co.uk/wp-content/wire/Wire1923.pdf</ref> (image/png)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>29 March 1899</cell></row><row><cell>Birthplace</cell><cell>Reading, Berkshire, England, UK</cell></row><row><cell>Death Date</cell><cell>5 February 1985</cell></row><row><cell>Occupation</cell><cell>soldier, historian</cell></row><row><cell>Bibliography</cell><cell>https://archiveshub.jisc.ac.uk/data/gb161-mss.n.z.s.8 https://www.s-asian.cam.ac.uk/archive/papers/goadby-papers/</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/24">https://sdad.omeka.net/items/show/24</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

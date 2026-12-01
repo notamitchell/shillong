@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>M.E. Majaw’s House</title>
+        <author>SDAD Collective</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">ME-Majaws-House</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/352</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-09-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">M.E. Majaw’s House</placeName>
+        <location>
+          <geo>25.580103 91.877250</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>Heritage place listed in document 'INTACH Meghalaya Chapter, Listing of Heritage Assets (Shillong),' Indian National Trust for Art and Cultural Heritage, 2023, page 9.</p>
+      <p><hi rend="bold">SL Number:</hi> 34</p>
+      <p><hi rend="bold">Section:</hi> A.1) DOCUMENTED AND SURVEYED-SHILLONG</p>
+      <p><hi rend="bold">Subsection:</hi> 1.MAWKHAR– INTACH/ML/SHI/SHI/1-40</p>
+      <p><hi rend="bold">Typology:</hi> Residential</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/241">SL_034.jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#House">House</ref></cell></row><row><cell>Geo Location</cell><cell>25.580103 N, 91.877250 E</cell></row><row><cell>Contributor</cell><cell>INTACH Meghalaya Chapter; Madeline Tham; Rimeka Ranee</cell></row><row><cell>Tags</cell><cell><ref target="search?q=INTACH">INTACH</ref>, <ref target="search?q=Mawkhar">Mawkhar</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/352">https://sdad.omeka.net/items/show/352</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

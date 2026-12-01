@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Letter from J.H. Lorrain to Margaret Lewin, 21 July 1917.</title>
+        <author>James Herbert Lorrain</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Letter-from-JH-Lorrain-to-Margaret-Lewin-21-July-1917</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/22</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-26" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Letter from J.H. Lorrain to Margaret Lewin, 21 July 1917.</placeName>
+        <location>
+          <geo>51.413103 -0.052647</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Senate-House-Library-University-of-London-England-UK"><desc>Senate House Library, University of London, England, UK</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>St Aubyns 65 Croydon Road, Anerley, London. S.E. 20. July 21st 1917.</p>
+      <p>Dear Mrs Lewin,</p>
+      <p>Many thanks for your kind letter of 16th inst. I am sorry that I was only able to acknowledge it on a post card, but I had to go away on business connected with the mission &amp; there was no time to write a letter.</p>
+      <p>Yes, it is truly wonderful, as you say, that 2000 Lushais should actually be in France today helping with us in our great struggle against the powers of evil. They form what is known as the “Lushai Labour Corps”. There are two missions working in Lushai, as I think you know — the Welsh in the north &amp; ourselves in the south. Both missions helped the government to recruit these 2000 men by putting at their disposal certain of their travelling evangelists who were well known over the country &amp; were trusted everywhere. These men did most valuable service, and the success of the scheme was largely due to their influence.</p>
+      <p>The government is treating these Lushai recruits very generously. They have good pay &amp; are accompanied by Officers who speak their language &amp; are known to be deeply interested in their welfare, &amp; when they get back to their country they have been promised exemption from enforced labour for the rest of their lives. This enforced labour us part of the taxes levied by the British Government on the Lushais. Each householder pays annually a [hut] tax of Rs 2/- &amp; works ten days for government. He is paid for this work at the usual rates, but it is compulsory, not voluntary, labour. No greater reward could possibly be given to any Lushai than perpetual exemption from this part of his taxes.</p>
+      <p>Amongst these 2000 Lushais there are 600 Christians, &amp;, as not a few of these are leading men in the different village churches both in north &amp; south Lushai, their absence is being keenly felt by the Christian community as a whole &amp; I have received many letters urging me to return as quickly as possible to help &amp; encourage them.</p>
+      <p>All being well I hope to sail from Marseilles on Sept. 9th, &amp; am trying to obtain a permit from Govt to visit the Lushais in France on my way across that country. They would be delighted to see me &amp; I should greatly like to have the pleasure of seeing them.</p>
+      <p>Thank you very much indeed for your kind gift of £10 to enable me to do something for their comfort in their strange surroundings. One of the Welsh missionaries from north Lushai (Rev D.E. Jones) has been made an officer of this Labour Corps, &amp; his wife, who has just returned to this country, is hoping to organise help for them. Warm clothing for the winter is what she thinks they need most. My wife is joining her in this project, and I suggest that the £10 which you have so kindly sent be used to help buy material for whatever garments these ladies decide upon making.  Mr Jones who is with them in France will know better than anybody what the men most need.</p>
+      <p>We have not been able yet to establish communication between ourselves &amp; the Lushai Labour Corps. We have received many letters from them all right, but our letters to them have failed to be delivered up to date, because they have been unable to give us their correct postal address. They have now settled down to work, however, and we are hopeful that the last address sent to us is correct. Even Mrs Jones had not been able to get a letter through to her husband when she wrote last, &amp; she had been a month in this country then, &amp; he had been 3 weeks in France. He had not heard from her since her departure from Bombay. Her ship was wrecked off the coast of Italy—struck a rock—but all were landed safely at Naples &amp; got home overland. Mr Jones will probably have heard of the wreck, but will be anxious as to the fate of his wife &amp; wonder why he has never heard from her.</p>
+      <p>I was very glad to hear from Colonel Shakespear about the proposed memorial to Colonel Lewin at Demagiri. It is a splendid idea &amp; if he can make any use of me out there to help see the project carried through successfully I shall be delighted to do all in my power. It will be a great pleasure to me to run down to Parkhurst one day early in August, as you suggest, &amp; talk the matter over with you. I shall be free on Wednesday 8th August &amp; any day after, excepting Saturdays &amp; Sundays. I see that there is a bus — service No. 107 — running from Clapham Common to Dorking, &amp; if fine, I propose to come by it as far as Dorking &amp; catch the 3.37 train from there to Gomshall, arriving at that station at 3.51, if that would be quite convenient to you. I should very much like Mrs Lorrain to meet you. May I bring here with me when I come? We shall look forward to hearing from you as to what day will suit you best.</p>
+      <p>I can manage to be in London to meet you ate the Artists’ Studio any of the following dates July 26, 28, 30, 31 Aug 1, 2, 4 or any date after Aug 8th (inclusive) excepting Saturdays &amp; Sundays. I should very much like to see the medallion &amp; tablet which are being made. As Mrs Lorrain &amp; I are not just now staying with my parents at the Anerley address, it will save delay if you will kindly address me at the flat in which we are living.</p>
+      <p>147, Casewick Road, West Norwood, London. S.E. 27.</p>
+      <p>With kind regards &amp; many thanks for your kindness, Yours very sincerely, J.H. Lorrain.</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/14">Screen Shot 2021-05-26 at 2.43.49 pm.png</ref> (image/png)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>Senate House Library, University of London, MS 811/IV/65/7</cell></row><row><cell>Letter Author</cell><cell>James Herbert Lorrain</cell></row><row><cell>Place written</cell><cell>St Aubyns, 65 Croydon Road, Anerley, London</cell></row><row><cell>Date written</cell><cell>21 July 1917</cell></row><row><cell>Letter Addressee</cell><cell>Mrs [Margaret] Lewin</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Bombay">Bombay</ref>, <ref target="search?q=Christians">Christians</ref>, <ref target="search?q=Colonel John Shakespear (1861-1942)">Colonel John Shakespear (1861-1942)</ref>, <ref target="search?q=D.E. Jones">D.E. Jones</ref>, <ref target="search?q=Demagiri">Demagiri</ref>, <ref target="search?q=France">France</ref>, <ref target="search?q=James Herbert Lorrain (1870-1944)">James Herbert Lorrain (1870-1944)</ref>, <ref target="search?q=language">language</ref>, <ref target="search?q=Lushai Labour Corps">Lushai Labour Corps</ref>, <ref target="search?q=Lushais">Lushais</ref>, <ref target="search?q=Margaret Lewin (1843-1929)">Margaret Lewin (1843-1929)</ref>, <ref target="search?q=Marseille">Marseille</ref>, <ref target="search?q=shipwreck">shipwreck</ref>, <ref target="search?q=taxes">taxes</ref>, <ref target="search?q=Thomas Herbert Lewin (1839-1916)">Thomas Herbert Lewin (1839-1916)</ref>, <ref target="search?q=Tlabung">Tlabung</ref>, <ref target="search?q=Welsh mission">Welsh mission</ref>, <ref target="search?q=World War 1">World War 1</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/22">https://sdad.omeka.net/items/show/22</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

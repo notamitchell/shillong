@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Letter:  John Gibson  to Nathaniel Wallich, 15 August 1836</title>
+        <author>John Gibson</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Letter-John-Gibson-to-Nathaniel-Wallich-15-August-1836</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/185</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Letter:  John Gibson  to Nathaniel Wallich, 15 August 1836</placeName>
+        <location>
+          <geo>25.283797 91.719360</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Devonshire-Manuscripts-Collection-Chatsworth-Bakewell-Derbyshire-UK"><desc>Devonshire Manuscripts Collection, Chatsworth, Bakewell, Derbyshire UK</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>I received your kind letter yesterday dated 8 August, containing a package of seeds of the Pinus deodara for Mr Inglis. The plants which you sent by me for Mr Inglis arrived in a very good state. I planted them for him...</p>
+      <p>I am now happy to inform you of our very successful and interesting operations. I must say they surpass all of my expectations in every form[.] You will be surprized to hear that we have already made a very extensive collection of plants, principally of Orchideae, and of these we have collected no less than 50 species some of which are beautiful beyond description or comparison. And of the most beautiful tribe you call Aereyanthus I have found 4 species one of which bears yellow flowers, I have them all in flower in my veranda packed up in moss — it is impossible for me to describe their beauty &amp; elegance, but this you are perfectly acquainted with I know of no place so suitable to their habit as the stove at <hi rend="underline">Chatsworth</hi> (that’s the place).</p>
+      <p>The shrubs and trees are of a very interesting nature. Some of them as well as curious are particularly interesting and beautiful and will be valuable in any form in England. There are several curious shrubs which grow upon Trees and Rocks. They form a sort of Calosity [sic] or substance at the root. This is strange to me. The flowers of one of them are exquisitely beautiful, of which I send you a small specimen in flower. I shall make a large collection of all the shrubs.</p>
+      <p>The herbaceous plants and annuals are very fine. They are now all in flower, the harvest of these I expect to reap in about a month, indeed several are now in seed but the weather being so incessantly wet, there is little chance until a change takes place, even for a few days.</p>
+      <p>I am delighted beyond every-thing to see such a grand display of the vegitable [sic] kingdom. I find something new every day, which not only affords me pleasure and encouragement now, but to look forward to the time when the great satisfaction of having these Rarities in England, to arrive which will give my Employer so much pleasure and satisfaction. This is the point I am so anxious to accomplish. Would it be possible to send to England, in a living state, the most superb Tree fern which is so common here and so fine. I think if they where [sic] taken up when in their Torpid state and packed in wooden boxes and immediately shipped for England they would arrive in a living state. To see one of those large specimens in a Stove in England, exhibiting its fine foliage of such extraordinary magnitude would be a real enchantment, particularly to the Duke of Devonshire. I have great trouble in drying the specimens of the Plants. The only means are artificially by the fire — but by these means we are very successful. To render it less troublesome I find it will be best to put the whole of them together, and my little collection to be separated at the Botanical Garden afterwards, as it is double the trouble to make separate collections here. I am rather anxious to do this if you are agreeable. I have taken the whole of drying the Ferns &amp; Mosses upon myself. They are very interesting. Shall you require a great number of each of them. I have so far dried about 8 specimens of each of these. The Duke when I left Chatsworth was forming an Herbarium of British and Exotic Plants likewise.</p>
+      <p>The method of preparing the Orchidaceous plants to carry them to Calcutta. I tie a little moss round each of their roots, and am getting shallow baskets made to plunge them in, each basket will hold from 40 to 50 Plants, and will be easily carried down the hills by one man. I shall plunge the plants in moss level with the rim of the baskets, and support the plants with sticks, so that they may be turned about in any way with-out being broken. This is the same method as practised in England by the Nurserymen &amp;c.</p>
+      <p>The plants will grow and be in beautiful order when they arrive at Calcutta. These baskets can only be sent in boats. Mr Hy Inglis informed me that there would be an opportunity of sending a great quantity on the 1st of next month to Calcutta, as there would be an empty boat going from hence on his account, and likewise on the first of every month. This is a grand opportunity. I have not got a sufficient stack of seeds to commence sending by the Dack at present, or at least to send successively, but I shall send one tomorrow for the first. It will be a package of the seeds of Lawsonia inermis, and afterwards some small Orchideous plants.</p>
+      <p>...</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/166">20.pdf</ref> (application/pdf)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 20-21 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>15 August 1836</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell>John Gibson</cell></row><row><cell>Place written</cell><cell>Chirra-pungie</cell></row><row><cell>Date written</cell><cell>15 August 1836</cell></row><row><cell>Letter Addressee</cell><cell>Nathaniel Wallich</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=Harry Inglis">Harry Inglis</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=Sohra">Sohra</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/185">https://sdad.omeka.net/items/show/185</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

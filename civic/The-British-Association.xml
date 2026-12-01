@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>The British Association</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">The-British-Association</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/128</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">The British Association</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Newspaper-extracts"><desc>Newspaper extracts</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>THE BRITISH ASSOCIATION The Congress of the British Association was opened at Norwich, on Wednesday, under the presidency of Dr. Hooker, who delivered an exceedingly able and interesting inaugural address, the major portion of which was devoted to an exposition of Mr. Darwin's theories. Dr. Hooker began by alluding to it being thirty years since he first attended a meeting of the Association at Newcastle, in 1838; when it was resolved to induce the Government to send an expedition to the Antarctic Circle, which was effected, and he accompanied it, and had a share in the discovery of the Antarctic continent, the Southern Magnetic Poles, the Polar Barrier, and the ice-clad volcanoes of Victoria Land. He stated that he proposed to remark on the great advances made in botany in the last few years, with a divergence into Darwinism, after which he would allude to the early history of mankind. His first duty as president would be to introduce to the Association the members of the International Congress of Pre-historic Archaeology then assembled in Norwich. Next he brought forward the subject of the efforts of a committee of the Council to induce the Secretary for India to adopt active measures to obtain reports on the physical form, manners, and customs of the indigenous population of India, and especially of those tribes which are still in the habit of erecting Megalethic monuments; and he pointed out that within 300 miles of the capital of British India there is a tribe of semi-savages who erect dolmens, menares, cysts, and cromlechs, almost as gigantic as the Druidical remains of Europe. Some interesting accounts of the habits and customs of this Khasis people of East Bengal were given, and the President next proceeded to detail the proceedings of a committee of the Association in reference to obtaining the placing of the natural history collections of the British Museum under one central management, and so arranged that they may be utilised in teaching the elements of zoology and physiology, while some assistance in this regard should be given to provincial and local museums …</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Newspaper-Article">Newspaper Article</ref></cell></row><row><cell>Source</cell><cell><hi rend="italic">Sheffield Independent</hi>, 21 Aug. 1868, p. 3. British Library Newspapers.</cell></row><row><cell>Date</cell><cell>21 August 1868</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Date Published</cell><cell>21 August 1868</cell></row><row><cell>Title of Article</cell><cell>The British Association</cell></row><row><cell>Name of Newspaper or Journal</cell><cell><hi rend="italic">Sheffield Independent</hi></cell></row><row><cell>Tags</cell><cell><ref target="search?q=Dr Hooker">Dr Hooker</ref>, <ref target="search?q=Khasis">Khasis</ref>, <ref target="search?q=mawbynna">mawbynna</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/128">https://sdad.omeka.net/items/show/128</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

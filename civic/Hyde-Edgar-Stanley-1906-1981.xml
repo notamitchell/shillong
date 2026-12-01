@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="person" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hyde, Edgar Stanley (1906-1981)</title>
+        <author>Andrew May</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Hyde-Edgar-Stanley-1906-1981</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/100</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="subject">
+        <persName type="main">Hyde, Edgar Stanley (1906-1981)</persName>
+      </person>
+    </listPerson>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-People"><desc>People</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Biographical Text</head>
+      <p>Colonel Edgar Stanley Hyde (1906-1981)</p>
+      <p>1906 b. Ashton Under Lyne, Lancashire, England, son of Harry and Mary Hyde</p>
+      <p>1926 BA (Cambridge)</p>
+      <p>MA (Cantab.)</p>
+      <p>1928-47 I.C.S.</p>
+      <p>Joined ICS 10 October 1928</p>
+      <p>Arrived 30 November 1928</p>
+      <p>1932 Married Carol Brown (Wirral, Cheshire, England)</p>
+      <p>1935-1944 Bastar State, Berar and Central Provinces</p>
+      <p>1981 d. 6 February, Birkenhead, Merseyside, England</p>
+      <p>Christian</p>
+      <p>son <ref target="civic?id=Park-at-Shillong-Wards-Lake-1939-small-boy-RA-Hyde-son-of-Edgar">R.A. Hyde</ref></p>
+      <p><hi rend="underline">Sources and References</hi></p>
+      <p><ref target="https://www.s-asian.cam.ac.uk/archive/papers/collection/hyde-es/">Relevant papers are located in the University of Cambridge Centre of South Asian Studies Archive</ref> “relating to E.S. Hyde’s work in the I.C.S., in particular to his work on census data collection. He also spent much of his time in India investigating the plight of ‘aboriginals’ and scheduled castes, and looking into methods of famine relief”.</p>
+      <p>Mss Eur F180/43, British Library: Asian and African Studies (Mss Eur F180 - Collection of memoirs by former members of the Indian Civil Service chiefly relating to their experience of district administration 1930-1947)</p>
+      <p><hi rend="italic">Times</hi>, 12 May 1981, p. 24 (death notice)</p>
+      <p><ref target="https://archive.org/details/in.ernet.dli.2015.101938"><hi rend="italic">History of Services of Gazetted Officers in the Civil Department in the Central Provinces Corrected up to 1st July 1930</hi> (Nagpur: Central Provinces Government Press)</ref>, p. 87.</p>
+      <p>Veena Hariharan, ‘At Home in the Empire: Reading Colonial Home Movies—The Hyde Collection (1928–1937)’, BioScope: South Asian Screen Studies 5, 1 (2014):49-61. doi:10.1177/0974927614531360</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/98">HydeES.jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>6 February 1906</cell></row><row><cell>Birthplace</cell><cell>England</cell></row><row><cell>Death Date</cell><cell>10 May 1981</cell></row><row><cell>Occupation</cell><cell>Indian Civil Service</cell></row><row><cell>Rights</cell><cell>With permission, Diana Dean</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Edgar Stanley Hyde (1906-1981)">Edgar Stanley Hyde (1906-1981)</ref>, <ref target="search?q=Indian Civil Service">Indian Civil Service</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/100">https://sdad.omeka.net/items/show/100</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

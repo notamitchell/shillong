@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="person" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lish, Alexander Burgh (1814-1852)</title>
+        <author>Andrew May</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Lish-Alexander-Burgh-1814-1852</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/19</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-23" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="subject">
+        <persName type="main">Lish, Alexander Burgh (1814-1852)</persName>
+      </person>
+    </listPerson>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-People"><desc>People</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Biographical Text</head>
+      <p>Alexander Burgh Lish, born 30 April 1814, son of John Lish and Mary (nee Burgh). Baptised firstly on 15 January 1815 at Calcutta and later, as a Baptist, on 26 April 1829, aged 14. Became a missionary for the Baptist Missionary Society in 1831. Reverend A.B. Lish of Cherrapongee was married at Calcutta on 12 January 1836 to Eliza Sophia Marston. Lish died on 14 October 1852 in Agra.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>30 April 1814</cell></row><row><cell>Death Date</cell><cell>14 October 1852</cell></row><row><cell>Occupation</cell><cell>Baptist missionary</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/19">https://sdad.omeka.net/items/show/19</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Letter: Dr Nathaniel Wallich to Duke of Devonshire, 18 January 1837</title>
+        <author>Dr Nathaniel Wallich</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-18-January-1837</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/200</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Letter: Dr Nathaniel Wallich to Duke of Devonshire, 18 January 1837</placeName>
+        <location>
+          <geo>22.572672 88.363882</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Devonshire-Manuscripts-Collection-Chatsworth-Bakewell-Derbyshire-UK"><desc>Devonshire Manuscripts Collection, Chatsworth, Bakewell, Derbyshire UK</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>… at a place called Pundooa at the foot of Cherra Punji, and he speaks of his cargo with raptures…</p>
+      <p>I half envy Gibson. He goes home with gladness in his heart and I dare say satiated with India. I who have toiled and lingered there 30 years nearly, and still drag on several years longer; I may then perhaps be able to go home, provided I have not been sent to the endless home before hand; and really, in this existence of desolation &amp; sadness (for that is my portion) I very much question whether the latter is not preferable to the former contingency. My patience is well nigh extinct.</p>
+      <p>Forgive me, I entreat of you my Lord Duke, for the above digression, and graciously attribute it to my having so recently parted — for the 2 or 3 time—with all I care for on earth…</p>
+      <p>List of the contents of four cases addressed to his Grace the Duke of Devonshire and proceeding in the Roxburgh Castle under Capt Cumberlands care…</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/181">37.pdf</ref> (application/pdf)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 37 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>8 January 1837</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell>Dr Nathaniel Wallich</cell></row><row><cell>Place written</cell><cell>Botanic Garden, Calcutta</cell></row><row><cell>Date written</cell><cell>18 January 1837</cell></row><row><cell>Letter Addressee</cell><cell>Duke of Devonshire</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=Pandua (Bholaganj)">Pandua (Bholaganj)</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/200">https://sdad.omeka.net/items/show/200</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

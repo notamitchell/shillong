@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <!-- Placeholder banner: layered hills. Replace with a photograph from the
+       collection (and update styles/site.css) when images are migrated. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f3e46"/>
+      <stop offset="1" stop-color="#84a98c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <path d="M0 420 C200 360 340 400 520 340 S860 300 1040 350 1400 300 1600 340 V900 H0Z" fill="#52796f" opacity="0.55"/>
+  <path d="M0 520 C180 470 360 520 560 470 S900 430 1120 490 1420 450 1600 480 V900 H0Z" fill="#354f52" opacity="0.75"/>
+  <path d="M0 640 C220 590 420 650 640 600 S1000 570 1220 620 1480 590 1600 610 V900 H0Z" fill="#2f3e46"/>
+  <path d="M0 760 C260 720 520 780 800 740 S1300 720 1600 750 V900 H0Z" fill="#1b2a30"/>
+</svg>

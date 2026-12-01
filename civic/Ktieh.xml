@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ktieh</title>
+        <author>Desmond L. Kharmawphlang</author>
+        <respStmt key="community">
+          <resp>Credited as</resp>
+          <name>Community Contribution</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Ktieh</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/2158</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-12-03" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Ktieh</placeName>
+        <location>
+          <geo>25.569435 91.894436</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong-Community-Contributions"><desc>Digital Shillong Community Contributions</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>The marshy tract in Laitumkhrah known as 'ktieh' was partially drained when the St. Anthony's ground, now stadium, was created. Growing up as a boy in the early seventies, I remember there were very few houses in the ktieh area, one of which is the house, now building, of Kong Jrin that was Laitumkhrah's own version of Chinatown. The family, while being of the Marbaniang clan, had multiple inter-marriages with individuals of Chinese ancestry. The family started a restaurant named Golden Dragon and a string of other enterprises with Chinese names. I used to hear interesting anecdotes of Kong Jrin's tenants who boarded in rooms located on the ground floor of waking up in the morning only to step into ankle-deep water. The water had seeped into the rooms from the foundations and walls. In fact, it was widely believed by the people of Laitumkhrah that one portion of Kong Jrin's house had sunk and was slowly but surely sinking! The part of Ktieh close to the present Laitumkhrah main road was settled by the Pyngropes who were the leading suppliers of coal in those days and the Nonghuloo clan operated a rice shop and a very exclusive local liquor den. Bah John, another Chinese gentleman, ran his Bombay restaurant, famous for its big momos, opposite to the present-day post office. Till his passing, Bah John faithfully tuned his massive radio to Radio Peking. Another establishment was the Victory Restaurant whose Chinese proprietor was simply addressed as Baba. He married a woman of the Lyngwa clan and one of their talented sons, Sandy, started Shillong's first dancing school.</p>
+      <p>The other interesting establishments in the area were a karate school called Elite started by a woman instructor named Gita, a sawmill which doubled as a pony station, a bike-repair shop operated by a man simply called Muslim and Regal Sweets - yes, Regal started in Laitumkhrah before shifting to Police Bazar.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Date</cell><cell>3 December 2023</cell></row><row><cell>Geo Location</cell><cell>25.569435, 91.894436</cell></row><row><cell>Tags</cell><cell><ref target="search?q=1970s">1970s</ref>, <ref target="search?q=Chinatown">Chinatown</ref>, <ref target="search?q=Chinese">Chinese</ref>, <ref target="search?q=Ktieh">Ktieh</ref>, <ref target="search?q=Laitumkhrah">Laitumkhrah</ref>, <ref target="search?q=restaurants">restaurants</ref>, <ref target="search?q=St Anthony's College">St Anthony's College</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/2158">https://sdad.omeka.net/items/show/2158</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

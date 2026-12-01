@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Amateur Film of Iewduh (also known as Bura Bazaar) in 1930</title>
+        <author>Unknown</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Amateur-Film-of-Iewduh-also-known-as-Bura-Bazaar-in-1930</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/669</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-06" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Amateur Film of Iewduh (also known as Bura Bazaar) in 1930</placeName>
+        <location>
+          <geo>25.578857 91.877342</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>General views of Iewduh (also known as Bura Bazaar) in 1930 icluding of hawkers and vendors and customers.</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/262">IEWDUH 1930 small.mp4</ref> (video/mp4)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Moving-Image">Moving Image</ref></cell></row><row><cell>Subject</cell><cell>General views of Iewduh (also known as Bura Bazaar) in 1930</cell></row><row><cell>Source</cell><cell>Orphan image</cell></row><row><cell>Date</cell><cell>1930</cell></row><row><cell>Contributor</cell><cell>Tarun Bhartiya</cell></row><row><cell>Original Format</cell><cell>Film</cell></row><row><cell>Duration</cell><cell>3.59 minutes</cell></row><row><cell>Compression</cell><cell>MPEG-4</cell></row><row><cell>Transcription</cell><cell>Silent</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Burra Bazar">Burra Bazar</ref>, <ref target="search?q=film">film</ref>, <ref target="search?q=Iewduh">Iewduh</ref>, <ref target="search?q=Moving Image">Moving Image</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/669">https://sdad.omeka.net/items/show/669</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

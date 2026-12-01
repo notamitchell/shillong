@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pomreng</title>
+        <author>A.J. May</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Pomreng</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/222</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2022-04-06" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Pomreng</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Places"><desc>Places</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>Welsh missionary Thomas Jones spent his last days farming at a village called Pomreng, before he fled the Khasi Hills to his demise in Calcutta in 1849. The location remains something of a mystery, as there is no present-day village of that name. While sometimes confused with the village of Puriang—and at times rendered in colonial documents as Pomrang or Pomrong—it seems very likely that the village of Pomreng is located near to present-day Mawber.</p>
+      <p>The Pomreng farm was some kind of joint enterprise with Sylhet Judge Henry Stainforth (appointed to the Bengal Civil Service in 1823, officiating civil and session judge of Sylhet from April 1837). Stainforth himself dated the origins of the farm to 1845:</p>
+      <p>“four years ago I arranged for the erection of a Bungalow at Pomrong, but I have since visited it twice only, once for two days in Company with a friend, and on the second time with my family, being during an interval of the latter period at Cherra”</p>
+      <p><hi rend="italic">[Henry Stainforth, 4 October 1849, P/143/39]</hi></p>
+      <p>Having established the farm, Stainforth's professional duties seemed to have kept him from being as involved as he wished, which may explain why he brought Thomas Jones into the venture. Missionary Mary Lewis's later version of events seems to corroborate this. William and Mary Lewis had just returned to Nongsawlia from Calcutta where they had farewelled Ann Jones in early 1847 after the death of her husband Daniel on 2 December 1846.</p>
+      <p>"There were cows, horses, sheep, and big dogs; waiting to be sent to the farm at Pomreng, which Mr Stainforth Judge of Sylhet, had purchased and sent up to Nongsawlia, and which Mr T. Jones was superintending, and where he went to live, taking all the boys away from the school with him to Pomreng, for it was he who had the money to pay them for attending. … Mr Jones' farm did not answer. Mr Stainforth losing a very great deal of money by it. - The horses falling over some rocks, and breaking their legs. The tigers feasting on the cows &amp; sheep…"</p>
+      <p><hi rend="italic">['A brief narrative of the early life of William Lewis',</hi></p>
+      <p><hi rend="italic">NLW CMA 27,222 The Rev William and Mary Lewis 1841-1890]</hi></p>
+      <p>Thomas Jones went to Pomreng some time in 1846 or early 1847, and around March 1848 built a house at Mawkrih in Mylliem country near Shillong (rendered as “Mawkrap” in the original correspondence; located on the road from ‘Moolleem’ to ‘Moroprem’: ‘I have fixed upon going to live near “Shillong” on the road from “Sadew” to “Jewduh” and about half way between the two latter places’ <hi rend="italic">[Jones to Inglis, March 1848, IOR P/143/30, 23 August 1848, No. 62].</hi></p>
+      <p>At some point after charges had been levelled against Thomas Jones at Mawkrih, he moved his family back to the property at Pomreng. In 1849, four weeks after Frederick Lister had received the effective imprimatur from government to use whatever force deemed necessary to counter the obdurate Jones, a group of <hi rend="italic">sepoys</hi> from the Cherrapunji Court came to Pomreng looking for Jones. Pomreng was noted as being roughly a day’s journey from Nongkrem <hi rend="italic">[Lister to Gov, 29 July 1849, No. 94, IOR P/143/37]</hi>, and a day from Nartiang <hi rend="italic">[Thomas Jones, 4 June 1849, IOR P/143/34].</hi></p>
+      <p>Thomas Jones gives us a detailed description in his own words of Pomreng in the <hi rend="italic">Calcutta Christian Observer</hi> in 1848 (pp. 515-519):</p>
+      <p>"All the country to the north and east of Pomreng is admirably adapted for horticulture and agriculture, and there are a vast variety of elevations, so that all descriptions of products can be cultivated in the same neighbourhood, and a finer climate cannot be well conceived. The south-west monsoon does not reach us, and the rain comes in the way of reflex showers from the north, when the storm from the south-west ceases; besides it is very central to the population of the Hills. The west side of the valley of the "Umngot” is most convenient to the population of “Nougcrem” and “Mauliém,” and about “Jauduh,” but the east side of it is nearest the population of the “Jynteah,” and there would be within a few miles more people than are in the Hills to the westward. Both sides of the river and valley have their peculiar advantages, but at present I must stay at Pomreng; but I shall conduct all my operations with the view of finally settling on the east side of the valley, whenever I may have the means of building, &amp;c. there. The climate of those parts is totally different from that of Cherra.”</p>
+      <p>As I have previously noted: "Jones’s Pomreng experiment was an attempt to establish a new Christian settlement along explicitly Moravian principles. Jones had become increasingly frustrated with his dependence on voluntary subscriptions from Wales; the Cherrapunji missionaries had struggled for years to evangelise a circumforaneous people who lived in scattered settlements. At Pomreng, Jones wished to isolate the Khasis from their friends and families, and to feed and clothe them as an inducement to attend: ‘Not one of the better classes who do not take pay from us have ever stayed long enough to learn any thing of value to them’. Pomreng also had the advantage of being out of reach of the worst effects of the monsoon, though he was contemplating a further move to the east or Jaintia Hills side of the Um Ngot valley. For the moment he had ten boys, eight men and four women, splitting their time between classes and practical labour. One couple had been baptised, and the man conducted services in Jones’s absence. Counting Henry Stainforth’s employees, there would be around fifty Khasis at Sunday services. Apart from the business relationship with Stainforth, the 772 rupees raised towards the Pomreng experiment were funded primarily through regular donations from Henry Yule and Sylhet civil and sessions judge Fulwar Skipwith*, from Jones’s mother-in-law Susan Cattell, and from other employees of the Bengal Civil Service. Jones’s letter was effectively a call for further subscriptions to fund building works, tools and other supplies for his venture." <hi rend="italic">*Henry Yule’s second marriage in 1877 was to Mary Wilhelmina Skipwith, daughter of Fulwar Skipwith (civil and sessions judge at Sylhet).</hi></p>
+      <p>Andrew May, <hi rend="italic">Welsh missionaries and British imperialism</hi> (Manchester University Press, 2012), pp. 205-206.</p>
+      <p>Fulwar Skipwith was a subscriber to the Pomreng experiment; in 1900, a newspaper article recalled that Skipwith "imported, in Wardian cases, the plants of cherry, black white and red currents, putting the three latter down at Pomerang on the heights above Shillong" (<hi rend="italic">Civil &amp; Military Gazette</hi>, 8 August 1900).</p>
+      <p>After Thomas Jones died in 1849, there are further references to Pomreng in colonial sources. Naturalist J.D. Hooker (<hi rend="italic">Himalayan Journals, 1854</hi>) records that he stayed at Pomrang in 1850</p>
+      <p>"From Nonkreem we proceeded easterly to Pomrang, leaving Chillong hill on the north, and again crossing the Bega-panee, beyond which the sandstone appeared (strike north-east and dip north-west 60°); the soil was poor in the extreme; not an inhabitant or tree was to be seen throughout the grassy landscape, and hardly a bush, save an occasional rhododendron, dwarf oak, or <hi rend="italic">Pieris,</hi> barely a few inches high.</p>
+      <p>At Pomrang we took up our quarters in an excellent empty bungalow, built by Mr. Stainforth (Judge of Silhet), who kindly allowed us the use of it. Its elevation was 5,143 feet, and it occupied the eastern extremity of a lofty spur that overhangs the deep fir-clad valley of the Oongkot, dividing Khasia from Jyntea. The climate of Pomrang is so much cooler and less rainy than at Churra, that this place is more eligible for a station; but the soil is quite impracticable, there is an occasional scarcity of water, the pasture is wholly unsuited for cattle or sheep, and the distance from the plains is too great.</p>
+      <p>A beautiful view extends eastwards to the low Jyntea hills, backed by the blue mountains of Cachar, over the deep valley in front; to the northward, a few peaks of the Himalaya are seen, and westward is Chillong. We staid here till the 23rd September, and then proceeded south-eastward to Mooshye. The path descends into the valley of the Oongkot, passing the village of Pomrang, and then through woods of pine, <hi rend="italic">Gordonia,</hi> and oak, the latter closely resembling the English, and infested with galls."</p>
+      <p>Thomas Oldham's "On the geological structure of a portion of the Khasi Hills, Bengal" in <hi rend="italic">Memoirs of the Geological Survey of India</hi>, Volume I, (Calcutta: Government of India, 1859, p. 115) also gives some clues to Pomreng's location:</p>
+      <p>"Under the sandstones are highly micaceous and shining slates, with thick beds of hard gritty micaceous gneiss: numerous veins of quartz occur traversing the rocks, and large veins of granite also pierce them in many places. At Joowai village … these slaty beds dip as a mass to the S. and S. by E., at angles varying from 45° to 70°.</p>
+      <p>Similar rocks are seen wrapping round the edges of the granite about four miles East from Coote village; while between this and Pooring, largely crystalline greenstone crosses the valley. At this village itself (Pooring) the rocks are gritty gneiss in thick strong beds.</p>
+      <p>Descending from this into the Oomgot valley, we find hard close-grained siliceous slates, and thence towards Pomrong we have gneiss and micaceous slates in thick beds. These alternate continually, and are well seen in some of the river gorges, through which the feeders of the Oomgot pass: veins of quartz abound, and the rocks, although much contorted, have a general inclination to the North-West. Granite veins also occur."</p>
+      <p>A colour plate in Oldham's volume —“Geological map of part of the Khasi Hills” — shows the location of ‘Pomrong’.</p>
+      <p>In his quest to determine the exact location of Pomreng, Morning Star Sumer details (in an article published in <hi rend="italic">Mawphor</hi> and <hi rend="italic">The Shillong Times</hi> in 2010) a visit to Mawber, where older residents told stories of the ruins of old bungalows and other buildings being were removed to Mawber and repurposed for other buildings after Pomreng was abandoned. There was also evidence of tea plants growing in the vicinity. An 1863 article in <hi rend="italic">Times of India</hi> (22 June 1863) had noted that Stainforth's former farm at 'Pomriang' had been later converted into 'a thriving tea plantation'.</p>
+      <p>It thus seems likely that the old village of Pomreng was located somewhere near the present village of Mawber — to the east of ‘Pooring’; roughly equidistant between Nongkrem and Nartiang; and located on the west side of the Um Ngot valley.</p>
+      <head>Files (3, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/201">Jones1858.pdf</ref> (application/pdf)</item><item><ref target="https://sdad.omeka.net/files/show/202">Detail, Map from Thomas Oldham, "On the geological structure of a portion of the Khasi Hills, Bengal" in  Memoirs of the Geological Survey of India, Volume I  (Calcutta: Government of India, 1859).</ref> (image/jpeg)</item><item><ref target="https://sdad.omeka.net/files/show/203">Map showing location of Mawber.</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Place">Place</ref></cell></row><row><cell>Contributor</cell><cell>A.J. May</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Pomreng">Pomreng</ref>, <ref target="search?q=Thomas Jones (1810-1849)">Thomas Jones (1810-1849)</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/222">https://sdad.omeka.net/items/show/222</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

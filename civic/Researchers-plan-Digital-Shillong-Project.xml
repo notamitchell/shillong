@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Researchers plan ‘Digital Shillong Project’</title>
+        <author>Our Reporter,  The Shillong Times</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Researchers-plan-Digital-Shillong-Project</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/750</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-13" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Researchers plan ‘Digital Shillong Project’</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-News-Events-Media"><desc>News, Events, Media</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>Shillong, Nov 12: A group of researchers has come together to work on a community based pilot project to develop a website which aimed to preserve the rich history of Shillong.</p>
+      <p>The ‘Digital Shillong Project’ which is taken up under the ‘Sdad’ initiative is an ongoing collaboration of scholars from the University of Melbourne, scholars and practitioners in Meghalaya and elsewhere to share research data and build a repository of archives, stories and images exploring the history and heritage of the Khasi Hills.</p>
+      <p>Fulled by the Unnati Research Collaboration Grant from the Australia India Institute and supported by the Australian Government Department of Education, Digital Shillong project unfolds as a collaborative venture between researchers in Shillong and Australia.</p>
+      <p>Partners include the University of Melbourne, INTACH Meghalaya, and The Northeast India AV Archive.</p>
+      <p>The interdisciplinary team, comprising historians, artists, archivists, urban heritage professionals, and data scientists, shares a collective passion for exploring how communities narrate, preserve, and commemorate their histories.</p>
+      <p>The project envisions an online urban encyclopedia featuring a map of Shillong, curated collections of stories and memories contributing to the collaborative digital heritage database, emphasizing the significance of impressions and every nuanced detail of the city.</p>
+      <p>Using innovative digital humanities tools, ‘Digital Shillong’ will develop an interactive online gateway to the history of Shillong, a publicly accessible website will integrate</p>
+      <p>historical maps, a selection of geo and temporally located cultural heritage sites, with annotated cultural summaries, links to datasets, historical and contemporary images, and the capacity for crowd sourced data.</p>
+      <p>It aimed to expand the potential of digital platforms to inform and impact in a real way our understandings of sustainable tourism, community, heritage, urban planning and place making.</p>
+      <p>The key figures within the project team include NEHU faculty, Professor Desmond Kharmawphlang, Meghalaya Chapter of INTACH convener, Dr Madeline Tham, Nathaniel Majaw from Northeast India Audio-Visual Archive, Prof J May, Dr Mitchell Harrop, and Dr Henry Reese (all from the University of Melbourne).</p>
+      <p>“We are working on a pilot project to develop a website called Digital Shillong. We want to encourage people to share and contribute stories about favorite places inside of Shillong through this project,” Prof May who is spearheading the project said.</p>
+      <p>Meanwhile, Prof Kharmawphlang said that the idea germinated in Melbourne in 2018 when he was visiting fellow faculty at the University of Melbourne.</p>
+      <p>“During my stay there, we had a broad discussion how things could be digitize and we hit up upon this name “Sdad” which is a Khasi word for confluence junction or confluence and connotes the cultural value when different people come together in place to share stories about the past that inform the present and shape the future,” he said.</p>
+      <p>He said that people can contribute to the system which they are developing if they have anecdote, small story or even photographs.</p>
+      <p>“We are fine tuning the system and we are hoping to get a positive response to this small initiative,” Prof Kharmawphlang said.</p>
+      <p>The NEHU faculty said that the people who are involve in the project shared common interest in the way that communities narrate, preserve and remember their histories.</p>
+      <head>Details</head>
+      <table><row><cell>Source</cell><cell><ref target="https://theshillongtimes.com/2023/11/13/researchers-plan-digital-shillong-project/"><hi rend="italic">The Shillong Times</hi>, online edition, 13 November 2023.</ref></cell></row><row><cell>Publisher</cell><cell>The Shillong Times</cell></row><row><cell>Date</cell><cell>13 November 2023</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/750">https://sdad.omeka.net/items/show/750</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

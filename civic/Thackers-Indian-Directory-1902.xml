@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Thacker's Indian Directory 1902</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Thackers-Indian-Directory-1902</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/278</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-08-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Thacker's Indian Directory 1902</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="references" active="#subject" passive="civic?id=Northbrook-Road"><desc>Northbrook Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Temple-Road"><desc>Temple Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Stores-Road"><desc>Stores Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Jowai-Road"><desc>Jowai Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Trevors-Lane"><desc>Trevor's Lane</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Crinoline-Falls-Road"><desc>Crinoline Falls Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Level-Road"><desc>Level Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Bonnie-Brae-Road"><desc>Bonnie Brae Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Keatinge-Road"><desc>Keatinge Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Laban"><desc>Laban</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=West-of-Laban"><desc>West of Laban</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Kelsall-Road"><desc>Kelsall Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Bishop-Cottons-Road"><desc>Bishop Cotton's Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Bivar-Road"><desc>Bivar Road</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Levelet"><desc>Levelet</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Groveside"><desc>Groveside</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Cricket-View"><desc>Cricket View</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Mable-Bowers"><desc>Mable Bowers</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Senge-Villa"><desc>Senge Villa</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Dunoon"><desc>Dunoon</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Dahlia-Cottage"><desc>Dahlia Cottage</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Roseneath"><desc>Roseneath</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Belleview-No-1"><desc>Belleview, No. 1</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Cowley-Castle"><desc>Cowley Castle</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Deka-Chang"><desc>Deka Chang</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Foornori"><desc>Foornori</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Garrowblagh"><desc>Garrowblagh</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Hope-House"><desc>Hope House</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Lakreka"><desc>Lakreka</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=La-Beau-Cage"><desc>La Beau Cage</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Lucky-Cottage"><desc>Lucky Cottage</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Mansfield"><desc>Mansfield</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Rosewood"><desc>Rosewood</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Strawberry-Castle"><desc>Strawberry Castle</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=The-Retreat"><desc>The Retreat</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Woodbine-Cottage"><desc>Woodbine Cottage</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Elderslie"><desc>Elderslie</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Bonnie-Brae-House"><desc>Bonnie Brae House</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Prospect-Cottage"><desc>Prospect Cottage</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Prospect-Lodge"><desc>Prospect Lodge</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=High-Winds"><desc>High Winds</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Hope-Cottage"><desc>Hope Cottage</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=The-Noresk"><desc>The Noresk</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Directories"><desc>Directories</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Book">Book</ref></cell></row><row><cell>Date</cell><cell>1902</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/278">https://sdad.omeka.net/items/show/278</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

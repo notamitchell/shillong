@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>A.A. Guedetti &amp; sons, Italian bakers</title>
+        <respStmt key="community">
+          <resp>Credited as</resp>
+          <name>Community Contribution</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">AA-Guedetti-sons-Italian-bakers</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/671</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-06" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">A.A. Guedetti &amp; sons, Italian bakers</placeName>
+        <location>
+          <geo>25.569810 91.898200</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="references" active="#subject" passive="civic?id=Guidettis"><desc>Guidetti's</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong-Community-Contributions"><desc>Digital Shillong Community Contributions</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>A bakery in Laitumkhrah, Shillong. They also had a book lending library.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Geo Location</cell><cell>25.56981, 91.89820</cell></row><row><cell>Tags</cell><cell><ref target="search?q=bakers">bakers</ref>, <ref target="search?q=Italians">Italians</ref>, <ref target="search?q=Laitumkhrah">Laitumkhrah</ref>, <ref target="search?q=library">library</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/671">https://sdad.omeka.net/items/show/671</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

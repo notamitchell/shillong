@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Letter:  John Gibson  to Joseph Paxton, 12 September 1835</title>
+        <author>John Gibson</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Letter-John-Gibson-to-Joseph-Paxton-12-September-1835</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/170</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">Letter:  John Gibson  to Joseph Paxton, 12 September 1835</placeName>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Devonshire-Manuscripts-Collection-Chatsworth-Bakewell-Derbyshire-UK"><desc>Devonshire Manuscripts Collection, Chatsworth, Bakewell, Derbyshire UK</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Text</head>
+      <p>Sir</p>
+      <p>I should have written to you sooner but as the Duke is come to Chatsworth he will tell you how things are about to be settled. I have seen Lord Auckland once he is a particular nice man. The plants that we are taking out are principally medical plants &amp; fruit trees. Mr Anderson at the Physic Garden Chelsea is supplying Lord Auckland with these medical plants. The fruits and likewise a quantity of seeds are to be sent from the H. Society.</p>
+      <p>...</p>
+      <p>Monday week is the day appointed for clearing out of the river for Portsmouth as Lord Auckland and suit embarks there.</p>
+      <p>...</p>
+      <p>Dr Lindley recommends to the Duke a new kind of packing case, without which he doubts my success. This kind of packing case has been sent from the tropics with the greatest success the plants having arrived in the finest order and have again been sent from England to other parts of the tropics with equal success according to the statement of Mr Loddige who is the person that received and sent them back, and is now making use of the same kind of case universally. I have had some talk with him about it. The description of the case is this, in the first place they are [stiled] in tight boxes the tops are screwed on and the plants are never allowed to get any water or air after being well watered when first put in the case, as that water evaporates without escaping from the box and condenses — it is said that it is found to be a sufficient supply during the voyage. It is the same form as the common Indian case, but there is a slide at the end, when open it has the appearance of a dog kennel, this is to admit the plants as the tops are to be screwed on. But in large cases the plants are put in before the top is fixed. The top is to be glaised with the fragments of plate glass and made air tight. But Loddige is sending some away that are glaised with common glass and covers the whole of the top with wire protectors which has almost the same effect as plate glass as the latter is found too expensive, but still is recommended and preferred. I wish to have your opinion on the subject, as the Duke has given orders for one to be made for trial.</p>
+      <p>...</p>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/150">03.pdf</ref> (application/pdf)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 3 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>12 September 1835</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell><ref target="https://sdad.omeka.net/items/show/165">John Gibson</ref></cell></row><row><cell>Place written</cell><cell>Chiswick Garden</cell></row><row><cell>Date written</cell><cell>12 September 1835</cell></row><row><cell>Letter Addressee</cell><cell>Joseph Paxton</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=Wardian cases">Wardian cases</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/170">https://sdad.omeka.net/items/show/170</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

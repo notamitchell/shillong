@@ -2,13 +2,13 @@
 layout: default
 ---
 <section class="search-page" id="searchPage">
-  <h1 class="search-title">Search Carlton Common Ground</h1>
-  <p class="search-lede">Entries, the Sands &amp; McDougall directories and the electoral rolls, 1857–1945.</p>
+  <h1 class="search-title">Search Digital Shillong</h1>
+  <p class="search-lede">Every entry, collection and tag from the Shillong Digital Archives Directory.</p>
 
   <form class="search-box" id="searchForm" role="search">
     <label for="searchInput" class="visually-hidden">Search</label>
     <input type="search" id="searchInput" name="q" autocomplete="off"
-           placeholder="A name, business, trade or street" aria-describedby="searchStatus">
+           placeholder="A place, person, community or topic" aria-describedby="searchStatus">
     <button type="submit">Search</button>
   </form>
 
@@ -21,7 +21,8 @@ layout: default
     <label class="chip"><input type="radio" name="kind" value="topic"><span>Topics</span></label>
   </fieldset>
 
-  <div class="search-filters" id="searchFilters">
+  <!-- Directory and electoral-roll filters: Carlton only, kept for search.js -->
+  <div class="search-filters" id="searchFilters" hidden style="display:none">
     <div class="search-tabs" role="group" aria-label="Show">
       <button type="button" data-src="all" aria-pressed="true">All</button>
       <button type="button" data-src="entries">Entries <span data-count="entries"></span></button>
@@ -46,7 +47,7 @@ layout: default
 
 <script>
   // Every published entry, listed by Jekyll at build time.
-  window.ENTRY_FILES = [{% for f in site.static_files %}{% if f.path contains '/civic/' and f.extname == '.xml' %}{% unless site.site_pages contains f.basename %}"{{ f.basename }}",{% endunless %}{% endif %}{% endfor %}];
+  window.ENTRIES_V = '{{ site.time | date: "%s" }}';
 </script>
 <script src="scripts/data.js?v={{ site.time | date: '%s' }}"></script>
 <script src="scripts/vendor/minisearch.min.js"></script>

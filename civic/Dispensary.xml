@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="org" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dispensary</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Dispensary</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/693</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2023-11-07" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listOrg>
+      <org xml:id="subject">
+        <orgName type="main">Dispensary</orgName>
+        <place type="location">
+          <placeName>25.576073235946733, 91.88261274385356</placeName>
+          <location>
+            <geo>25.576073 91.882613</geo>
+          </location>
+        </place>
+      </org>
+    </listOrg>
+    <listRelation>
+      <relation name="is-referenced-by" active="#subject" passive="civic?id=1880-Sketch-Map-of-Shillong"><desc>1880 Sketch Map of Shillong</desc></relation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-Digital-Shillong"><desc>Digital Shillong</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <p>This is a stub entry - you can help us to add further information through a <ref target="index">Community Contribution</ref> or via Comments at the bottom of the page.</p>
+      <p>The listed Geo Location is approximate, based on historical maps which are sometimes hand-drawn.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Dispensary">Dispensary</ref></cell></row><row><cell>Source</cell><cell>This place was featured on the 1880 Sketch Map of Shillong. In the 1880 sketch map Dispensary is shown near an intersection of Jail Road, Thannah Road, Rowlatt Road, Keatinge Road and other unlabelled roads.</cell></row><row><cell>Geo Location</cell><cell>25.576073235946733, 91.88261274385356</cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/693">https://sdad.omeka.net/items/show/693</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

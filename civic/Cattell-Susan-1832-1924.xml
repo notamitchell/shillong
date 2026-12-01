@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="person" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Cattell, Susan (1832-1924)</title>
+        <author>Andrew May</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Cattell-Susan-1832-1924</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/5</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-05-20" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="subject">
+        <persName type="main">Cattell, Susan (1832-1924)</persName>
+      </person>
+    </listPerson>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-People"><desc>People</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Biographical Text</head>
+      <p>Born 7 Dec 1832 and baptised 25 Jun 1837 at Calcutta Cathedral.  Was a witness at the marriage of Emma Jane Cattell and Charles Mackay in 1850.  Married 17 Nov 1852 at Sylhet by Anthony Garstin and the witnesses were Susan Elizabeth Cattell, M Shawe, H M Scott and Fulwar Skipwith.  Came to England from India about 1859 and lived at Woolwich.  In 1871, she was living at 11 Woolwich Common with her family, housekeeper, two maids and a nurse.  About 1875, she moved to Weybridge.  Died 12 Apr 1924 at Cherrahurst, Weybridge, the cause of death being influenza.</p>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>7 December 1832</cell></row><row><cell>Birthplace</cell><cell>Calcutta</cell></row><row><cell>Death Date</cell><cell>12 April 1924</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Susan Cattell">Susan Cattell</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/5">https://sdad.omeka.net/items/show/5</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -63,7 +63,7 @@ function slugifyId(text) {
   const entryContainer = document.getElementById('encyclopedia-entry');
   if (isSitePage) {
     entryContainer.classList.add('site-page');
-    // Opened as civic?id=…: the "Carlton Common Ground" line above entries isn't wanted
+    // Opened as civic?id=…: the "Digital Shillong" line above entries isn't wanted
     if (!CONFIG.entryId) entryContainer.parentElement.querySelectorAll(':scope > h2').forEach((h) => h.remove());
   }
 
@@ -319,7 +319,7 @@ function slugifyId(text) {
       if (xml.documentElement && xml.documentElement.namespaceURI === TEIEntry.NS) {
         entryContainer.innerHTML = TEIEntry.render(text);
         const title = entryContainer.querySelector('h1')?.firstChild?.textContent.trim();
-        if (title && !CONFIG.entryId) document.title = `Carlton Common Ground - ${title}`;
+        if (title && !CONFIG.entryId) document.title = `Digital Shillong - ${title}`;
         // The byline is part of the rendered entry; authors also go in the page's metadata
         for (const author of xml.getElementsByTagNameNS(TEIEntry.NS, 'author')) {
           const meta = document.createElement('meta');
@@ -349,7 +349,7 @@ function slugifyId(text) {
         const fullName = givenName ? `${givenName} ${familyName}` : familyName;
 
         if (fullName) {
-          document.title = `Carlton Common Ground - ${fullName}`;
+          document.title = `Digital Shillong - ${fullName}`;
         }  
 
         const fromDate = xml.getElementsByTagNameNS(ns, "fromDate")[0]?.textContent || "";
@@ -511,4 +511,23 @@ function slugifyId(text) {
     showContributionForm(null, false);
   }
 
+</script>
+
+<!-- Shillong: "See on the map" for entries that had a location on the Omeka
+     site (data/places.json, written by tools/omeka_to_tei.py) -->
+<script>
+document.addEventListener('entry-rendered', async () => {
+  const id = {{ page.entry_id | jsonify }} || new URLSearchParams(location.search).get('id') || '';
+  const slug = id.replace(/\s+/g, '-').replace(/[^a-zA-Z0-9_\-]/g, '').replace(/\-\-+/g, '-');
+  try {
+    const places = await (await fetch('data/places.json')).json();
+    if (!places.some((p) => p.slug === slug)) return;
+    const h1 = document.querySelector('#encyclopedia-entry .pv-entry h1');
+    if (!h1 || document.querySelector('.entry-map-link')) return;
+    const p = document.createElement('p');
+    p.className = 'entry-map-link';
+    p.innerHTML = `<a href="map?entry=${encodeURIComponent(slug)}">See on the map →</a>`;
+    h1.after(p);
+  } catch (e) { /* no map link */ }
+}, { once: true });
 </script>

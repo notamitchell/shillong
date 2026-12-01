@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>"Gowhatty from the River. Assam"</title>
+        <author>Oscar Jean-Baptiste Mallitte (c.1829-1905)</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Gowhatty-from-the-River-Assam</idno>
+        <idno type="omeka">https://sdad.omeka.net/items/show/156</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2021-06-12" type="created">First published on the Omeka site (sdad.omeka.net).</change>
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="subject">
+        <placeName type="main">"Gowhatty from the River. Assam"</placeName>
+        <location>
+          <geo>26.180598 91.753943</geo>
+        </location>
+      </place>
+    </listPlace>
+    <listRelation>
+      <relation name="part-of" active="#subject" passive="civic?id=Collection-British-Library-London-UK"><desc>British Library, London, UK</desc></relation>
+    </listRelation>
+  </standOff>
+  <text>
+    <body>
+      <div>
+      <head>Files (1, still on the Omeka site)</head>
+      <list><item><ref target="https://sdad.omeka.net/files/show/136">019PHO000000913U00024000[SVC2].jpg</ref> (image/jpeg)</item></list>
+      <head>Details</head>
+      <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Photograph">Photograph</ref></cell></row><row><cell>Source</cell><cell>The British Library, Shelfmark: <ref target="http://www.bl.uk/onlinegallery/onlineex/apac/photocoll/g/largeimage57776.html">Photo 913/(24)</ref></cell></row><row><cell>Date</cell><cell>1860</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Format</cell><cell>Photographic print</cell></row><row><cell>Physical Dimensions</cell><cell>17.5 x 23.1 cm</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Brahmaputra River">Brahmaputra River</ref>, <ref target="search?q=Gauhati">Gauhati</ref>, <ref target="search?q=Oscar Jean-Baptiste Mallitte (c.1829-1905)">Oscar Jean-Baptiste Mallitte (c.1829-1905)</ref></cell></row></table>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/156">https://sdad.omeka.net/items/show/156</ref></bibl>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>
