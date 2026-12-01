@@ -4,12 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% if page.url == "/" %}Digital Shillong{% else %}Digital Shillong - {{ page.title }}{% endif %}</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="styles/site.css?v={{ site.time | date: '%s' }}">
     <!-- Visual refresh: layered over site.css (hierarchy, masthead, reading type, footer) -->
     <link rel="stylesheet" type="text/css" href="styles/refresh.css?v={{ site.time | date: '%s' }}">
+    <!-- Digital Shillong look: palette, self-hosted fonts, masthead, menus -->
+    <link rel="stylesheet" type="text/css" href="styles/theme.css?v={{ site.time | date: '%s' }}">
 </head>
     {% assign here = page.url | remove: '.html' %}
     <body class="{% if here == '/' or here == '/index' %}is-home{% else %}is-inner{% endif %}">

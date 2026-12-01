@@ -1,0 +1,338 @@
+/* ============================================================
+   DIGITAL SHILLONG THEME
+   Layered last, over site.css and refresh.css (which hold the
+   layout). This file sets the look: palette, type, masthead,
+   menus, entry furniture and footer.
+
+   Palette: taken from the hand-drawn Plan of the Cantonment of
+   Shillong. Parchment paper, iron-gall ink, the plan's madder-red
+   boundary lines and its blue-grey streams.
+   Type: Fraunces (display), Source Serif 4 (reading), Work Sans
+   (interface), all self-hosted in styles/fonts/ (SIL OFL).
+   ============================================================ */
+
+/* 1. FONTS ----------------------------------------------------------- */
+@font-face {
+    font-family: 'Fraunces';
+    src: url('fonts/fraunces-latin-wght-normal.woff2') format('woff2-variations');
+    font-weight: 100 900; font-style: normal; font-display: swap;
+}
+@font-face {
+    font-family: 'Fraunces';
+    src: url('fonts/fraunces-latin-wght-italic.woff2') format('woff2-variations');
+    font-weight: 100 900; font-style: italic; font-display: swap;
+}
+@font-face {
+    font-family: 'Source Serif 4';
+    src: url('fonts/source-serif-4-latin-wght-normal.woff2') format('woff2-variations');
+    font-weight: 200 900; font-style: normal; font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Source Serif 4';
+    src: url('fonts/source-serif-4-latin-ext-wght-normal.woff2') format('woff2-variations');
+    font-weight: 200 900; font-style: normal; font-display: swap;
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: 'Source Serif 4';
+    src: url('fonts/source-serif-4-latin-wght-italic.woff2') format('woff2-variations');
+    font-weight: 200 900; font-style: italic; font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Source Serif 4';
+    src: url('fonts/source-serif-4-latin-ext-wght-italic.woff2') format('woff2-variations');
+    font-weight: 200 900; font-style: italic; font-display: swap;
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: 'Work Sans';
+    src: url('fonts/work-sans-latin-wght-normal.woff2') format('woff2-variations');
+    font-weight: 100 900; font-style: normal; font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Work Sans';
+    src: url('fonts/work-sans-latin-ext-wght-normal.woff2') format('woff2-variations');
+    font-weight: 100 900; font-style: normal; font-display: swap;
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* 2. PALETTE --------------------------------------------------------- */
+:root {
+    /* Parchment */
+    --paper:        #f8f3e8;
+    --paper-deep:   #efe5d0;
+    --paper-line:   #dfd0b2;
+    --card:         #fffbf2;
+
+    /* Stream blue-grey: the old "sage" tints now come from the plan's rivers */
+    --sage-light:   #dfe6ec;
+    --sage:         #b9c7d3;
+    --sage-dark:    #8497a8;
+
+    /* Iron-gall ink */
+    --ink:          #22252e;
+    --ink-soft:     #434753;
+    --ink-faint:    #5f6370;
+    --ink-deepest:  #15171d;
+
+    /* Madder red: the plan's boundary lines (the old "moss" accent) */
+    --moss:         #a8402c;
+    --moss-deep:    #84301f;
+    --moss-bright:  #f2b9a6;
+
+    --river:        #3f5f7a;
+    --night:        #1d2733;   /* menu bar */
+
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-serif:   'Source Serif 4', Georgia, 'Times New Roman', serif;
+    --font-mono:    ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+    --font-ui:      'Work Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    --radius: 2px;
+    --shadow-card: 0 1px 0 rgba(34, 37, 46, 0.04), 0 6px 18px -8px rgba(34, 37, 46, 0.18);
+}
+
+body {
+    background-color: var(--paper);
+    color: var(--ink);
+}
+
+/* 3. MASTHEAD: the plan itself, as the Omeka site had "an old map of Shillong" */
+.banner-image {
+    background-image: url("../images/banner-plan.jpg");
+    background-position: center 40%;
+    filter: saturate(0.85) contrast(1.05);
+}
+.banner-container { background-color: var(--night); }
+.banner-container::after {
+    background:
+        linear-gradient(90deg, rgba(29, 39, 51, 0.82) 0%, rgba(29, 39, 51, 0.45) 45%, rgba(29, 39, 51, 0.1) 100%),
+        linear-gradient(180deg, rgba(29, 39, 51, 0) 40%, rgba(29, 39, 51, 0.55) 100%);
+}
+.is-inner .banner-container { height: 132px; }
+
+.site-title {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-variation-settings: "SOFT" 50, "opsz" 96;
+    letter-spacing: -0.015em;
+    color: #fffaf0;
+}
+.site-title:hover { color: #fff; }
+
+.site-tagline {
+    font-family: var(--font-serif);
+    color: #e9e1d0;
+}
+
+/* 4. MENUS ----------------------------------------------------------- */
+.main-nav {
+    background: var(--night);
+    border-top: 3px solid var(--moss);
+    box-shadow: none;
+}
+.nav-links li a {
+    font-family: var(--font-ui);
+    font-weight: 500;
+    font-size: 0.9rem;
+    letter-spacing: 0.01em;
+    color: #d5dbe2;
+}
+.nav-links li a:hover,
+.nav-links li a[aria-current="page"] { color: #fff; }
+.nav-links li a[aria-current="page"]::after,
+.nav-links li a:hover::after { background: var(--moss-bright); border-radius: 0; height: 3px; }
+.nav-links li a:hover:not([aria-current])::after { background: #6d7f92; }
+
+.sub-nav {
+    background: var(--paper-deep);
+    border-bottom: 1px solid var(--paper-line);
+}
+.sub-nav a {
+    font-family: var(--font-ui);
+    color: var(--river);
+    font-size: 0.82rem;
+}
+.sub-nav a:hover { color: var(--moss-deep); }
+
+/* Work-in-progress strip */
+.wip-notice { background: var(--card); border-bottom: 1px solid var(--paper-line); }
+.wip-notice p { font-family: var(--font-ui); color: var(--ink-faint); }
+.wip-badge { color: var(--moss-deep); border-color: var(--moss); border-radius: 0; }
+
+/* 5. TYPE ------------------------------------------------------------ */
+.main-content h1,
+.main-content .pv-entry h1,
+.main-content .site-page .pv-entry h1,
+.pv-entry h2,
+.site-page .pv-entry h2,
+.main-content > h2,
+.contribution-container h2 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-variation-settings: "SOFT" 30, "opsz" 72;
+    color: var(--ink);
+}
+.main-content h1,
+.main-content .pv-entry h1 { letter-spacing: -0.02em; }
+
+/* Under each title: a dashed red rule, like the plan's proposed boundary */
+.main-content h1::after {
+    width: 96px;
+    height: 0;
+    border-radius: 0;
+    background: none;
+    border-top: 3px dashed var(--moss);
+}
+
+.pv-entry h2,
+.main-content > h2 {
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--paper-line);
+}
+
+.pv-body p,
+.pv-body li,
+.main-content > p,
+.main-content > ul:not([class]) > li,
+.main-content > ol:not([class]) > li {
+    font-size: 1.08rem;
+    line-height: 1.7;
+    color: var(--ink);
+}
+
+.pv-entry a,
+.main-content a {
+    color: var(--river);
+    text-decoration-color: var(--sage);
+}
+.pv-entry a:hover,
+.main-content a:hover { color: var(--moss-deep); text-decoration-color: var(--moss); }
+
+/* 6. ENTRIES --------------------------------------------------------- */
+/* Entry type: a small-caps label with a red tick, not a pill */
+.pv-type {
+    padding: 0 0 0 14px;
+    background: none;
+    border-radius: 0;
+    border-left: 4px solid var(--moss);
+    color: var(--moss-deep);
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+}
+.pv-byline { font-style: italic; }
+
+.pv-facts,
+.pv-figure {
+    background: var(--card);
+    border: 1px solid var(--paper-line);
+    border-left: 4px solid var(--river);
+    border-radius: var(--radius);
+}
+.pv-facts dt { font-family: var(--font-ui); color: var(--river); }
+
+/* Details tables: ruled like a register */
+.pv-table table {
+    border-collapse: collapse;
+    background: var(--card);
+    font-family: var(--font-serif);
+}
+.pv-table td {
+    border: 0;
+    border-bottom: 1px solid var(--paper-line);
+    padding: 8px 12px;
+}
+.pv-table td:first-child {
+    width: 30%;
+    font-family: var(--font-ui);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--ink-faint);
+    background: var(--paper-deep);
+}
+
+.entry-map-link a { font-family: var(--font-ui); color: var(--moss-deep); }
+
+.contribution-container {
+    background: var(--card);
+    border: 1px solid var(--paper-line);
+    border-top: 4px solid var(--moss);
+    border-radius: var(--radius);
+}
+
+/* 7. HOME: featured and recent items as a ruled list, not cards ---- */
+.is-home .pv-body ul { display: block; }
+.is-home .pv-body ul li { border-bottom: 1px solid var(--paper-line); }
+.is-home .pv-body ul a {
+    display: block;
+    padding: 12px 4px;
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    color: var(--ink);
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transition: color 0.15s ease, padding 0.15s ease;
+}
+.is-home .pv-body ul a::after { content: " →"; color: var(--moss); }
+.is-home .pv-body ul a:hover {
+    transform: none;
+    box-shadow: none;
+    color: var(--moss-deep);
+    padding-left: 10px;
+    background: var(--card);
+}
+/* The old "Add your story" call-out style isn't wanted on these headings */
+.is-home .pv-body h2:last-of-type {
+    background: none;
+    color: var(--ink);
+    padding: 0 0 6px;
+    margin-top: 40px;
+    border-radius: 0;
+}
+/* The first link on Home ("Contribute to Digital Shillong!") as a button */
+.is-home .pv-body > p:first-child a {
+    display: inline-block;
+    padding: 12px 22px;
+    font-family: var(--font-ui);
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #fff;
+    background: var(--moss);
+    text-decoration: none;
+    border-radius: var(--radius);
+}
+.is-home .pv-body > p:first-child a:hover { background: var(--moss-deep); color: #fff; }
+
+/* 8. A-Z, SEARCH ----------------------------------------------------- */
+.az-index a { font-family: var(--font-display); color: var(--river); border-radius: 0; }
+.az-index a:hover { background: var(--moss); color: #fff; }
+.search-title { font-family: var(--font-display); font-weight: 500; }
+.search-box input { font-family: var(--font-serif); border-radius: var(--radius); }
+.search-box button { font-family: var(--font-ui); background: var(--moss); border-radius: var(--radius); }
+.search-box button:hover { background: var(--moss-deep); }
+
+/* 9. FOOTER ---------------------------------------------------------- */
+.main-footer {
+    background: var(--night);
+    border-top: 3px solid var(--moss);
+    color: #c9d0d8;
+}
+.main-footer a { color: #e7ecf1; }
+.main-footer a:hover { color: var(--moss-bright); }
+.footer-title a { font-family: var(--font-display); font-weight: 500; }
+.footer-attribution,
+.footer-links { font-family: var(--font-ui); }
+
+/* 10. PHONES --------------------------------------------------------- */
+@media (max-width: 600px) {
+    /* The second menu row scrolls sideways instead of taking half the screen */
+    .sub-nav ul { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; padding: 4px 18px; gap: 0 16px; scrollbar-width: none; }
+    .sub-nav ul::-webkit-scrollbar { display: none; }
+    .dev-band { padding: 6px 10px; }
+    .dev-band-label { font-size: 0.7rem; padding: 3px 8px; }
+}
