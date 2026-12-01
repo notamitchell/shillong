@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/279</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-08-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-08-04" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -52,12 +52,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Road-Street-Path-or-Lane">Road, Street, Path or Lane</ref></cell></row><row><cell>Source</cell><cell>Thacker's Indian Directory 1895 lists Northbrook Road. Thacker's Indian Directory 1896 lists Northbrook Road. Thacker's Indian Directory 1897 lists Northbrook Road. Thacker's Indian Directory 1898 lists Northbrook Road. Thacker's Indian Directory 1899 lists Northbrook Road. Thacker's Indian Directory 1900 lists Northbrook Road. Thacker's Indian Directory 1901 lists Northbrook Road. Thacker's Indian Directory 1902 lists Northbrook Road.</cell></row><row><cell>Source</cell><cell>This place was featured in the legend of the Shillong Guide Map (1925).</cell></row><row><cell>Source</cell><cell>This place was featured on the 1880 Sketch Map of Shillong. Northbrook road is first labelled at its eastern end near an intersection with Gauhati Road, south of Quarter Guard and north-east of Upper Umsharpi Bridge. From here it continues east, past N. I. Hospital to the south. It turns north and then south in parallel to Bouchier Road. It is then shown continuing easterly past the Cricket Ground to the south and with The Retreat and Bellevue to the north. It is shown to have a cross-roads with New Road and Crinoline Falls Road before moving east past Le Chalet to the north and The Firs to the south. It intersects with Nong Malki Road and Keatinge Road before bending to travel northwards, past Parsonage to the west and a church to the east.</cell></row><row><cell>Source</cell><cell>Shillong Guide Map Surveyed 1939-1940. Scale 4 Inches to a Mile. Published under the direction of Brigadier Sir E.O. Wheeler, M.C., Surveyor General of India. Third Edition (1946). The Shillong Guide Map 1946 lists this place under the heading Roads &amp; Rides.</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/279">https://sdad.omeka.net/items/show/279</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

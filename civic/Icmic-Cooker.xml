@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/670</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-06" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-06" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -33,18 +33,11 @@
     <body>
       <div>
       <p>Icmic Cooker 2021, Umsohsun Shillong To see a Icmic cooker in daily use is what makes my visit to Aunty J's house complete. Invented by Dr. Indumadhab Mallick, a Bengali polymath and traveller in the first decade of twentieth century, Icmic was the the gadget of choice for the modern urban Indians. Dr. Indumadhab Mallick had seen similar steamers in China on his travels and reworked the idea to suit Bengali cuisine. You put in your Rice, Dal, Veggies and meat in the tiffin box like compartment, filled water in the outer section, lit a fire at the bottom and left for work, college, gossip and after many hours came back to hot, clean, nutritious (and a bit bland) lunch/dinner. Pragyasundari Devi, Rabindranath Tagore's niece and wife of Laxminath Bezbaruah, Axomiya writer, is said to have contributed to the invention of the cooker and Indubhushan Mullick had offered to take out the patent in her name but she refused. Pragyasundari Devi, a pioneer Bengali cookbook writer also helped to popularise the cooker by including recipes for the cooker in her classic Amish o Niramish. And this iconic Bengali invention bubbles in an old Khasi household of Umsohsun is an image worth holding on to.</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/263">169589293_4524353440913191_6580604793810043139_n.jpg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Photograph">Photograph</ref></cell></row><row><cell>Subject</cell><cell>Kitchen implement</cell></row><row><cell>Contributor</cell><cell>Tarun Bhartiya</cell></row><row><cell>Author</cell><cell>Tarun Bhartiya</cell></row><row><cell>Format</cell><cell>Digital Image</cell></row><row><cell>Colour or Black and White</cell><cell>Colour</cell></row><row><cell>Caption or Inscriptions</cell><cell>Icmic Cooker 2021, Umsohsun Shillong To see a Icmic cooker in daily use is what makes my visit to Aunty J's house complete. Invented by Dr. Indumadhab Mallick, a Bengali polymath and traveller in the first decade of twentieth century, Icmic was the the gadget of choice for the modern urban Indians. Dr. Indumadhab Mallick had seen similar steamers in China on his travels and reworked the idea to suit Bengali cuisine. You put in your Rice, Dal, Veggies and meat in the tiffin box like compartment, filled water in the outer section, lit a fire at the bottom and left for work, college, gossip and after many hours came back to hot, clean, nutritious (and a bit bland) lunch/dinner. Pragyasundari Devi, Rabindranath Tagore's niece and wife of Laxminath Bezbaruah, Axomiya writer, is said to have contributed to the invention of the cooker and Indubhushan Mullick had offered to take out the patent in her name but she refused. Pragyasundari Devi, a pioneer Bengali cookbook writer also helped to popularise the cooker by including recipes for the cooker in her classic Amish o Niramish. And this iconic Bengali invention bubbles in an old Khasi household of Umsohsun is an image worth holding on to.</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/670">https://sdad.omeka.net/items/show/670</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

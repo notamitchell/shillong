@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/222</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2022-04-06" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2022-04-06" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -60,18 +60,11 @@
       <p>A colour plate in Oldham's volume —“Geological map of part of the Khasi Hills” — shows the location of ‘Pomrong’.</p>
       <p>In his quest to determine the exact location of Pomreng, Morning Star Sumer details (in an article published in <hi rend="italic">Mawphor</hi> and <hi rend="italic">The Shillong Times</hi> in 2010) a visit to Mawber, where older residents told stories of the ruins of old bungalows and other buildings being were removed to Mawber and repurposed for other buildings after Pomreng was abandoned. There was also evidence of tea plants growing in the vicinity. An 1863 article in <hi rend="italic">Times of India</hi> (22 June 1863) had noted that Stainforth's former farm at 'Pomriang' had been later converted into 'a thriving tea plantation'.</p>
       <p>It thus seems likely that the old village of Pomreng was located somewhere near the present village of Mawber — to the east of ‘Pooring’; roughly equidistant between Nongkrem and Nartiang; and located on the west side of the Um Ngot valley.</p>
-      <head>Files (3, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/201">Jones1858.pdf</ref> (application/pdf)</item><item><ref target="https://sdad.omeka.net/files/show/202">Detail, Map from Thomas Oldham, "On the geological structure of a portion of the Khasi Hills, Bengal" in Memoirs of the Geological Survey of India, Volume I (Calcutta: Government of India, 1859).</ref> (image/jpeg)</item><item><ref target="https://sdad.omeka.net/files/show/203">Map showing location of Mawber.</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Place">Place</ref></cell></row><row><cell>Contributor</cell><cell>A.J. May</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Pomreng">Pomreng</ref>, <ref target="search?q=Thomas Jones (1810-1849)">Thomas Jones (1810-1849)</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/222">https://sdad.omeka.net/items/show/222</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

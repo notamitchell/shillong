@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/38</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-05-28" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-05-28" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -35,18 +35,11 @@
   <text>
     <body>
       <div>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/35">Binder6.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Pamphlet-or-Brochure">Pamphlet or Brochure</ref></cell></row><row><cell>Source</cell><cell>University of Cambridge Centre of South Asian Studies Archive Meiklejohn Papers, Box 1</cell></row><row><cell>Date</cell><cell>August 1947</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Date Produced or Published</cell><cell>August 1947</cell></row><row><cell>Number of Pages</cell><cell>4pp</cell></row><row><cell>Tags</cell><cell><ref target="search?q=All Saints Church">All Saints Church</ref>, <ref target="search?q=archery">archery</ref>, <ref target="search?q=Assam Club">Assam Club</ref>, <ref target="search?q=Assam Police">Assam Police</ref>, <ref target="search?q=Bijou Cinema">Bijou Cinema</ref>, <ref target="search?q=children">children</ref>, <ref target="search?q=cinema">cinema</ref>, <ref target="search?q=concerts">concerts</ref>, <ref target="search?q=dances">dances</ref>, <ref target="search?q=E.H. Pakyntein">E.H. Pakyntein</ref>, <ref target="search?q=F.A. Ahmed">F.A. Ahmed</ref>, <ref target="search?q=fireworks">fireworks</ref>, <ref target="search?q=flag">flag</ref>, <ref target="search?q=food">food</ref>, <ref target="search?q=football">football</ref>, <ref target="search?q=Garrison Theatre">Garrison Theatre</ref>, <ref target="search?q=Governor">Governor</ref>, <ref target="search?q=H.K. Gupta">H.K. Gupta</ref>, <ref target="search?q=Hindustani Prachar Samiti">Hindustani Prachar Samiti</ref>, <ref target="search?q=hospitals">hospitals</ref>, <ref target="search?q=Independence Day">Independence Day</ref>, <ref target="search?q=J.J.M. Nichols-Roy">J.J.M. Nichols-Roy</ref>, <ref target="search?q=Kelvin Cinema">Kelvin Cinema</ref>, <ref target="search?q=Laban">Laban</ref>, <ref target="search?q=Lady Hydari">Lady Hydari</ref>, <ref target="search?q=Mrs B. Khongmen">Mrs B. Khongmen</ref>, <ref target="search?q=Mrs Blackburn-Kane">Mrs Blackburn-Kane</ref>, <ref target="search?q=Nepalese">Nepalese</ref>, <ref target="search?q=Nongthymmai Mosque">Nongthymmai Mosque</ref>, <ref target="search?q=Polo Ground">Polo Ground</ref>, <ref target="search?q=poor">poor</ref>, <ref target="search?q=Prime Minister">Prime Minister</ref>, <ref target="search?q=prisoners">prisoners</ref>, <ref target="search?q=Shillong">Shillong</ref>, <ref target="search?q=Singhania Talkies">Singhania Talkies</ref>, <ref target="search?q=spinning">spinning</ref>, <ref target="search?q=St Edmund's College">St Edmund's College</ref>, <ref target="search?q=Syed Muhammad Saadulla">Syed Muhammad Saadulla</ref>, <ref target="search?q=Wards Lake">Wards Lake</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/38">https://sdad.omeka.net/items/show/38</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

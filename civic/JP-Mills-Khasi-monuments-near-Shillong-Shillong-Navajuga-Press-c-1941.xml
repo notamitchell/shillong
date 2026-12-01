@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/39</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-05-28" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-05-28" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -32,18 +32,11 @@
   <text>
     <body>
       <div>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/36">Mills1941.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Date</cell><cell>c. 1941</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Bara Bazaar">Bara Bazaar</ref>, <ref target="search?q=bazaars">bazaars</ref>, <ref target="search?q=betel">betel</ref>, <ref target="search?q=Cherrapunji">Cherrapunji</ref>, <ref target="search?q=Cheshunt Lodge">Cheshunt Lodge</ref>, <ref target="search?q=Dympep">Dympep</ref>, <ref target="search?q=Elliot Ride">Elliot Ride</ref>, <ref target="search?q=Eveline Ride">Eveline Ride</ref>, <ref target="search?q=funeral customs">funeral customs</ref>, <ref target="search?q=funerals">funerals</ref>, <ref target="search?q=J.P. Mills">J.P. Mills</ref>, <ref target="search?q=Laitkor">Laitkor</ref>, <ref target="search?q=Laitlyngkot">Laitlyngkot</ref>, <ref target="search?q=Langkyrdem">Langkyrdem</ref>, <ref target="search?q=mawbynna">mawbynna</ref>, <ref target="search?q=Mawmluh">Mawmluh</ref>, <ref target="search?q=Mawshaitan">Mawshaitan</ref>, <ref target="search?q=Mawsmai">Mawsmai</ref>, <ref target="search?q=Meath Homes">Meath Homes</ref>, <ref target="search?q=monuments">monuments</ref>, <ref target="search?q=Mylliem">Mylliem</ref>, <ref target="search?q=Nongkrem">Nongkrem</ref>, <ref target="search?q=Nongkseh">Nongkseh</ref>, <ref target="search?q=Nongsha">Nongsha</ref>, <ref target="search?q=roads">roads</ref>, <ref target="search?q=sacrifice">sacrifice</ref>, <ref target="search?q=Shillong">Shillong</ref>, <ref target="search?q=Smit">Smit</ref>, <ref target="search?q=Sohrarim">Sohrarim</ref>, <ref target="search?q=Swer">Swer</ref>, <ref target="search?q=Sylhet">Sylhet</ref>, <ref target="search?q=Umlyngka">Umlyngka</ref>, <ref target="search?q=Umphrup">Umphrup</ref>, <ref target="search?q=Umshyrpi">Umshyrpi</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/39">https://sdad.omeka.net/items/show/39</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

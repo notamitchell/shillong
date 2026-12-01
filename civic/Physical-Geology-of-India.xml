@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/127</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-04" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,12 +41,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Newspaper-Article">Newspaper Article</ref></cell></row><row><cell>Source</cell><cell>"SCIENTIFIC MEMORANDA, &amp;c." <hi rend="italic">Reading Mercury</hi>, 11 June 1859, p. 1. British Library Newspapers.</cell></row><row><cell>Date</cell><cell>11 June 1859</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Date Published</cell><cell>11 June 1859</cell></row><row><cell>Title of Article</cell><cell>Physical Geology of India</cell></row><row><cell>Name of Newspaper or Journal</cell><cell><hi rend="italic">Reading Mercury</hi></cell></row><row><cell>Tags</cell><cell><ref target="search?q=geology">geology</ref>, <ref target="search?q=gorges">gorges</ref>, <ref target="search?q=Mawsmai Waterfall">Mawsmai Waterfall</ref>, <ref target="search?q=rain">rain</ref>, <ref target="search?q=rivers">rivers</ref>, <ref target="search?q=stone">stone</ref>, <ref target="search?q=Survey of India">Survey of India</ref>, <ref target="search?q=valleys">valleys</ref>, <ref target="search?q=weather">weather</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/127">https://sdad.omeka.net/items/show/127</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/150</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-11" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-11" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -36,18 +36,11 @@
   <text>
     <body>
       <div>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/130">019WDZ000000022U00000000[SVC2].jpg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Illustration">Illustration</ref></cell></row><row><cell>Source</cell><cell>The British Library, Shelfmark: <ref target="http://www.bl.uk/onlinegallery/onlineex/apac/other/largeimage65765.html">WD22</ref></cell></row><row><cell>Date</cell><cell>c. 1842</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Rights</cell><cell><ref target="https://www.bl.uk/help/how-to-reuse-images-of-unpublished-manuscripts">British Library Statement on Unpublished Materials and UK Copyright Law</ref> "For unpublished material created centuries ago, and out of copyright in nearly all other countries, the Library believes that publishing this material is very unlikely to offend anyone".</cell></row><row><cell>Format</cell><cell>Pencil and water-colour drawing</cell></row><row><cell>Physical Dimensions</cell><cell>23.5 x 32.6 cm</cell></row><row><cell>Tags</cell><cell><ref target="search?q=dwellings">dwellings</ref>, <ref target="search?q=sheep">sheep</ref>, <ref target="search?q=Sir Henry Yule (1820-1889)">Sir Henry Yule (1820-1889)</ref>, <ref target="search?q=Sohra">Sohra</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/150">https://sdad.omeka.net/items/show/150</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

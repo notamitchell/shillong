@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/collections/show/9</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-05-21" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-05-21" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -26,12 +26,5 @@
       <list><item><ref target="civic?id=Good-cavalry-country-Shillong">"Good cavalry country", Shillong</ref></item><item><ref target="civic?id=Bungalow-Shillong">Bungalow, Shillong</ref></item><item><ref target="civic?id=Car-and-signpost-Shillong">Car and signpost, Shillong</ref></item><item><ref target="civic?id=Cloth-sellers-and-memsahib-Shillong">Cloth sellers and memsahib, Shillong</ref></item><item><ref target="civic?id=Dawki-Gorge">Dawki Gorge</ref></item><item><ref target="civic?id=Government-House-gardens-Shillong">Government House gardens, Shillong</ref></item><item><ref target="civic?id=Government-House-Shillong">Government House, Shillong</ref></item><item><ref target="civic?id=Government-House-Shillong-109">Government House, Shillong</ref></item><item><ref target="civic?id=Group-photo-EH-Mrs-C-W-Miss-W-Shillong-1898">Group photo (E.H, Mrs C., W., Miss W.), Shillong 1898.</ref></item><item><ref target="civic?id=House-and-car-Shillong">House and car, Shillong</ref></item><item><ref target="civic?id=Independence-Day-Celebrations-in-Shillong-August-1947-pamphlet">Independence Day Celebrations in Shillong, August 1947, pamphlet</ref></item><item><ref target="civic?id=JP-Mills-Khasi-monuments-near-Shillong-Shillong-Navajuga-Press-c-1941">J.P. Mills, Khasi monuments near Shillong (Shillong: Navajuga Press, c. 1941)</ref></item><item><ref target="civic?id=Khasi-Stones">Khasi Stones</ref></item><item><ref target="civic?id=Khasi-ayah-in-Shillong-with-RA-Hyde-son-of-Edgar">Khasi ayah in Shillong with R.A. Hyde, son of Edgar</ref></item><item><ref target="civic?id=Khasi-nurses-Mission-Hospital-Shillong">Khasi nurses, Mission Hospital, Shillong</ref></item><item><ref target="civic?id=Khasi-people">Khasi people</ref></item><item><ref target="civic?id=Khasi-people-116">Khasi people</ref></item><item><ref target="civic?id=No-4-Syndicate-Shillong">No. 4 Syndicate, Shillong</ref></item><item><ref target="civic?id=Off-duty-Hyde-On-a-picnic-with-his-daughter-Anna-in-Shillong">Off duty Hyde: On a picnic with his daughter Anna in Shillong</ref></item><item><ref target="civic?id=Pinewood-Hotel-Shillong-1939-The-man-is-Mr-Stork-ICS">Pinewood Hotel, Shillong, 1939. The man is Mr Stork I.C.S.</ref></item><item><ref target="civic?id=Shillong-Racecourse-film-footage-1930">Shillong Racecourse film footage, 1930</ref></item><item><ref target="civic?id=Shillong-Road-Dawki-Toll-gate">Shillong Road, Dawki Toll gate</ref></item><item><ref target="civic?id=Shillong-wedding">Shillong wedding</ref></item><item><ref target="civic?id=Spread-Eagle-Falls-in-Shillong">Spread Eagle Falls in Shillong</ref></item><item><ref target="civic?id=The-Peak-Shillong">The Peak, Shillong</ref></item><item><ref target="civic?id=The-Peak-Shillong-112">The Peak, Shillong</ref></item><item><ref target="civic?id=The-Peak-Shillong-113">The Peak, Shillong</ref></item><item><ref target="civic?id=Unidentified-scene">Unidentified scene</ref></item><item><ref target="civic?id=Unidentified-scene-at-waterfall-likely-Crinoline-Falls">Unidentified scene at waterfall [likely Crinoline Falls])</ref></item><item><ref target="civic?id=View-of-the-General-Post-office-covered-with-pine-trees-and-AV-Morello-the-only-Italian-caterer-of-Shillong">View of the General Post office covered with pine-trees and A.V. Morello, the only Italian caterer of Shillong.</ref></item><item><ref target="civic?id=View-on-Shillong-Sylhet-Road-November-1938">View on Shillong-Sylhet Road, November 1938</ref></item><item><ref target="civic?id=View-on-Shillong-Sylhet-Road-November-1938-31">View on Shillong-Sylhet Road, November 1938</ref></item><item><ref target="civic?id=View-on-Shillong-Sylhet-Road-November-1938-32">View on Shillong-Sylhet Road, November 1938</ref></item><item><ref target="civic?id=View-on-Shillong-Sylhet-Road-November-1938-33">View on Shillong-Sylhet Road, November 1938</ref></item><item><ref target="civic?id=View-on-Shillong-Sylhet-Road-November-1938-34">View on Shillong-Sylhet Road, November 1938</ref></item><item><ref target="civic?id=Wedding-group-Shillong">Wedding group, Shillong</ref></item><item><ref target="civic?id=Wedding-group-Shillong-1930">Wedding group, Shillong 1930</ref></item></list>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/collections/show/9">https://sdad.omeka.net/collections/show/9</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

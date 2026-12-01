@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/1947</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-17" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-17" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -38,18 +38,11 @@
     <body>
       <div>
       <p>In loving memory of  ALFRED UNDERHILL  SON OF CAPTN F. GOLDNEY  43RD A.L.I. BORN 14TH JULY 1881  DIED 4TH APRIL 1883.</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/375">Goldney.jpeg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Gravestone">Gravestone</ref></cell></row><row><cell>Subject</cell><cell>Grave in All Saints Cemetery</cell></row><row><cell>Source</cell><cell>All Saints’ Cathedral Rhino Point Cemetery 8 November 2023</cell></row><row><cell>Date</cell><cell>1883</cell></row><row><cell>Geo Location</cell><cell>25.56940, 91.87575</cell></row><row><cell>Contributor</cell><cell>A. May</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/1947">https://sdad.omeka.net/items/show/1947</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

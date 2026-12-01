@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/215</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-17" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-17" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -38,18 +38,11 @@
       <div>
       <head>Text</head>
       <p>No. no, no, My Lord, there is no Amherstia in the King’s Road. Your Grace was quite right in your opinion that the impostor is Brownea grandiceps. Instead of deriving his origin from the Temple Gardens of Buddha, he has had no more dignified birthplace than the bush round a Demerara Sugar plantation. I am so very happy to be able thus to assure you that your Amherstia is as yet the only Amherstia in Europe.</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/196">58.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 58 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>Thursday [20 July] 1837</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell>John Lindley</cell></row><row><cell>Place written</cell><cell>Regent Street [London]</cell></row><row><cell>Date written</cell><cell>Thursday [20 July] 1837</cell></row><row><cell>Letter Addressee</cell><cell>Duke of Devonshire</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Amherstia">Amherstia</ref>, <ref target="search?q=botany">botany</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/215">https://sdad.omeka.net/items/show/215</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

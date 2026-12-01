@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/707</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-08" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-08" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -40,12 +40,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Military-Barracks-or-Buildings">Military Barracks or Buildings</ref></cell></row><row><cell>Source</cell><cell>This place was featured on the 1880 Sketch Map of Shillong. It is shown north of Le Chalet and south of Mess House Road. To the east is The Tuins and the west is Parsonage.</cell></row><row><cell>Source</cell><cell>Thacker's Indian Directory 1895 lists Mess House under Cantonments as: "Mess House, 43rd Gurkha Rifles. (Agt., A. G. Bell)."</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/707">https://sdad.omeka.net/items/show/707</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/329</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-09-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-09-04" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -40,18 +40,11 @@
   <text>
     <body>
       <div>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/218">SL_010.jpg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#School-or-College">School or College</ref></cell></row><row><cell>Geo Location</cell><cell>25.581800,91.877364</cell></row><row><cell>Contributor</cell><cell>INTACH Meghalaya Chapter; Madeline Tham; Rimeka Ranee</cell></row><row><cell>Source</cell><cell>Heritage place listed in document 'INTACH Meghalaya Chapter, Listing of Heritage Assets (Shillong),' Indian National Trust for Art and Cultural Heritage, 2023, page 3.</cell></row><row><cell>Source</cell><cell>Shillong Guide Map Surveyed 1939-1940. Scale 4 Inches to a Mile. Published under the direction of Brigadier Sir E.O. Wheeler, M.C., Surveyor General of India. Third Edition (1946). The Shillong Guide Map 1946 lists this place as Girls' Mission High School under the heading EDUCATIONAL INSTITUTIONS.</cell></row><row><cell>Tags</cell><cell><ref target="search?q=INTACH">INTACH</ref>, <ref target="search?q=Mawkhar">Mawkhar</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/329">https://sdad.omeka.net/items/show/329</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

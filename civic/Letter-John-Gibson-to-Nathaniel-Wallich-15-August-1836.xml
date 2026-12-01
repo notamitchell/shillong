@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/185</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-16" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -45,18 +45,11 @@
       <p>The method of preparing the Orchidaceous plants to carry them to Calcutta. I tie a little moss round each of their roots, and am getting shallow baskets made to plunge them in, each basket will hold from 40 to 50 Plants, and will be easily carried down the hills by one man. I shall plunge the plants in moss level with the rim of the baskets, and support the plants with sticks, so that they may be turned about in any way with-out being broken. This is the same method as practised in England by the Nurserymen &amp;c.</p>
       <p>The plants will grow and be in beautiful order when they arrive at Calcutta. These baskets can only be sent in boats. Mr Hy Inglis informed me that there would be an opportunity of sending a great quantity on the 1st of next month to Calcutta, as there would be an empty boat going from hence on his account, and likewise on the first of every month. This is a grand opportunity. I have not got a sufficient stack of seeds to commence sending by the Dack at present, or at least to send successively, but I shall send one tomorrow for the first. It will be a package of the seeds of Lawsonia inermis, and afterwards some small Orchideous plants.</p>
       <p>...</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/166">20.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 20-21 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>15 August 1836</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell>John Gibson</cell></row><row><cell>Place written</cell><cell>Chirra-pungie</cell></row><row><cell>Date written</cell><cell>15 August 1836</cell></row><row><cell>Letter Addressee</cell><cell>Nathaniel Wallich</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=Harry Inglis">Harry Inglis</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=Sohra">Sohra</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/185">https://sdad.omeka.net/items/show/185</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/8</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-05-21" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-05-21" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -35,18 +35,11 @@
   <text>
     <body>
       <div>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/4">new doc 35 copy.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Pamphlet-or-Brochure">Pamphlet or Brochure</ref></cell></row><row><cell>Date Produced or Published</cell><cell>2007</cell></row><row><cell>Number of Pages</cell><cell>4</cell></row><row><cell>Author</cell><cell>The Presbyterian Church of India</cell></row><row><cell>Date</cell><cell>2007</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Khasi Jaintia Presbyterian Assembly">Khasi Jaintia Presbyterian Assembly</ref>, <ref target="search?q=Shillong">Shillong</ref>, <ref target="search?q=Thomas Jones (1810-1849)">Thomas Jones (1810-1849)</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/8">https://sdad.omeka.net/items/show/8</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

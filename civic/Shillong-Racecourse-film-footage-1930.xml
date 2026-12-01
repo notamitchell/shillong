@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/363</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-10-13" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-10-13" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -34,18 +34,11 @@
     <body>
       <div>
       <p>Extract from: B&amp;W. 8:36min. Cherrapunji; Shillong, Meghalaya; India. 1930. Film made by Gerald P. Stewart. Cherrapunji: Views over Sylhet Plain; shots of the coal ropeway up Khasi Hills. Cherrapunji station. Gurkha dances. A Gurkha religious procession (?). Scenes of Gurkhas sacrificing animals by beheading them – part of the Durga Pujas. Members of the Gurkha battalion stationed at Shillong and crowd throwing icon (pandal) in river. Scenes at the Shillong racecourse and gold course. Khasi archery. Scenes of a tea garden. Probably a European garden in Shillong. Views of the Khasi Hills.</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/256">Sequence 01.mp4</ref> (video/mp4)</item></list>
       <head>Details</head>
       <table><row><cell>Subject</cell><cell>Shillong Racecourse</cell></row><row><cell>Source</cell><cell><ref target="https://www.s-asian.cam.ac.uk/archive/films/item/stewart-collection-film-1/">https://www.s-asian.cam.ac.uk/archive/films/item/stewart-collection-film-1/</ref></cell></row><row><cell>Date</cell><cell>1930</cell></row><row><cell>Tags</cell><cell><ref target="search?q=film">film</ref>, <ref target="search?q=racecourse">racecourse</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/363">https://sdad.omeka.net/items/show/363</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

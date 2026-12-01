@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/22</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-05-26" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-05-26" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -50,18 +50,11 @@
       <p>I can manage to be in London to meet you ate the Artists’ Studio any of the following dates July 26, 28, 30, 31 Aug 1, 2, 4 or any date after Aug 8th (inclusive) excepting Saturdays &amp; Sundays. I should very much like to see the medallion &amp; tablet which are being made. As Mrs Lorrain &amp; I are not just now staying with my parents at the Anerley address, it will save delay if you will kindly address me at the flat in which we are living.</p>
       <p>147, Casewick Road, West Norwood, London. S.E. 27.</p>
       <p>With kind regards &amp; many thanks for your kindness, Yours very sincerely, J.H. Lorrain.</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/14">Screen Shot 2021-05-26 at 2.43.49 pm.png</ref> (image/png)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>Senate House Library, University of London, MS 811/IV/65/7</cell></row><row><cell>Letter Author</cell><cell>James Herbert Lorrain</cell></row><row><cell>Place written</cell><cell>St Aubyns, 65 Croydon Road, Anerley, London</cell></row><row><cell>Date written</cell><cell>21 July 1917</cell></row><row><cell>Letter Addressee</cell><cell>Mrs [Margaret] Lewin</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Bombay">Bombay</ref>, <ref target="search?q=Christians">Christians</ref>, <ref target="search?q=Colonel John Shakespear (1861-1942)">Colonel John Shakespear (1861-1942)</ref>, <ref target="search?q=D.E. Jones">D.E. Jones</ref>, <ref target="search?q=Demagiri">Demagiri</ref>, <ref target="search?q=France">France</ref>, <ref target="search?q=James Herbert Lorrain (1870-1944)">James Herbert Lorrain (1870-1944)</ref>, <ref target="search?q=language">language</ref>, <ref target="search?q=Lushai Labour Corps">Lushai Labour Corps</ref>, <ref target="search?q=Lushais">Lushais</ref>, <ref target="search?q=Margaret Lewin (1843-1929)">Margaret Lewin (1843-1929)</ref>, <ref target="search?q=Marseille">Marseille</ref>, <ref target="search?q=shipwreck">shipwreck</ref>, <ref target="search?q=taxes">taxes</ref>, <ref target="search?q=Thomas Herbert Lewin (1839-1916)">Thomas Herbert Lewin (1839-1916)</ref>, <ref target="search?q=Tlabung">Tlabung</ref>, <ref target="search?q=Welsh mission">Welsh mission</ref>, <ref target="search?q=World War 1">World War 1</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/22">https://sdad.omeka.net/items/show/22</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

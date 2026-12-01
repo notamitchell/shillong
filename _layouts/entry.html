@@ -512,8 +512,8 @@ function slugifyId(text) {
 
 </script>
 
-<!-- Shillong: "See on the map" for entries that had a location on the Omeka
-     site (data/places.json, written by tools/omeka_to_tei.py) -->
+{% comment %} Shillong: "See on the map" for entries that had a location on the Omeka
+     site (data/places.json, written by tools/omeka_to_tei.py) {% endcomment %}
 <script>
 document.addEventListener('entry-rendered', async () => {
   const id = {{ page.entry_id | jsonify }} || new URLSearchParams(location.search).get('id') || '';

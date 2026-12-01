@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/collections/show/2</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-05-20" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-05-20" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -26,12 +26,5 @@
       <list><item><ref target="civic?id=Bower-Ursula-Violet-Graham-1914-1988">Bower, Ursula Violet Graham (1914-1988)</ref></item><item><ref target="civic?id=Cattell-Susan-1832-1924">Cattell, Susan (1832-1924)</ref></item><item><ref target="civic?id=Clarke-Charles-Baron-1832-1906">Clarke, Charles Baron (1832-1906)</ref></item><item><ref target="civic?id=Gibson-John-1815-1875">Gibson, John (1815-1875)</ref></item><item><ref target="civic?id=Goadby-Frank-Reginald-Lindsay-1899-1985">Goadby, Frank Reginald Lindsay (1899-1985)</ref></item><item><ref target="civic?id=Hyde-Edgar-Stanley-1906-1981">Hyde, Edgar Stanley (1906-1981)</ref></item><item><ref target="civic?id=Jones-Thomas-1810-1849">Jones, Thomas (1810-1849)</ref></item><item><ref target="civic?id=Ka-Nimon-c1830-1866">Ka Nimon (c.1830-1866)</ref></item><item><ref target="civic?id=Keane-Pamela-Kissane-1913-2012">Keane, Pamela Kissane (1913-2012)</ref></item><item><ref target="civic?id=Lish-Alexander-Burgh-1814-1852">Lish, Alexander Burgh (1814-1852)</ref></item><item><ref target="civic?id=Mann-Gustav-1836-1916">Mann, Gustav (1836-1916)</ref></item><item><ref target="civic?id=Pawsey-Sir-Charles-1894-1972">Pawsey, Sir Charles (1894-1972)</ref></item><item><ref target="civic?id=Roberts-John-1808-1880">Roberts, John (1808-1880)</ref></item><item><ref target="civic?id=Ropmay-Dohory-1875-1957">Ropmay, Dohory (1875-1957)</ref></item><item><ref target="civic?id=Shadwell-Emma-1826-1870">Shadwell, Emma (1826-1870)</ref></item></list>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/collections/show/2">https://sdad.omeka.net/collections/show/2</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

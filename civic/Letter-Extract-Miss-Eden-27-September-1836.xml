@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/189</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-16" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -40,18 +40,11 @@
       <p>I was in hope Gibson would have written again, or that a cargo of plants which he […] for you would have arrived. He wrote one letter to my maid, a lady of a very respectable age, so if there is a Mrs Gibson she need not be alarmed. He had been in a horrid fright about his personal safety before he set off, but found that was a mistake. He mentioned the thermometer being at [60]—air delightful—butterflies innumerable, 50 new parasite plants already secured &amp;c “in short when I tell you, Mrs Wright, that I am in my glory you will excuse my entering into further details”. There is something rather sublime in the idea of Gibson in his glory. Scene, a tent at Cherra Poonjee with a foreground of palanquins &amp; bearers, and Gibson in the midst crowned with an orchideous wreath, and holding a large purple Emperor by one wing. George gave him a travelling case containing a silver bottle, goblet, knife, fork &amp; with an inscription on the goblet mentioning that it was the gift of the Governor-General as a mark of his regard for Mr Gibson’s character—or words to that effect and it charmed the aforesaid Mr G. But as he felt sure the Indian savages would kill him for the sake of his goblet and then eat him with his own knife and fork he left the casket in my care, &amp; I feel my responsibility deeply. My own garden at Barrackpore! I wish you could see it — in three months it has become an overstocked [old] garden — full of …</p>
       <p>… However, life is checquered. My only plant of heartsease died of the climate, &amp; I would give all the other fine flowers for a bunch of lilacs, &amp; vulgar looking wallflowers — such as the common people carry on Sunday evenings when they come trailing back to town. I think I hear their feet scraping tiredly along the pavement, &amp; see the nosegays I want. A common white daisy I think I told you is not to be had at any price. Now we import so much American ice I do not see why some of the rich Baboos do not set up cold houses in rivalry at the English hothouses. Who knows whether by a proper process of refrigeration they might not bring the snowdrop to perfection.</p>
       <p>...</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/170">25.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 25 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>27 September 1836</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell>Miss [Emily] Eden</cell></row><row><cell>Place written</cell><cell>Calcutta</cell></row><row><cell>Date written</cell><cell>27 September 1836</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=butterflies">butterflies</ref>, <ref target="search?q=climate">climate</ref>, <ref target="search?q=Emily Eden">Emily Eden</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=orchids">orchids</ref>, <ref target="search?q=plants">plants</ref>, <ref target="search?q=Sohra">Sohra</ref>, <ref target="search?q=tents">tents</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/189">https://sdad.omeka.net/items/show/189</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

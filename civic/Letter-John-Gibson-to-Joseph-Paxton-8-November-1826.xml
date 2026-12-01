@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/195</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-16" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-16" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -42,18 +42,11 @@
       <p>…</p>
       <p>The Khossea Hills cannot otherwise be styled than one of the richest Floras of the World. The Orchideae are splendid indeed and I don’t hesitate in saying that I shall supply from 80 to 90 new species which are not in England. However this will depend upon the success I may have in transferring them to that place of all places in a living state. God grant that I may be as lucky in performing this hazzardous [sic] task as I have been in the former part collecting. I have directed my attention principally to the orchideae: considering the great injunction under which you placed me (“do not return home without a valuable cargo of Orchideae”) and the great taste of His Grace the Duke of Devonshire for this tribe of Plants, which tribe as you will observe from the description of my collection abounds here in the greatest variety, some of which are truly beautiful and magnificent.</p>
       <p>…</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/176">32.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>“Indian Correspondence 1835–37”, DF37/1/1 (item 32 in bound volume). The Devonshire Collections, Chatsworth, Bakewell, Derbyshire, England, UK.</cell></row><row><cell>Date</cell><cell>8 November 1836</cell></row><row><cell>Contributor</cell><cell>Andrew May, based on notes taken during research visit June 2010</cell></row><row><cell>Rights</cell><cell>Image taken by Andrew May. Reproduced by permission of Chatsworth Settlement Trustees.</cell></row><row><cell>Letter Author</cell><cell><ref target="https://sdad.omeka.net/items/show/165">John Gibson</ref></cell></row><row><cell>Place written</cell><cell>Chirra Poonjie</cell></row><row><cell>Date written</cell><cell>8 November 1836</cell></row><row><cell>Letter Addressee</cell><cell>Joseph Paxton</cell></row><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref>, <ref target="search?q=orchids">orchids</ref>, <ref target="search?q=Sohra">Sohra</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/195">https://sdad.omeka.net/items/show/195</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

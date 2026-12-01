@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/218</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-17" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-17" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -34,18 +34,11 @@
       <div>
       <p>Transcription of lists of specimens sent from India to Duke of Devonshire 1836 and 1837. For original letters see:</p>
       <table><row><cell><ref target="civic?id=Letter-John-Gibson-to-Joseph-Paxton-2-April-1836">9</ref></cell><cell><ref target="civic?id=Letter-John-Gibson-to-Joseph-Paxton-2-April-1836">2 April 1836</ref></cell><cell><ref target="civic?id=Letter-John-Gibson-to-Joseph-Paxton-2-April-1836">Botanic Garden, Calcutta</ref></cell><cell><ref target="civic?id=Letter-John-Gibson-to-Joseph-Paxton-2-April-1836">John Gibson to Joseph Paxton</ref></cell></row><row><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-20-December-1836">34</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-20-December-1836">20 December 1836</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-20-December-1836">Botanic Garden Calcutta</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-20-December-1836">Nathaniel Wallich to Duke of Devonshire</ref></cell></row><row><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-31-December-1836">35</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-31-December-1836">31 December 1836</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-31-December-1836">Botanic Garden Calcutta</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-31-December-1836">Nathaniel Wallich to Duke of Devonshire</ref></cell></row><row><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-18-January-1837">37</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-18-January-1837">18 January 1837</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-18-January-1837">Botanic Garden Calcutta</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-18-January-1837">Nathaniel Wallich to Duke of Devonshire</ref></cell></row><row><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-21-January-1837">38</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-21-January-1837">21 January 1837</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-21-January-1837">Botanic Garden Calcutta</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-21-January-1837">Nathaniel Wallich to Duke of Devonshire</ref></cell></row><row><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-5-February-1837">40</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-5-February-1837">5 February 1837</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-5-February-1837">Botanic Garden Calcutta</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-5-February-1837">Nathaniel Wallich to Duke of Devonshire</ref></cell></row><row><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-13-February-1837">43</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-13-February-1837">13 February 1837</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-13-February-1837">Botanic Garden Calcutta</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-13-February-1837">Nathaniel Wallich to Duke of Devonshire</ref></cell></row><row><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-13-23-February-1837">45</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-13-23-February-1837">13 &amp; 23 February 1837</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-13-23-February-1837">Botanic Garden Calcutta</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-13-23-February-1837">Nathaniel Wallich to Duke of Devonshire</ref></cell></row><row><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-3-4-March-1837">47-8</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-3-4-March-1837">3 &amp; 4 March 1837</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-3-4-March-1837">Botanic Garden Calcutta</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-3-4-March-1837">Nathaniel Wallich to Duke of Devonshire</ref></cell></row><row><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-3-March-1837">51</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-3-March-1837">3 March 1837</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-3-March-1837">Botanic Garden Calcutta</ref></cell><cell><ref target="civic?id=Letter-Dr-Nathaniel-Wallich-to-Duke-of-Devonshire-3-March-1837">Nathaniel Wallich to Duke of Devonshire</ref></cell></row></table>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/199">gibson.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Tags</cell><cell><ref target="search?q=botany">botany</ref>, <ref target="search?q=John Gibson (1815-1875)">John Gibson (1815-1875)</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/218">https://sdad.omeka.net/items/show/218</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

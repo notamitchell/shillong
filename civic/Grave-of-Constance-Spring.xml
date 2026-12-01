@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/1951</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-17" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-17" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -38,18 +38,11 @@
     <body>
       <div>
       <p>IN FOND REMEMBRANCE OF  CONSTANCE THE LOVED WIFE OF  THE REV. H. C. SPRING CHAPLAIN  AND DAUGHTER OF J. PAYNTER ESQ. C.B. OF PEMBROKE WALES  WHO DIED 28TH DECR 1885 AGED 31 YEARS.</p>
-      <head>Files (2, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/368">SpringA.jpeg</ref> (image/jpeg)</item><item><ref target="https://sdad.omeka.net/files/show/369">SpringB.jpeg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Gravestone">Gravestone</ref></cell></row><row><cell>Subject</cell><cell>Grave in All Saints Cemetery</cell></row><row><cell>Source</cell><cell>All Saints’ Cathedral Rhino Point Cemetery 8 November 2023</cell></row><row><cell>Date</cell><cell>1885</cell></row><row><cell>Geo Location</cell><cell>25.56933, 91.87555</cell></row><row><cell>Contributor</cell><cell>A. May</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/1951">https://sdad.omeka.net/items/show/1951</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

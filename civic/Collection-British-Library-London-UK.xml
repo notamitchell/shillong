@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/collections/show/7</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-05-20" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-05-20" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -26,12 +26,5 @@
       <list><item><ref target="civic?id=American-Mission-Grounds-at-Gowhatty-Assam">"American Mission Grounds at Gowhatty. Assam"</ref></item><item><ref target="civic?id=Badminton-Club-Shillong-Kassia-Hills">"Badminton Club Shillong. Kassia Hills"</ref></item><item><ref target="civic?id=Borokai-from-East-Munipore">"Borokai from East, Munipore"</ref></item><item><ref target="civic?id=Christs-Church-Gauhati-Assam">"Christ's Church, Gauhati. Assam"</ref></item><item><ref target="civic?id=Eastern-Frontier-Police-Force-Assam">"Eastern Frontier Police Force. Assam"</ref></item><item><ref target="civic?id=Gowhatty-from-the-River-Assam">"Gowhatty from the River. Assam"</ref></item><item><ref target="civic?id=Kasia-mode-of-travelling-over-the-hills">"Kasia mode of travelling over the hills"</ref></item><item><ref target="civic?id=Khasi-coolies-carrying-load">"Khasi coolies carrying load"</ref></item><item><ref target="civic?id=Khasi-women-Native-Christians">"Khasi women. Native Christians"</ref></item><item><ref target="civic?id=Monolith-Stones-Shillong">"Monolith Stones, Shillong"</ref></item><item><ref target="civic?id=My-house-in-the-Kasea-Hills-1841-42">"My house in the Kasea Hills, 1841-42"</ref></item><item><ref target="civic?id=Nagas-The-murderers-of-Lieut-Holcombe-and-party-Assam">"Nagas. The murderers of Lieut. Holcombe and party. Assam"</ref></item><item><ref target="civic?id=Native-village-at-the-entrance-to-Shillong-Chapel-for-Kasia-Christians">"Native village at the entrance to Shillong. Chapel for Kasia Christians".</ref></item><item><ref target="civic?id=Tea-gardens-Cachar">"Tea gardens, Cachar"</ref></item><item><ref target="civic?id=The-Bishops-Fall-Shillong-Kassia-Hills">"The Bishop's Fall, Shillong. Kassia Hills"</ref></item><item><ref target="civic?id=The-Noa-Nuddee">"The Noa Nuddee"</ref></item><item><ref target="civic?id=The-Strand-Road-at-Gowhatty-from-West-Assam">"The Strand Road at Gowhatty from West. Assam"</ref></item><item><ref target="civic?id=Travelling-in-the-Khasi-Hills">"Travelling in the Khasi Hills"</ref></item><item><ref target="civic?id=Thomas-Jones-Cherrapooonjie-Sohra-to-Lieutenant-Colonel-FG-Lister-10-October-1848">Thomas Jones, Cherrapooonjie [Sohra] to Lieutenant Colonel F.G. Lister, 10 October 1848</ref></item></list>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/collections/show/7">https://sdad.omeka.net/collections/show/7</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/659</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-02" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-02" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,12 +41,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Road-Street-Path-or-Lane">Road, Street, Path or Lane</ref></cell></row><row><cell>Geo Location</cell><cell>25.58169632271437,91.88216363172734</cell></row><row><cell>Source</cell><cell>This place was featured in the legend of the Shillong Guide Map (1925). The 1925 map shows Wahingdoh Road as roughly north of Police Lines and north-west of Azales Walk. Location is currently recorded as present day Wahingdoh Brg.</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/659">https://sdad.omeka.net/items/show/659</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

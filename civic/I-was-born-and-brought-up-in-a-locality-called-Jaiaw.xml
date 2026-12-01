@@ -16,12 +16,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/365</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-10-24" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-10-24" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -45,12 +45,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Date</cell><cell>17 October 2023</cell></row><row><cell>Geo Location</cell><cell>25.586186, 91.876939</cell></row><row><cell>Tags</cell><cell><ref target="search?q=chrysanthemums">chrysanthemums</ref>, <ref target="search?q=dahlias">dahlias</ref>, <ref target="search?q=education">education</ref>, <ref target="search?q=gardening">gardening</ref>, <ref target="search?q=Jaiaw">Jaiaw</ref>, <ref target="search?q=Mawkhar">Mawkhar</ref>, <ref target="search?q=Mawkhar Presbyterian Church">Mawkhar Presbyterian Church</ref>, <ref target="search?q=medicine">medicine</ref>, <ref target="search?q=Mission Compound">Mission Compound</ref>, <ref target="search?q=Welsh mission">Welsh mission</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/365">https://sdad.omeka.net/items/show/365</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

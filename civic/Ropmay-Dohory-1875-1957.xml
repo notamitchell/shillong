@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/40</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-01" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-01" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -66,18 +66,11 @@
       <p>G.P. Singh, <hi rend="italic">Historical researches into some aspects of the culture and civilization of north-east India</hi> (New Delhi: Gyan Publishing, 2009).</p>
       <p>Assam secretariat, Judicial Department, Judicial — A, December 1916, Nos. 1-46: Administration of criminal and Civil Justice within the Town of Shillong, p. 20.</p>
       <p><hi rend="italic">Y Goleuad</hi>, 4 Ionawr 1918, p. 4.</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/37">Screen Shot 2021-06-01 at 11.59.56 am.png</ref> (image/png)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Person">Person</ref></cell></row><row><cell>Birth Date</cell><cell>1875</cell></row><row><cell>Birthplace</cell><cell>Nongwar</cell></row><row><cell>Death Date</cell><cell>31 May 1957</cell></row><row><cell>Occupation</cell><cell>Khasi Church leader and civil servant</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Calcutta">Calcutta</ref>, <ref target="search?q=Chandra Nath Roy">Chandra Nath Roy</ref>, <ref target="search?q=Duff College">Duff College</ref>, <ref target="search?q=earthquake">earthquake</ref>, <ref target="search?q=Edward Hugh Williams (1865-1962)">Edward Hugh Williams (1865-1962)</ref>, <ref target="search?q=Jaiaw">Jaiaw</ref>, <ref target="search?q=John Ceredig Evans (1855-1936)">John Ceredig Evans (1855-1936)</ref>, <ref target="search?q=Laitkynsew">Laitkynsew</ref>, <ref target="search?q=Mustoh">Mustoh</ref>, <ref target="search?q=Nongwar">Nongwar</ref>, <ref target="search?q=Shella">Shella</ref>, <ref target="search?q=Shillong">Shillong</ref>, <ref target="search?q=Synjuk Khasi-Synteng (Khasi-Synteng United Guild)">Synjuk Khasi-Synteng (Khasi-Synteng United Guild)</ref>, <ref target="search?q=U Hajom Kissor Singh">U Hajom Kissor Singh</ref>, <ref target="search?q=U Solomon Blah">U Solomon Blah</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/40">https://sdad.omeka.net/items/show/40</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

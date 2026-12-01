@@ -16,12 +16,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/360</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-10-11" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-10-11" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,18 +41,11 @@
     <body>
       <div>
       <p>The footbridge on the NH6 as it traverses the localities of Lachumiere to the north and Dhankheti to the south is a good place from which to watch the Seng Kut Snem procession, filmed here on 23 November 2017. Decorated floats from Sohra, Smit, Laitkor Pyllun and Jowai, and revellers drumming, dancing and chanting the <hi rend="italic">hoi kiew</hi> of the Khasi <hi rend="italic">phawar</hi>, head for Madan Iewrynghep at Laitumkhrah. It looks like a 1940 Shillong map shows a bridge at roughly the same position but it's unclear how long there has been a bridge over the road at this spot.</p>
-      <head>Files (2, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/251">Bridge1940.jpg</ref> (image/jpeg)</item><item><ref target="https://sdad.omeka.net/files/show/250">Sequence 01_2.mp4</ref> (video/mp4)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Date</cell><cell>23 November 2017</cell></row><row><cell>Contributor</cell><cell>A. May</cell></row><row><cell>Language</cell><cell>English</cell></row><row><cell>Rights</cell><cell>Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (<ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</ref>)</cell></row><row><cell>Geo Location</cell><cell>25.566733, 91.889895</cell></row><row><cell>Tags</cell><cell><ref target="search?q=bridges">bridges</ref>, <ref target="search?q=Seng Kut Snem">Seng Kut Snem</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/360">https://sdad.omeka.net/items/show/360</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

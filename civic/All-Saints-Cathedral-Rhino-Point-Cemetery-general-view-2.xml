@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/2144</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-21" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-21" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -36,18 +36,11 @@
   <text>
     <body>
       <div>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/517">IMG_1258.jpg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Cemetery-or-Graveyard">Cemetery or Graveyard</ref></cell></row><row><cell>Source</cell><cell>A. May (photographer)</cell></row><row><cell>Date</cell><cell>6 November 2023</cell></row><row><cell>Geo Location</cell><cell>25.56920, 91.87539</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/2144">https://sdad.omeka.net/items/show/2144</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

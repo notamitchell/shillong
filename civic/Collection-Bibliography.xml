@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/collections/show/3</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-05-20" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-05-20" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -26,12 +26,5 @@
       <list><item><ref target="civic?id=A-NEW-HYMN-BOOK-FOR-THE-KHASSIS-BY-THE-MISSIONARIES-OF-THE-WELSH-CALVINISTIC-METHODISTS-KHASSIA-AND-JAINTIAH-HILLS-KA-KOT-JINGRUAI-BAN-MANE-IA-U-BLEI-HA-RI-KHASSI-DA-KI-NONGHIKAI-KA-KTIN-U-BLEI-HA-KA-RI-KHASSI-BAD-SYNTENG">A NEW HYMN BOOK FOR THE KHASSIS, BY THE MISSIONARIES OF THE WELSH CALVINISTIC METHODISTS, KHASSIA AND JAINTIAH HILLS. KA KOT JINGRÜAI BA'N MANE IA U BLEI HA RI KHASSI, DA KI NONGHIKAI KA KTIN U BLEI HA KA RI KHASSI BAD SYNTENG.</ref></item><item><ref target="civic?id=Anderson-JD-The-Khasis-The-Imperial-and-Asiatic-Quarterly-Review-and-Oriental-and-Colonial-Record-Third-SeriesVolume-XXIV-Nos-47-48-July-October-1907-48-63">Anderson, J.D. "The Khasis", The Imperial and Asiatic Quarterly Review and Oriental and Colonial Record, Third Series—Volume XXIV, Nos. 47 &amp; 48 (July-October 1907): 48-63.</ref></item><item><ref target="civic?id=EH-Williams-ed-Hadem-Khasi-First-Book-Khassia-Hills-Published-by-the-Welsh-Mission-1913">E.H. Williams (ed.), Hadem Khasi First Book (Khassia Hills: Published by the Welsh Mission, 1913).</ref></item><item><ref target="civic?id=John-Gibsons-Orchid-Collection">John Gibson's Orchid Collection</ref></item><item><ref target="civic?id=Jones-Derwyn-ROBERTS-JOHN-Minimus-1808-1880-Calvinistic-Methodist-minister-and-author-Dictionary-of-Welsh-Biography-1959">Jones, Derwyn, "ROBERTS, JOHN (Minimus; 1808 - 1880), Calvinistic Methodist minister, and author", Dictionary of Welsh Biography (1959).</ref></item><item><ref target="civic?id=The-stone-monuments-of-the-Khasi-Hills">The stone monuments of the Khasi Hills</ref></item></list>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/collections/show/3">https://sdad.omeka.net/collections/show/3</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

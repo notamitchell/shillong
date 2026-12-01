@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/63</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-02" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-02" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -32,18 +32,11 @@
   <text>
     <body>
       <div>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/60">Williams1913.pdf</ref> (application/pdf)</item></list>
       <head>Details</head>
       <table><row><cell>Source</cell><cell>Archives and Special Collections, SOAS, University of London. <hi rend="italic">All rights reserved</hi>. <ref target="http://digital.soas.ac.uk/AA00000400/00001">http://digital.soas.ac.uk/AA00000400/00001</ref></cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Biete">Biete</ref>, <ref target="search?q=Edward Hugh Williams (1865-1962)">Edward Hugh Williams (1865-1962)</ref>, <ref target="search?q=Hadem">Hadem</ref>, <ref target="search?q=Khasi">Khasi</ref>, <ref target="search?q=Shangpung">Shangpung</ref>, <ref target="search?q=Welsh mission">Welsh mission</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/63">https://sdad.omeka.net/items/show/63</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

@@ -22,7 +22,7 @@
              source image, then drifts upward as the page scrolls
              (see scripts/banner-parallax.js) -->
         <header class="banner-container">
-            <!-- Placeholder banner (images/banner-placeholder.svg) until images are migrated -->
+            {% comment %} Placeholder banner (images/banner-placeholder.svg) until images are migrated {% endcomment %}
             <div class="banner-image" role="img" aria-label="Layered hills (placeholder image)"></div>
             <div class="masthead">
                 <a class="site-title" href="index">Digital Shillong</a>
@@ -38,9 +38,9 @@
         {% endif %}
 
         <!-- Top Navigation Bar -->
-        <!-- Main menu: the Omeka site's menu items (same labels and order),
+        {% comment %} Main menu: the Omeka site's menu items (same labels and order),
              with Home, Map and Search added. The rest of the Omeka menu is
-             the second row (.sub-nav). -->
+             the second row (.sub-nav). {% endcomment %}
         <nav class="main-nav" aria-label="Main">
             <ul class="nav-links">
                 <li><a href="index"{% if here == '/' or here == '/index' %} aria-current="page"{% endif %}>Home</a></li>
@@ -70,7 +70,7 @@
         <aside class="wip-notice" aria-label="Work in progress">
             <p>
                 <span class="wip-badge">Work in progress</span>
-                <span class="wip-text">This is a development copy of Digital Shillong, migrated from <a href="https://sdad.omeka.net/shillong">sdad.omeka.net</a>. Know something about a place, person or community in Shillong? Add it using the form at the bottom of any entry, or <a href="new">suggest a new entry</a>.</span>
+                <span class="wip-text">We're still building Digital Shillong, and you can help. Know something about a place, person or community in Shillong? Add it using the form at the bottom of any entry, or <a href="new">suggest a new entry</a>.</span>
             </p>
         </aside>
 
@@ -100,7 +100,7 @@
                     <li><a href="about">About</a></li>
                 </ul>
                 <div class="footer-attribution">
-                    Sdad: Shillong Digital Archives Directory. Migrated from the Omeka site at <a href="https://sdad.omeka.net/">sdad.omeka.net</a>.
+                    Sdad: Shillong Digital Archives Directory.
                 </div>
                 <div class="footer-funding">
                     <a href="https://www.unimelb.edu.au/" class="footer-crest"><img src="images/unimelb-logo.svg" alt="The University of Melbourne" width="96" height="96"></a>

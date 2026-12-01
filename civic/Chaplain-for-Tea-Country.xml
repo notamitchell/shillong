@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/123</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-04" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-04" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,12 +41,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Newspaper-Article">Newspaper Article</ref></cell></row><row><cell>Source</cell><cell>"Chaplain for Tea Country." <hi rend="italic">Evening Telegraph</hi>, 7 Feb. 1948, p. 5. British Library Newspapers.</cell></row><row><cell>Date</cell><cell>7 February 1948</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Date Published</cell><cell>7 February 1948</cell></row><row><cell>Title of Article</cell><cell>Chaplain for Tea Country</cell></row><row><cell>Name of Newspaper or Journal</cell><cell><hi rend="italic">Evening Telegraph</hi></cell></row><row><cell>Tags</cell><cell><ref target="search?q=chaplain">chaplain</ref>, <ref target="search?q=Rev. Benjamin Sibbald">Rev. Benjamin Sibbald</ref>, <ref target="search?q=Shillong">Shillong</ref>, <ref target="search?q=tea planters">tea planters</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/123">https://sdad.omeka.net/items/show/123</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

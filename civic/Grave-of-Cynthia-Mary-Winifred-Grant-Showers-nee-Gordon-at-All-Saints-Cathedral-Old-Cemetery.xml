@@ -16,12 +16,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/2148</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-21" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-21" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,18 +41,11 @@
     <body>
       <div>
       <p>Grave of Cynthia Mary Winifred Grant Showers nee Gordon at All Saints Cathedral Old Cemetery. The grave marker seems to be no longer visible but the inscription is contained in an old photo. Inscription: "In loving memory CYNTHIA SHOWERS, beloved daughter of Pat and Nora Grant-Gordon died 27th January 1975." Cynthia Mary Winifred Gordon was born in 1911 at Dibrugarh. In 1939 she married Eden Showers at Shiillong though they separated in the 1950s. She built a cottage for herself near the Indian Tea Association Office in Shillong, 'Tripura Lodge', which was just across the road. She lived in Shillong for many years until she died. She and a friend were the last two English people in Shillong. She died in 1975 of cancer and was buried there. [Information from Alistair Gordon.]</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/522">Cynthia_Shower_s_grave_at_Shillong__Assam.jpg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Geo Location</cell><cell>25.56907, 91.87571</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/2148">https://sdad.omeka.net/items/show/2148</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

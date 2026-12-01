@@ -11,12 +11,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/33</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-05-28" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-05-28" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -35,18 +35,11 @@
   <text>
     <body>
       <div>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/31">Screen Shot 2021-05-28 at 4.20.21 pm.png</ref> (image/png)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Photograph">Photograph</ref></cell></row><row><cell>Source</cell><cell>University of Cambridge Centre of South Asian Studies Archive Goadby Collection A45, Album 15</cell></row><row><cell>Date</cell><cell>November 1938</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Author</cell><cell><ref target="https://sdad.omeka.net/items/show/24">Frank Reginald Lindsay Goadby (1899-1985)</ref></cell></row><row><cell>Format</cell><cell>Print</cell></row><row><cell>Context</cell><cell>In album</cell></row><row><cell>Colour or Black and White</cell><cell>Black and white</cell></row><row><cell>Caption or Inscriptions</cell><cell>View on Shillong-Sylhet Road, November 1938, 35c</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/33">https://sdad.omeka.net/items/show/33</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

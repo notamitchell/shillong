@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/2137</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-19" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-19" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -38,18 +38,11 @@
       <div>
       <p>Danny Burke writes "They then brought me to a small flat stone, set in the ground in the flat grassy area of the old market-place, which in my earlier surveying of the site I had not noted as being of any significance, and told me that after the head had hung on the mawbynna for some time, it was brought to this flat rock and there the skull was smashed, and that stone is still known, to this day, as maw lympat khlieh (fig. 4 a,), which means ‘the stone of the crushing of the head’. According to the elders, this killing of the Jaintia leader by members of the family led to the acceptance of their clan into Khasi society, and the family became known as Kharkongor shortly after that event."</p>
       <p>Source: Jingkynmaw: Memories written in stone by Danny Burke</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/510">1856_1392.jpg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Mawbynna">Mawbynna</ref></cell></row><row><cell>Contributor</cell><cell>Nathaniel Majaw</cell></row><row><cell>Geo Location</cell><cell>25.496821,91.823536</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/2137">https://sdad.omeka.net/items/show/2137</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

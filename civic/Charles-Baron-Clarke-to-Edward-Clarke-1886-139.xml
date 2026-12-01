@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/139</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2021-06-07" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2021-06-07" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -40,12 +40,5 @@
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Letter">Letter</ref></cell></row><row><cell>Source</cell><cell>Charles Baron Clarke papers, 1832-1906, Mss.B.C555, American Philosophical Society Library <ref target="https://search.amphilsoc.org/collections/view?docId=ead%2FMss.B.C555-ead.xml">https://search.amphilsoc.org/collections/view?docId=ead%2FMss.B.C555-ead.xml</ref></cell></row><row><cell>Date</cell><cell>8 March 1886</cell></row><row><cell>Contributor</cell><cell>Andrew May</cell></row><row><cell>Letter Author</cell><cell>Charles Baron Clarke (1832-1906)</cell></row><row><cell>Place written</cell><cell>Brahmaputra, [India]</cell></row><row><cell>Date written</cell><cell>8 March 1886</cell></row><row><cell>Letter Addressee</cell><cell>Edward Clarke</cell></row><row><cell>Summary</cell><cell>Has been accompanying the Chief Commissioner on is yacht, going up the river. Complete change of regiments in Assam, pouring great force into Upper Burma. 43rd Regiment (all Gurkhas) ordered to go into Upper Burma, and the 42rd (also Gurkhas) called to replace them in Kohima. Changes in staffing and administration. Row among the Nagas lays bare the weaknesses of government schemes in trying to keep from extended across the frontier lines. Will reach Shillong in the first week of April. Has heard no more about his transfer to Burma and does not intend to volunteer as he is too near the end of his service.</cell></row><row><cell>Tags</cell><cell><ref target="search?q=Assam">Assam</ref>, <ref target="search?q=Brahmaputra River">Brahmaputra River</ref>, <ref target="search?q=Burma">Burma</ref>, <ref target="search?q=Charles Baron Clarke (1832-1906)">Charles Baron Clarke (1832-1906)</ref>, <ref target="search?q=Chief Commissioner">Chief Commissioner</ref></cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/139">https://sdad.omeka.net/items/show/139</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

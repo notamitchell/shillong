@@ -16,12 +16,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/1246</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-11-15" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-11-15" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -41,18 +41,11 @@
     <body>
       <div>
       <p>I have audio recordings of two Public Announcements made during 2020 COVID19 Pandemic period in English and Khasi. On 14 April 2020, Curfew imposed in the district.</p>
-      <head>Files (2, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/275">Public Announcement English Version Curfew 14th April 2020.mp3</ref> (audio/mpeg)</item><item><ref target="https://sdad.omeka.net/files/show/276">Public Announcement Khasi Version JINGPYNBNA CURFEW 2020.mp3</ref> (audio/mpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Community-Contribution">Community Contribution</ref></cell></row><row><cell>Date</cell><cell>13 November 2023</cell></row><row><cell>Geo Location</cell><cell>25.57205942226437,91.91155672073364</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/1246">https://sdad.omeka.net/items/show/1246</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>

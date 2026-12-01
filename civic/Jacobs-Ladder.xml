@@ -12,12 +12,12 @@
         <idno type="omeka">https://sdad.omeka.net/items/show/2156</idno>
       </publicationStmt>
       <sourceDesc>
-        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+        <p>Born digital.</p>
       </sourceDesc>
     </fileDesc>
     <revisionDesc status="published">
-      <change when="2023-12-01" type="created">First published on the Omeka site (sdad.omeka.net).</change>
-      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+      <change when="2023-12-01" type="created">First published.</change>
+      <change when="2026-12-01" type="edited">Converted to TEI (tools/omeka_to_tei.py).</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -42,18 +42,11 @@
       <p>"The foot of Eveline Ride to the Falls can be quickly reached from the La Chaumiere – Stonylands side of Shillong by the Laitumkhrah Arbuthnot Road – also reached behind Government House by Forbes Path or Hopkinson Road - and turning R (down) from the end of Arbuthnot Road by a winding track to the Bridge on the Short Round, immediately beyond which Eveline Ride commences at its Shillong end". (p. 27)</p>
       <p>The associated Khasi placename <hi rend="italic">Wahpamdngiem</hi> is a combination of three words: <hi rend="italic">wah</hi> which is river/stream; <hi rend="italic">pam</hi> means to hack or strike; and <hi rend="italic">dngiem</hi> is the animal bear in Khasi. However, <hi rend="italic">pam</hi> could also be a diminutive of the word <hi rend="italic">paham</hi> which means a grassy patch or even meadow. The stream or rivulet is fed by the extensive marshy patch found extending from the Laitumkhrah market through to the present day Veronica Lane up to Dhankheti near the cathedral. The marshy patch in Laitumkhrah is till date called <hi rend="italic">Khtieh</hi>, meaning mud, while <hi rend="italic">Dhankheti</hi> in Hindi means paddy field.</p>
       <p>In another rendition, <hi rend="italic">Law Pom-im-im</hi> refers to to the vicinity being a temporary home to people from Shella who were driven away by members of the Mawproh Mawpri clan. <hi rend="italic">Law</hi> means forest. Over time, <hi rend="italic">Law Pom-im-im</hi> became <hi rend="italic">Law Pomdngiem</hi>.</p>
-      <head>Files (1, still on the Omeka site)</head>
+      <head>Files</head>
       <list><item><ref target="https://sdad.omeka.net/files/show/531">Small.jpg</ref> (image/jpeg)</item></list>
       <head>Details</head>
       <table><row><cell>Entry type</cell><cell><ref target="civic?id=Entry-types#Road-Street-Path-or-Lane">Road, Street, Path or Lane</ref></cell></row><row><cell>Date</cell><cell>1 December 2023</cell></row><row><cell>Contributor</cell><cell>Desmond L. Kharmawphlang Andrew J. May Nathaniel Majaw</cell></row><row><cell>Geo Location</cell><cell>25.569939, 91.891584</cell></row></table>
       </div>
     </body>
-    <back>
-      <div type="references">
-        <listBibl>
-          <bibl>Originally published on the Omeka site: <ref target="https://sdad.omeka.net/items/show/2156">https://sdad.omeka.net/items/show/2156</ref></bibl>
-        </listBibl>
-      </div>
-    </back>
   </text>
 </TEI>
