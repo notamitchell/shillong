@@ -1,10 +1,11 @@
 theme: jekyll-theme-cayman
 title: Digital Shillong
+# GitHub repository the site is built from (owner/name)
+repository: notamitchell/shillong
 
-# The Apps Script web app (/exec URL) that receives contribution form entries
-# (apps-script/Code.gs, setup in apps-script/README.md). Leave empty to keep
-# the form unconnected: it then only previews and downloads.
-# Not set up for Shillong yet.
+# The web app URL that receives contribution form entries (a POST of the
+# entry's TEI). Not set up yet: while empty, the form only previews and
+# downloads.
 contribution_endpoint: ""
 
 # Site pages kept as entries in civic/ (layout: entry, entry_id: <file name>).
@@ -17,7 +18,7 @@ site_pages: [Home, Featured-pages, About, Collections, Entry-types, Page-bleap, 
 renamed_entries: {}
 
 # Raw scrape output and tooling: not published
-exclude: [tools, docs, schema, apps-script, README.md, CONTRIBUTING.md, Gemfile, Gemfile.lock, LICENSE]
+exclude: [tools, README.md, CONTRIBUTING.md, Gemfile, Gemfile.lock, LICENSE]
 
 defaults:
   - scope:

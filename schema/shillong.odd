@@ -4,11 +4,11 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Carlton Common Ground entries: TEI customisation</title>
+        <title>Digital Shillong entries: TEI customisation</title>
       </titleStmt>
       <publicationStmt>
-        <publisher>Carlton Common Ground (historicalesque/carlton)</publisher>
-        <p>Source of the schema in <ref target="carlton.rng">schema/carlton.rng</ref>. Edit this file, then regenerate the schema as described in the README.</p>
+        <publisher>Digital Shillong</publisher>
+        <p>Source of the schema in <ref target="shillong.rng">schema/shillong.rng</ref>. Edit this file, then regenerate the schema as described in the README.</p>
       </publicationStmt>
       <sourceDesc>
         <p>Written for the site; based on TEI P5.</p>
@@ -17,7 +17,7 @@
   </teiHeader>
   <text>
     <body>
-      <head>Carlton Common Ground entries</head>
+      <head>Digital Shillong entries</head>
 
       <div xml:id="intro">
         <head>What an entry is</head>
@@ -43,7 +43,7 @@
 
       <div xml:id="schema">
         <head>Schema</head>
-        <schemaSpec ident="carlton" start="TEI" prefix="tei_" docLang="en">
+        <schemaSpec ident="shillong" start="TEI" prefix="tei_" docLang="en">
           <moduleRef key="tei"/>
           <moduleRef key="core"/>
           <moduleRef key="header"/>

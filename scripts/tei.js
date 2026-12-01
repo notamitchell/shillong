@@ -9,8 +9,8 @@
      TEIEntry.isKept(xml)   → true when the entry is kept as its author wrote
                               it, so no one else can suggest changes.
 
-   The entry format is documented in schema/carlton.odd, and files can be
-   checked against schema/carlton.rng. In short:
+   The entry format is documented in schema/shillong.odd, and files can be
+   checked against schema/shillong.rng. In short:
      <TEI type="person|org|family|place|topic|unknown">
        <teiHeader>  title, authors and credits (respStmt key="community" /
                     "computer-assisted-draft" / "computer-assisted-additions"),
@@ -56,8 +56,8 @@ window.TEIEntry = (function () {
   const NS = 'http://www.tei-c.org/ns/1.0';
   const XML_NS = 'http://www.w3.org/XML/1998/namespace';
   const PUBLISHER = 'Digital Shillong';
-  // Rough centre of Carlton, for the "is this coordinate nearby?" check
-  const CARLTON = { lat: 25.5788, lng: 91.8933 }; // Shillong
+  // Rough centre of Shillong, for the "is this coordinate nearby?" check
+  const CENTRE = { lat: 25.5788, lng: 91.8933 };
 
   const has = (v) => v !== undefined && v !== null && String(v).trim() !== '';
   const trim = (v) => (has(v) ? String(v).trim() : '');
@@ -84,14 +84,14 @@ window.TEIEntry = (function () {
 
   /* ---------- Links to the site itself ----------
      Contributors often paste a page's full address, e.g.
-     https://historicalesque.github.io/carlton/civic?id=Lincoln%20Square.
-     Links to this site are kept relative (civic?id=Lincoln%20Square), so
+     https://<site>/civic?id=Ward-s-Lake.
+     Links to this site are kept relative (civic?id=Ward-s-Lake), so
      they open in place and keep working wherever the site is served. */
-  const SITE_ROOTS = ['https://historicalesque.github.io/carlton/',
+  const SITE_ROOTS = [
     document.currentScript ? document.currentScript.src.replace(/scripts\/tei\.js(\?.*)?$/, '') : ''].filter(Boolean);
   function local(href) {
     let t = trim(href);
-    if (/^(www\.)?historicalesque\.github\.io\//i.test(t)) t = `https://${t}`;
+    if (/^(www\.)?[\w-]+\.github\.io\//i.test(t)) t = `https://${t}`;
     let url;
     try { url = new URL(t); } catch (e) { return t; }
     for (const root of SITE_ROOTS) {
@@ -405,7 +405,7 @@ window.TEIEntry = (function () {
       sources.length ? el('back', null, el('div', { type: 'bibliography' }, el('listBibl', null, sources.map(bibl)))) : null));
 
     return '<?xml version="1.0" encoding="UTF-8"?>\n'
-      + '<?xml-model href="https://historicalesque.github.io/carlton/schema/carlton.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>\n'
+      + '<?xml-model href="' + (SITE_ROOTS[0] || '') + 'schema/shillong.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>\n'
       + pretty(root, 0) + '\n';
   }
 
@@ -468,7 +468,7 @@ window.TEIEntry = (function () {
       if (has(p.lat) && has(p.lng)) {
         const lat = Number(p.lat); const lng = Number(p.lng);
         if (!isFinite(lat) || !isFinite(lng)) out.push({ level: 'warn', text: `${label}: coordinates should be numbers, like -37.8004 144.9671.` });
-        else if (Math.hypot((lat - CARLTON.lat) * 111, (lng - CARLTON.lng) * 88) > 5) {
+        else if (Math.hypot((lat - CENTRE.lat) * 111, (lng - CENTRE.lng) * 101) > 5) {
           out.push({ level: 'warn', text: `${label}: these coordinates are more than 5 km from Shillong.` });
         }
       }

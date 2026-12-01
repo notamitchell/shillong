@@ -3,7 +3,7 @@
 
 Reads the API JSON that tools/scrape_omeka.py saved and writes:
 
-  civic/<slug>.xml          one TEI entry per Omeka item (schema/carlton.odd)
+  civic/<slug>.xml          one TEI entry per Omeka item (schema/shillong.odd)
   civic/Collection-*.xml    one entry per Omeka collection, listing its items
   civic/<Page>.xml          site pages from Omeka simple pages (Home, About, ...)
   civic/Featured-pages.xml  the A-Z list of every entry

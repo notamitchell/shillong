@@ -17,7 +17,7 @@
          el, and an error with a Try again button if a file fails. */
 window.CGData = (function () {
   // Paths are relative to the site root, worked out from this script's own
-  // address, so pages at any depth (e.g. admin/) can use the loader.
+  // address, so pages at any depth can use the loader.
   const ROOT = document.currentScript.src.replace(/scripts\/data\.js(\?.*)?$/, '');
   const ORDER = { 'Directory': 0, 'Electoral roll': 1 };
 
@@ -185,3 +185,7 @@ window.CGData = (function () {
 
   return { index, files, load, loadWithStatus, forEntity, parcels, label, showError };
 })();
+
+// This site has no directory-style record files yet (data/index.json lists
+// none), so pages leave out their record search. Remove when adding some.
+window.CGData.hasRecords = false;

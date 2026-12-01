@@ -1,6 +1,6 @@
 /*
  * Before/after comparison of two TEI entries, for the submission review page
- * (admin/review.html). It compares what a reader sees, not the XML: the
+ * (the contribution form's review mode). It compares what a reader sees, not the XML: the
  * title, the facts (dates, names, addresses, occupations, sources …) and the
  * article paragraph by paragraph, with word-level highlights for small edits.
  *

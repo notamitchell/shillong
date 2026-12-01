@@ -25,7 +25,7 @@
   const SOURCES = { 'Directory': 'directories', 'Electoral roll': 'rolls' };
   const state = { q: '', src: 'all', year: '', street: '', kind: '' };
 
-  // "Looking for": the entry types (schema/carlton.odd). An entry counts by its
+  // "Looking for": the entry types (schema/shillong.odd). An entry counts by its
   // <TEI type>, families with people; a directory record by its `kind`
   // (README: Data); electoral-roll records are all people.
   const KINDS = { person: 'people', org: 'businesses and organisations', place: 'places', topic: 'topics' };

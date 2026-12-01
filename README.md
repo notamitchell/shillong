@@ -4,12 +4,12 @@
 **Planned home:** https://historicalesque.github.io/shillong/
 **Migrated from:** https://sdad.omeka.net/ (Omeka Classic)
 
-This is the Sdad / Digital Shillong site rebuilt as a static GitHub Pages site, the same way as
-[Carlton Common Ground](https://historicalesque.github.io/carlton/): Jekyll with the
+This is the Sdad / Digital Shillong site rebuilt as a static GitHub Pages site: Jekyll with the
 `jekyll-theme-cayman` theme and a custom layout, entries as TEI XML files in `civic/` that the
-browser renders on the fly (`_layouts/entry.html` + `scripts/tei.js`), MiniSearch search, an A–Z,
-and a Leaflet map. The Carlton README explains the shared machinery in detail; this file covers what
-is different here.
+browser renders on the fly (`_layouts/entry.html` + `scripts/tei.js`, format in
+`schema/shillong.odd`), MiniSearch search (`scripts/search.js` over `data/entries.json`), an A–Z
+(`aToZ.md` + `scripts/az-status.js`), and a Leaflet map (`_layouts/map.html` over
+`data/places.json`).
 
 ## What was migrated
 
@@ -33,9 +33,9 @@ is different here.
   the scraper keeps image derivatives (fullsize, thumbnail) and originals only for non-images under 40 MB.
 - Comments (5), the Contribution plugin's forms (contributions went through Qualtrics; the Home page
   still links there) and Omeka user accounts.
-- The contribution form is in place but `contribution_endpoint` is empty, so it only previews and
-  downloads. Setting it up needs a copy of `apps-script/` for this repo.
-- `admin/` and `apps-script/` still point at the Carlton repository.
+- The contribution form (`_layouts/form.html`) is in place but `contribution_endpoint` in
+  `_config.yml` is empty, so it only previews and downloads. There is no submission backend or
+  admin/review tooling yet.
 
 ## Re-running the migration
 
@@ -60,5 +60,5 @@ bundle exec jekyll serve
 
 ## Licence
 
-Code: MIT (see `LICENSE`, inherited from the Carlton project). Content: as stated on each entry's
+Code: MIT (see `LICENSE`). Content: as stated on each entry's
 *Rights* field and by the original contributors.

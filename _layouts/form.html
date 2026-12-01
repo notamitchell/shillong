@@ -7,7 +7,7 @@
 
   <!-- Directory data loader: fetches only the files holding this entry's records -->
   <script src="scripts/data.js?v={{ site.time | date: '%s' }}"></script>
-  <!-- Builds the entry as TEI XML (schema/carlton.odd) and the preview -->
+  <!-- Builds the entry as TEI XML (schema/shillong.odd) and the preview -->
   <script src="scripts/tei.js?v={{ site.time | date: '%s' }}"></script>
   <script src="scripts/tei-compare.js?v={{ site.time | date: '%s' }}"></script>
 
@@ -389,7 +389,7 @@
 {%- endunless %}
 
   <h2 id="formHeading">Suggest entry contents</h2>
-  <p class="form-intro" id="formIntro">Write what you know, in your own words. A paragraph is plenty. Please say where each fact comes from: a directory year, a newspaper on Trove, a rate book, or “family memory”. The editorial collective reads every suggestion before deciding whether, and how, it appears on the site. <a href="about#contribute" target="_blank" rel="noopener">How to contribute</a></p>
+  <p class="form-intro" id="formIntro">Write what you know, in your own words. A paragraph is plenty. Please say where each fact comes from: a book, a letter, a newspaper, an archive, or “family memory”. The editorial collective reads every suggestion before deciding whether, and how, it appears on the site. <a href="about#contribute" target="_blank" rel="noopener">How to contribute</a></p>
   <div class="review-warning" id="reviewWarning" hidden></div>
   <div id="prefillNotes"></div>
 
@@ -470,14 +470,15 @@
           <div class="record-finder" id="recordFinder">
             <p class="hint">For example, the same shop or person in other years. Records you add are linked to this entry when the editors accept it.</p>
             <label for="recordSearch">Search the directories and electoral rolls</label>
-            <input type="text" id="recordSearch" placeholder="e.g. 34 Barry Street, or Spiers" autocomplete="off">
+            <input type="text" id="recordSearch" placeholder="A name or place" autocomplete="off">
             <p class="finder-status" id="finderStatus" aria-live="polite"></p>
             <ul class="finder-results" id="finderResults"></ul>
           </div>
         </div>
       </details>
 
-      <details class="section" data-section="recordSources">
+      <!-- Record citations: no record data on this site, so kept hidden -->
+      <details class="section" data-section="recordSources" hidden>
         <summary><span class="sum-title">In the directories and electoral rolls</span><span class="sum-hint">Citations filled in from the linked records</span><span class="sum-count"></span></summary>
         <div class="section-body"><div class="rows" data-list="recordSources"></div></div>
       </details>
@@ -500,7 +501,7 @@
       </details>
 
       <details class="section" data-section="names">
-        <summary><span class="sum-title">Other names</span><span class="sum-hint">Earlier or later names, e.g. Carlton Inn, later the Corkman Hotel</span><span class="sum-count"></span></summary>
+        <summary><span class="sum-title">Other names</span><span class="sum-hint">Earlier or later names, e.g. Ward's Lake, also Nan Polok</span><span class="sum-count"></span></summary>
         <div class="section-body">
           <div class="row person-only" id="nameParts">
             <p class="hint wide">Name parts for people</p>
@@ -672,7 +673,7 @@
   ];
   const LISTS = {
     otherNames: { add: 'Add another name', fields: [
-      { k: 'name', label: 'Name', ph: 'e.g. Carlton Inn', wide: true }, ...YEARS] },
+      { k: 'name', label: 'Name', ph: 'e.g. Nan Polok', wide: true }, ...YEARS] },
     places: { add: 'Add another address', fields: [
       { k: 'address', label: 'Address', ph: 'e.g. Laitumkhrah Main Road', wide: true },
       ...YEARS,
@@ -683,7 +684,7 @@
       { k: 'term', label: 'Occupation', ph: 'e.g. Publican', list: 'occupation-terms', wide: true }, ...YEARS] },
     recordSources: { add: 'Add another citation', fields: [
       { k: 'text', label: 'Citation', ph: 'e.g. Sands & McDougall Directory, 1875: 12 Hogan, Mrs E., Otago Hotel', wide: true },
-      { k: 'href', label: 'Link', ph: 'e.g. https://historicalesque.github.io/carlton/civic?id=Sands-McDougall-Directory-1875', type: 'url', wide: true }] },
+      { k: 'href', label: 'Link', ph: 'e.g. https://sdad.omeka.net/items/show/2153', type: 'url', wide: true }] },
     sources: { add: 'Add another source', fields: [
       { k: 'text', label: 'Source', ph: 'e.g. Argus, 7 December 1859, p. 3', wide: true },
       { k: 'href', label: 'Link (if online)', ph: 'e.g. https://trove.nla.gov.au/…', type: 'url', wide: true },
@@ -696,7 +697,7 @@
     chronology: { add: 'Add another event', fields: [
       { k: 'date', label: 'Date', ph: 'e.g. 1859' },
       { k: 'event', label: 'What happened', ph: 'e.g. Licence granted to John Cozens', wide: true },
-      { k: 'place', label: 'Place', ph: 'e.g. Carlton Inn', wide: true }] },
+      { k: 'place', label: 'Place', ph: "e.g. Ward's Lake", wide: true }] },
     relations: { add: 'Add another', fields: [
       { k: 'name', label: 'Name', ph: 'e.g. John Cozens', list: 'entry-titles', wide: true },
       { k: 'targetType', label: 'Type', select: [['person', 'Person'], ['org', 'Business or organisation'], ['family', 'Family'], ['place', 'Place'], ['topic', 'Topic'], ['source', 'Book, record or other source']] },
@@ -1109,7 +1110,7 @@
   // the article doesn't already have: where they disagree (an address's
   // years, an occupation, a name), the article wins, because whoever wrote
   // it has probably already weighed up the records.
-  const sameKey = (s) => String(s || '').toLowerCase().replace(/,?\s*carlton\b.*$/, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  const sameKey = (s) => String(s || '').toLowerCase().replace(/,?\s*shillong\b.*$/, '').replace(/[^a-z0-9]+/g, ' ').trim();
   const linkKey = (s) => { try { return new URL(s, document.baseURI).search || s; } catch (e) { return s || ''; } };
   const yearOf = (s) => (String(s || '').match(/\b1[89]\d\d\b/) || [''])[0];
 
@@ -1296,7 +1297,8 @@
     changed();
   }
 
-  if (!REVIEW && window.CGData) {
+  // Only when there are records to search (none on this site yet)
+  if (!REVIEW && window.CGData && window.CGData.hasRecords !== false) {
     $('recordsSection').hidden = false;
     let timer;
     $('recordsSection').addEventListener('toggle', () => { if ($('recordsSection').open) loadAllRecords(); });
@@ -1445,7 +1447,7 @@
   });
 
   /* ---------- Send (when _config.yml has contribution_endpoint) ---------- */
-  // The Apps Script in apps-script/Code.gs receives this, sets the file
+  // The contribution endpoint (_config.yml) receives this, sets the file
   // name, id and date itself, and opens a pull request for the editors.
   const ENDPOINT = {{ site.contribution_endpoint | default: '' | jsonify }};
   function sendStatus(text, level) {
@@ -1637,7 +1639,7 @@
     $('sendNote').hidden = true;
     sendReady();
     form.classList.add('review-mode');
-    fetch(`https://raw.githubusercontent.com/historicalesque/carlton/${REVIEW.version}/${REVIEW.file}`)
+    fetch(`https://raw.githubusercontent.com/{{ site.repository }}/${REVIEW.version}/${REVIEW.file}`)
       .then((r) => { if (!r.ok) throw new Error(`could not load the submission (${r.status})`); return r.text(); })
       .then((xml) => {
         reviewOriginal = xml;

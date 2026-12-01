@@ -245,8 +245,8 @@ body { background-color: var(--paper); }
 .pv-entry a:hover,
 .main-content a:hover { color: var(--ink); text-decoration-color: var(--moss); }
 
-/* The italic "Carlton Common Ground" above each entry: the masthead says it now */
-.main-content > #carlton-common-ground { display: none; }
+/* The italic site name above each entry: the masthead says it now */
+.main-content > #digital-shillong { display: none; }
 
 /* 6. HOME ------------------------------------------------------------ */
 .is-home .pv-body { max-width: none; }

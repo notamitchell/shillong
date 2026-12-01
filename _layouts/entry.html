@@ -9,8 +9,7 @@ layout: default
 
 <script src="scripts/data.js?v={{ site.time | date: '%s' }}"></script>
 <!-- Street order for "Next door in the directories", as on the maps -->
-<script src="scripts/map-common.js?v={{ site.time | date: '%s' }}"></script>
-<!-- Renders entries written in TEI (schema/carlton.odd) -->
+<!-- Renders entries written in TEI (schema/shillong.odd) -->
 <script src="scripts/tei.js?v={{ site.time | date: '%s' }}"></script>
 <script type="module">
 // Helper: Cleans up the incoming prefilled ID parameter to ensure a valid, safe filename
@@ -314,7 +313,7 @@ function slugifyId(text) {
       const text = await response.text();
       const xml = new DOMParser().parseFromString(text, "text/xml");
 
-      // Entries written in TEI (the new format, see schema/carlton.odd) are
+      // Entries written in TEI (the new format, see schema/shillong.odd) are
       // rendered by scripts/tei.js; older entries are EAC-CPF, read below.
       if (xml.documentElement && xml.documentElement.namespaceURI === TEIEntry.NS) {
         entryContainer.innerHTML = TEIEntry.render(text);
