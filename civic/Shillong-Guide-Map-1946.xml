@@ -212,7 +212,7 @@
       <relation name="references" active="#subject" passive="civic?id=Keatinge-Road"><desc>Keatinge Road</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Loreto-Convent"><desc>Loreto Convent</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Civil-Hospital"><desc>Civil Hospital</desc></relation>
-      <relation name="references" active="#subject" passive="civic?id=Iewduh-Bara-Bazaar"><desc>Iewduh / Bara Bazaar</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Iewduh-Bara-Bazaar"><desc>Iewduh / Bara Bazaar</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=KJP-Girls-Higher-Secondary-School"><desc>K.J.P. Girls Higher Secondary School</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=The-Firs"><desc>The Firs</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Foornori"><desc>Foornori</desc></relation>

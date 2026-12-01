@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>E.H. Williams (ed.),  Hadem Khasi First Book  (Khassia Hills: Published by the Welsh Mission, 1913).</title>
+        <title>E.H. Williams (ed.), Hadem Khasi First Book (Khassia Hills: Published by the Welsh Mission, 1913).</title>
       </titleStmt>
       <publicationStmt>
         <publisher>Digital Shillong</publisher>
@@ -22,7 +22,7 @@
   <standOff>
     <listPlace>
       <place xml:id="subject">
-        <placeName type="main">E.H. Williams (ed.),  Hadem Khasi First Book  (Khassia Hills: Published by the Welsh Mission, 1913).</placeName>
+        <placeName type="main">E.H. Williams (ed.), Hadem Khasi First Book (Khassia Hills: Published by the Welsh Mission, 1913).</placeName>
       </place>
     </listPlace>
     <listRelation>

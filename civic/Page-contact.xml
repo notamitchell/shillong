@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="topic" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Contact Us</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Shillong</publisher>
+        <idno type="entry">Page-contact</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Migrated from the Omeka site sdad.omeka.net.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc status="published">
+      <change when="2026-12-01" type="edited">Migrated from Omeka to the static site (tools/omeka_to_tei.py).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+      <p>If you would like to contribute your story, please go to <ref target="civic?id=Page-shillong">Digital Shillong</ref>.</p>
+      <p>To send us comments and suggestions, please use the <ref target="https://sdad.omeka.net/contact">contact form on the Omeka site</ref> for now.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

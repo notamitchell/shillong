@@ -38,15 +38,31 @@
         {% endif %}
 
         <!-- Top Navigation Bar -->
+        <!-- Main menu: the Omeka site's menu items (same labels and order),
+             with Home, Map and Search added. The rest of the Omeka menu is
+             the second row (.sub-nav). -->
         <nav class="main-nav" aria-label="Main">
             <ul class="nav-links">
                 <li><a href="index"{% if here == '/' or here == '/index' %} aria-current="page"{% endif %}>Home</a></li>
-                <li><a href="aToZ"{% if here == '/aToZ' or here == '/civic' %} aria-current="page"{% endif %}>Entries</a></li>
-                <li><a href="map"{% if here == '/map' %} aria-current="page"{% endif %}>Map</a></li>
-                <li><a href="civic?id=Collections">Collections</a></li>
                 <li><a href="civic?id=Page-shillong_khasi" lang="kha">Noh Synñiang Lem</a></li>
+                <li><a href="civic?id=Page-shillong">Contribute to Digital Shillong</a></li>
+                <li><a href="aToZ"{% if here == '/aToZ' %} aria-current="page"{% endif %}>Browse All Items</a></li>
+                <li><a href="map"{% if here == '/map' %} aria-current="page"{% endif %}>Map</a></li>
                 <li><a href="search"{% if here == '/search' %} aria-current="page"{% endif %}>Search</a></li>
                 <li><a href="about"{% if here == '/about' %} aria-current="page"{% endif %}>About</a></li>
+            </ul>
+        </nav>
+        <nav class="sub-nav" aria-label="More">
+            <ul>
+                <li><a href="civic?id=Page-contact">Contact Us</a></li>
+                <li><a href="civic?id=Page-bleap1238">Endangered Archives Project</a></li>
+                <li><a href="civic?id=Page-editorial-policy">Editorial Policy</a></li>
+                <li><a href="civic?id=Collection-Digital-Shillong-Community-Contributions">Browse Community Contributions</a></li>
+                <li><a href="civic?id=Collection-News-Events-Media">News, Events, Media</a></li>
+                <li><a href="https://mharrop.pages.gitlab.unimelb.edu.au/shillong/">Shillong Map with Historical Overlays and “Locate Me” Button</a></li>
+                <li><a href="civic?id=Page-category">Browse by Entry Type</a></li>
+                <li><a href="civic?id=Collections">Collections</a></li>
+                <li><a href="civic?id=Page-bleap">British Library Endangered Archive Project</a></li>
             </ul>
         </nav>
 

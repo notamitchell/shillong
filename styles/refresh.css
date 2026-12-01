@@ -537,3 +537,27 @@ body { background-color: var(--paper); }
 .search-years legend, .search-street { letter-spacing: 0.1em; font-weight: 600; }
 .search-status { font-size: 0.9rem; }
 .search-kinds .chip span { font-family: var(--font-ui); font-size: 0.85rem; }
+
+/* Second menu row: the rest of the Omeka site's menu (_layouts/default.html) */
+.sub-nav {
+    background: var(--sage-light);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.sub-nav ul {
+    list-style: none;
+    max-width: var(--column);
+    margin: 0 auto;
+    padding: 6px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 18px;
+}
+.sub-nav a {
+    display: inline-block;
+    padding: 4px 0;
+    font-size: 0.84rem;
+    color: var(--ink);
+    text-decoration: none;
+}
+.sub-nav a:hover { text-decoration: underline; }
+@media (max-width: 600px) { .sub-nav ul { padding: 6px 18px; gap: 0 14px; } }

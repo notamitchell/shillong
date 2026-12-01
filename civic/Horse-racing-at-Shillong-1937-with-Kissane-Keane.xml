@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Horse racing at Shillong, 1937, with  Kissane Keane</title>
+        <title>Horse racing at Shillong, 1937, with Kissane Keane</title>
         <author>Fürer-Haimendorf, Christoph von (1909-1995)</author>
       </titleStmt>
       <publicationStmt>
@@ -23,7 +23,7 @@
   <standOff>
     <listPlace>
       <place xml:id="subject">
-        <placeName type="main">Horse racing at Shillong, 1937, with  Kissane Keane</placeName>
+        <placeName type="main">Horse racing at Shillong, 1937, with Kissane Keane</placeName>
         <location>
           <geo>25.576045 91.882528</geo>
         </location>

@@ -106,7 +106,7 @@
       <relation name="references" active="#subject" passive="civic?id=Upper-Umshyrpi-Bridge"><desc>Upper Umshyrpi Bridge</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=All-Saints-Cathedral-Rhino-Point-Cemetery"><desc>All Saints' Cathedral Rhino Point Cemetery</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=The-Zigzag"><desc>The Zigzag</desc></relation>
-      <relation name="references" active="#subject" passive="civic?id=Iewduh-Bara-Bazaar"><desc>Iewduh / Bara Bazaar</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Iewduh-Bara-Bazaar"><desc>Iewduh / Bara Bazaar</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Jail"><desc>Jail</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Police-Station-Thannah"><desc>Police Station / Thannah</desc></relation>
       <relation name="references" active="#subject" passive="civic?id=Cutcherry"><desc>Cutcherry</desc></relation>

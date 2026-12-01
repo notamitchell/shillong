@@ -33,7 +33,7 @@
       </person>
     </listPerson>
     <listRelation>
-      <relation name="references" active="#subject" passive="civic?id=Jones-Derwyn-ROBERTS-JOHN-Minimus-1808-1880-Calvinistic-Methodist-minister-and-author-Dictionary-of-Welsh-Biography-1959"><desc>Jones, Derwyn, "ROBERTS, JOHN (Minimus; 1808 - 1880), Calvinistic Methodist minister, and author",  Dictionary of Welsh Biography  (1959).</desc></relation>
+      <relation name="references" active="#subject" passive="civic?id=Jones-Derwyn-ROBERTS-JOHN-Minimus-1808-1880-Calvinistic-Methodist-minister-and-author-Dictionary-of-Welsh-Biography-1959"><desc>Jones, Derwyn, "ROBERTS, JOHN (Minimus; 1808 - 1880), Calvinistic Methodist minister, and author", Dictionary of Welsh Biography (1959).</desc></relation>
       <relation name="part-of" active="#subject" passive="civic?id=Collection-People"><desc>People</desc></relation>
     </listRelation>
   </standOff>

@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Lady Keane and daughter  Kissane</title>
+        <title>Lady Keane and daughter Kissane</title>
         <author>Fürer-Haimendorf, Christoph von (1909-1995)</author>
       </titleStmt>
       <publicationStmt>
@@ -23,7 +23,7 @@
   <standOff>
     <listPlace>
       <place xml:id="subject">
-        <placeName type="main">Lady Keane and daughter  Kissane</placeName>
+        <placeName type="main">Lady Keane and daughter Kissane</placeName>
         <location>
           <geo>25.576045 91.882528</geo>
         </location>
